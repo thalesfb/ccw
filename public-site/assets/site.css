@@ -13,6 +13,7 @@
   --red: #c8343d;
   --amber: #9a6116;
   --blue: #1d607a;
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
   --shadow: 0 18px 50px rgba(24, 37, 34, 0.09);
   --radius: 18px;
 }
@@ -111,14 +112,33 @@ p { margin: 0 0 14px; }
 .btn-secondary { background: var(--surface); border-color: var(--line); color: var(--ink-soft); }
 .btn-secondary:hover { background: var(--surface-soft); color: var(--ink); }
 
+@media (hover: hover) and (pointer: fine) {
+  .btn, .site-menu-toggle { transition: transform 140ms var(--ease-out); }
+  .btn:active, .site-menu-toggle:active { transform: scale(.97); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-card, .btn, .site-menu-toggle { transition: none; }
+  .feature-card:hover { transform: none; }
+}
+
 .hero-panel { background: var(--ink); color: #fff; padding: 28px; position: relative; overflow: hidden; }
 .hero-panel::after { content: ""; width: 170px; height: 170px; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; position: absolute; right: -62px; bottom: -62px; }
-.status-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 48px; }
+.status-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
 .status-pill { border: 1px solid rgba(255,255,255,.25); border-radius: 999px; color: #d8f4dd; font-size: .78rem; font-weight: 700; letter-spacing: .06em; padding: 6px 10px; text-transform: uppercase; }
 .hero-panel .label { color: #bdccc4; font-size: .92rem; }
-.hero-number { display: block; color: #b8edc3; font: 700 clamp(4.5rem, 10vw, 7rem)/.85 "Asap", sans-serif; letter-spacing: -.08em; margin: 12px 0 16px; }
-.hero-panel p { color: #e4ece7; max-width: 280px; }
-.hero-meta { border-top: 1px solid rgba(255,255,255,.2); color: #bdccc4; font-size: .86rem; margin-top: 32px; padding-top: 14px; }
+.hero-number { display: block; color: #b8edc3; font: 700 clamp(4.5rem, 10vw, 7rem)/.85 "Asap", sans-serif; letter-spacing: -.08em; margin: 12px 0 20px; }
+.hero-selection-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.hero-selection-facts > div { display: flex; flex-direction: column; gap: 4px; border-top: 1px solid rgba(255,255,255,.25); padding-top: 9px; }
+.hero-selection-facts strong { color: #fff; font: 700 1.35rem/1 "Asap", sans-serif; }
+.hero-selection-facts span { color: #d5e0da; font-size: .84rem; line-height: 1.25; }
+.hero-panel .hero-selection-note { color: #e4ece7; font-size: .88rem; margin: 15px 0 0; }
+.hero-meta { border-top: 1px solid rgba(255,255,255,.2); color: #d5e0da; font-size: .82rem; line-height: 1.4; margin-top: 17px; padding-top: 13px; }
+.hero-panel-link { display: inline-block; color: #c8f0d0; font-size: .87rem; font-weight: 700; margin-top: 14px; position: relative; text-decoration-thickness: 1px; text-underline-offset: 3px; z-index: 1; }
+.hero-panel-link:hover { color: #fff; }
+.hero-selection-detail { border-top: 1px solid rgba(255,255,255,.2); margin-top: 12px; position: relative; z-index: 1; }
+.hero-selection-detail summary { color: #c8f0d0; cursor: pointer; font-size: .82rem; font-weight: 700; padding: 11px 0 2px; }
+.hero-selection-detail p { color: #d5e0da; font-size: .8rem; line-height: 1.4; margin: 10px 0 0; max-width: none; }
 
 .section { margin-top: 68px; }
 .section-heading { align-items: end; display: flex; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
@@ -134,8 +154,8 @@ p { margin: 0 0 14px; }
 .metric-note p:last-child { margin-bottom: 0; }
 
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.feature-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; display: flex; flex-direction: column; min-height: 210px; padding: 24px; text-decoration: none; }
-.feature-card:hover { border-color: #9bbda5; box-shadow: var(--shadow); transform: translateY(-2px); transition: .18s ease; }
+.feature-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; display: flex; flex-direction: column; min-height: 210px; padding: 24px; text-decoration: none; transition: border-color 180ms ease, box-shadow 180ms var(--ease-out), transform 180ms var(--ease-out); }
+.feature-card:hover { border-color: #9bbda5; box-shadow: var(--shadow); transform: translateY(-2px); }
 .feature-card .feature-kicker { color: var(--green-dark); font: 700 .75rem/1.2 "Asap", sans-serif; letter-spacing: .1em; text-transform: uppercase; }
 .feature-card h3 { color: var(--ink); margin-top: 18px; }
 .feature-card p { color: var(--ink-soft); }
