@@ -11,13 +11,13 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 | 1 | Capa | 0:25 |
 | 2 | Contexto — O problema: ler a aprendizagem em turmas heterogêneas | 0:45 |
 | 3 | Objetivo geral — O que o trabalho propõe | 0:35 |
-| 4 | Problema de pesquisa — Pergunta de pesquisa | 0:20 |
+| 4 | Problema de pesquisa — Pergunta de pesquisa | 0:30 |
 | 5 | Base conceitual — Cinco distinções interpretativas | 1:10 |
 | 6 | Didática da matemática — Acertar ou errar não revela o tipo de erro | 0:45 |
 | 7 | Objetivos específicos — Quatro objetivos, quatro produtos | 0:45 |
 | 8 | Método — Revisão sistemática: busca em três camadas | 0:45 |
 | 9 | Fontes — Quatro bases de indexação complementares | 0:25 |
-| 10 | Fluxo prisma — Fluxograma de seleção | 1:10 |
+| 10 | Fluxo prisma — Fluxograma de seleção | 1:05 |
 | 11 | Seleção original — 15 estudos na seleção; 14 textos recuperados | 0:35 |
 | 12 | Corte de relevância — O corte 4,0 é heurístico: havia elegíveis abaixo dele | 1:00 |
 | 13 | Qualidade metodológica — MMAT conferido: critério a critério, sem nota global | 0:45 |
@@ -29,7 +29,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 | 19 | Evidências e limites — Exemplos de limitações nos estudos consultados | 0:55 |
 | 20 | Resultado — oe3 — Da evidência aos requisitos: uma cadeia rastreável | 1:00 |
 | 21 | Arquitetura e saída — O professor vê indícios e incerteza, não um veredito | 1:15 |
-| 22 | Oe3 e oe4 — Regras do protocolo proposto | 1:15 |
+| 22 | Oe3 e oe4 — Regras do protocolo proposto | 1:10 |
 | 23 | Conclusão — Resposta: uma especificação verificável antes dos dados | 1:05 |
 | 24 | Encerramento | 0:15 |
 
@@ -49,13 +49,13 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Mostrar:** caixa central com o objetivo geral; depois PARA QUÊ e ESCOPO.
 
-**Fala:** O objetivo é especificar, com base na literatura, um protótipo que apresente indícios de desempenho e incerteza por estudante e habilidade. O escopo é documental: não inclui protótipo validado nem avaliação de eficácia.
+**Fala:** O objetivo é especificar, com base na literatura, um protótipo que apresente indícios de desempenho e incerteza por estudante e habilidade, sem substituir o julgamento docente. Escopo documental: sem protótipo validado ou avaliação de eficácia.
 
-## 4. Problema de pesquisa — Pergunta de pesquisa — 0:20
+## 4. Problema de pesquisa — Pergunta de pesquisa — 0:30
 
 **Mostrar:** ler a pergunta inteira, sem paráfrase.
 
-**Fala:** A pergunta é como estruturar essa especificação a partir das evidências e técnicas identificadas. A resposta organiza requisitos rastreáveis; não escolhe um modelo vencedor.
+**Fala:** A pergunta é: “Como estruturar uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática a partir das evidências e técnicas computacionais identificadas na literatura?” Busco requisitos rastreáveis, não um modelo vencedor.
 
 ## 5. Base conceitual — Cinco distinções interpretativas — 1:10
 
@@ -87,7 +87,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Fala:** As fontes foram Semantic Scholar, OpenAlex, Crossref e CORE. Após remover 29 duplicatas, restaram 11.875 registros. As contagens indicam a origem da versão mantida, não cobertura exclusiva.
 
-## 10. Fluxo prisma — Fluxograma de seleção — 1:10
+## 10. Fluxo prisma — Fluxograma de seleção — 1:05
 
 **Mostrar:** percorrer o fluxograma de cima para baixo, apontando cada caixa.
 
@@ -103,7 +103,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Mostrar:** as três barras; o número 4,0; o aviso de limitação.
 
-**Fala:** O corte 4,0 priorizou a leitura, mas havia elegíveis abaixo dele: 13 de 45 entre 3,75 e 3,95; 29 de 54 na seleção dirigida entre 3,50 e 3,74; e 5 de 30 na amostra entre 3,00 e 3,49. Como os desenhos diferem, não somo proporções nem estimo perda total. O recorte não é censo, e o escore mede relevância, não qualidade.
+**Fala:** O corte 4,0 priorizou a leitura, mas havia elegíveis abaixo dele: 13 de 45 no censo entre 3,75 e 3,95; 29 de 54 na seleção dirigida entre 3,50 e 3,74; e 5 de 30 na amostra entre 3,00 e 3,49. Como os desenhos diferem, não somo proporções nem estimo perda total. O recorte não é censo, e o escore mede relevância, não qualidade.
 
 ## 13. Qualidade metodológica — MMAT conferido: critério a critério, sem nota global — 0:45
 
@@ -127,7 +127,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Mostrar:** as três colunas e os códigos R e F de cada uma; o rodapé de equidade.
 
-**Fala:** Os riscos viraram requisitos. Tecnicamente, R20 registra quando o desfecho é definido e F03 bloqueia vazamento. Pedagogicamente, previsão não deve ser chamada de proficiência; o professor interpreta. Eticamente, prevê-se finalidade, minimização e pseudonimização, considerando o art. 14 da LGPD para crianças e adolescentes. R23, equidade, não foi operacionalizado sem colunas de subgrupo aprovadas.
+**Fala:** Os riscos viraram requisitos. Tecnicamente, R20 registra quando o desfecho é definido e quais atributos estão disponíveis; F03 bloqueia vazamento. Pedagogicamente, previsão não deve ser chamada de proficiência; o professor interpreta. Eticamente, prevê-se finalidade, minimização e pseudonimização, considerando o art. 14 da LGPD para crianças e adolescentes. R23, equidade, não foi operacionalizado sem colunas de subgrupo aprovadas.
 
 ## 17. Síntese — O que a evidência permite especificar — 0:45
 
@@ -139,13 +139,13 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Mostrar:** as duas colunas; o rodapé de limitações.
 
-**Fala:** O TCC entrega mapa auditável e especificação rastreável, mas não demonstra eficácia nem validação escolar. Limites: revisor único; triagem e extração apoiadas por IA; 14 de 15 textos recuperados; elegíveis abaixo do corte; e ausência de aplicação com participantes. O autor conferiu o MMAT; componentes mistos permanecem assistidos por IA.
+**Fala:** O TCC entrega mapa auditável e especificação rastreável, mas não demonstra eficácia nem validação escolar. Limites: revisor único; triagem e extração apoiadas por IA; 14 de 15 textos recuperados; elegíveis abaixo do corte; e ausência de aplicação com participantes. O autor conferiu, critério a critério, o MMAT dos 14 textos; nos três estudos mistos, componentes seguem assistidos por IA.
 
 ## 19. Evidências e limites — Exemplos de limitações nos estudos consultados — 0:55
 
 **Mostrar:** os dois cartões: relato e implicação de cada um.
 
-**Fala:** Dois exemplos ilustram limites, sem indicar frequência. He et al. relatam oito turmas de 45 e amostras de 90 por comparação sem esclarecer a relação; um professor atende as duas turmas de controle, o que motiva declarar denominador e unidade de análise. Nyantah et al. descrevem alocação de formas distintas, grupos diferentes no pré-teste e intervenção combinada; não se pode atribuir o resultado à animação isolada.
+**Fala:** Dois exemplos ilustram limites, sem indicar frequência. He et al. relatam oito turmas de 45 e amostras de 90 por comparação sem esclarecer a relação; um professor atende as duas turmas de controle, o que motiva declarar denominador e unidade de análise. Nyantah et al. descrevem alocação como aleatória e quase experimental; os grupos já diferiam no pré-teste e a intervenção combinava animação e jigsaw. Não se atribui o resultado à animação isolada.
 
 ## 20. Resultado — oe3 — Da evidência aos requisitos: uma cadeia rastreável — 1:00
 
@@ -159,7 +159,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Fala:** A arquitetura cobre ingestão (F01), preparação (F02), modelagem (F03), avaliação (F05) e apresentação com revisão docente (F04 e F06); F07 registra e exporta. A saída fictícia mostra 4 acertos em 6, taxa 0,67 e intervalo de Wilson de 95% entre 0,30 e 0,90. Não permite concluir sobre o estudante; a média das probabilidades previstas não tem intervalo próprio, calibração não foi examinada e o alerta de risco está desabilitado. A professora decide o próximo passo.
 
-## 22. Oe3 e oe4 — Regras do protocolo proposto — 1:15
+## 22. Oe3 e oe4 — Regras do protocolo proposto — 1:10
 
 **Mostrar:** painel esquerdo, condições i a iii; painel direito, regra docente e conferência técnica.
 

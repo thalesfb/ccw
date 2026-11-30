@@ -94,7 +94,7 @@ class: content-slide tcc-objective-general-slide
 <!--
 [0:35] MOSTRAR: caixa central com o objetivo geral; depois PARA QUÊ e ESCOPO.
 
-FALA: O objetivo é especificar, com base na literatura, um protótipo que apresente indícios de desempenho e incerteza por estudante e habilidade. O escopo é documental: não inclui protótipo validado nem avaliação de eficácia.
+FALA: O objetivo é especificar, com base na literatura, um protótipo que apresente indícios de desempenho e incerteza por estudante e habilidade, sem substituir o julgamento docente. Escopo documental: sem protótipo validado ou avaliação de eficácia.
 -->
 
 ---
@@ -109,9 +109,9 @@ class: content-slide tcc-problem-slide
 <div class="rq-grid tcc-question-grid"><p class="tcc-question-text">Como estruturar uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática a partir das evidências e técnicas computacionais identificadas na literatura?</p></div>
 
 <!--
-[0:20] MOSTRAR: ler a pergunta inteira, sem paráfrase.
+[0:30] MOSTRAR: ler a pergunta inteira, sem paráfrase.
 
-FALA: A pergunta é como estruturar essa especificação a partir das evidências e técnicas identificadas. A resposta organiza requisitos rastreáveis; não escolhe um modelo vencedor.
+FALA: A pergunta é: “Como estruturar uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática a partir das evidências e técnicas computacionais identificadas na literatura?” Busco requisitos rastreáveis, não um modelo vencedor.
 -->
 
 ---
@@ -257,7 +257,7 @@ class: image-slide tcc-prisma-slide
 <img src="/images/prisma_flow.png" alt="Fluxograma de seleção dos estudos da revisão" aria-describedby="prisma-flow-description" class="feature-image prisma-image tcc-prisma-image" />
 
 <!--
-[1:10] MOSTRAR: percorrer o fluxograma de cima para baixo, apontando cada caixa.
+[1:05] MOSTRAR: percorrer o fluxograma de cima para baixo, apontando cada caixa.
 
 FALA: O fluxo parte de 11.904 registros; após 29 duplicatas, 11.875 foram triados. Regras automáticas excluíram 9.393, em geral por resumo ausente ou curto. Dos 2.482 priorizados, o corte 4,0 deixou 18; um saiu após o resumo. Dois dos 17 relatórios procurados não foram recuperados. Quinze textos foram avaliados; um protocolo sem resultados saiu. A seleção original manteve 15 estudos.
 -->
@@ -315,7 +315,7 @@ class: content-slide tcc-score-slide
 <!--
 [1:00] MOSTRAR: as três barras; o número 4,0; o aviso de limitação.
 
-FALA: O corte 4,0 priorizou a leitura, mas havia elegíveis abaixo dele: 13 de 45 entre 3,75 e 3,95; 29 de 54 na seleção dirigida entre 3,50 e 3,74; e 5 de 30 na amostra entre 3,00 e 3,49. Como os desenhos diferem, não somo proporções nem estimo perda total. O recorte não é censo, e o escore mede relevância, não qualidade.
+FALA: O corte 4,0 priorizou a leitura, mas havia elegíveis abaixo dele: 13 de 45 no censo entre 3,75 e 3,95; 29 de 54 na seleção dirigida entre 3,50 e 3,74; e 5 de 30 na amostra entre 3,00 e 3,49. Como os desenhos diferem, não somo proporções nem estimo perda total. O recorte não é censo, e o escore mede relevância, não qualidade.
 -->
 
 ---
@@ -435,7 +435,7 @@ class: content-slide tcc-axes-slide
 <!--
 [0:50] MOSTRAR: as três colunas e os códigos R e F de cada uma; o rodapé de equidade.
 
-FALA: Os riscos viraram requisitos. Tecnicamente, R20 registra quando o desfecho é definido e F03 bloqueia vazamento. Pedagogicamente, previsão não deve ser chamada de proficiência; o professor interpreta. Eticamente, prevê-se finalidade, minimização e pseudonimização, considerando o art. 14 da LGPD para crianças e adolescentes. R23, equidade, não foi operacionalizado sem colunas de subgrupo aprovadas.
+FALA: Os riscos viraram requisitos. Tecnicamente, R20 registra quando o desfecho é definido e quais atributos estão disponíveis; F03 bloqueia vazamento. Pedagogicamente, previsão não deve ser chamada de proficiência; o professor interpreta. Eticamente, prevê-se finalidade, minimização e pseudonimização, considerando o art. 14 da LGPD para crianças e adolescentes. R23, equidade, não foi operacionalizado sem colunas de subgrupo aprovadas.
 -->
 
 ---
@@ -484,7 +484,7 @@ class: content-slide tcc-boundary-slide
 <!--
 [0:40] MOSTRAR: as duas colunas; o rodapé de limitações.
 
-FALA: O TCC entrega mapa auditável e especificação rastreável, mas não demonstra eficácia nem validação escolar. Limites: revisor único; triagem e extração apoiadas por IA; 14 de 15 textos recuperados; elegíveis abaixo do corte; e ausência de aplicação com participantes. O autor conferiu o MMAT; componentes mistos permanecem assistidos por IA.
+FALA: O TCC entrega mapa auditável e especificação rastreável, mas não demonstra eficácia nem validação escolar. Limites: revisor único; triagem e extração apoiadas por IA; 14 de 15 textos recuperados; elegíveis abaixo do corte; e ausência de aplicação com participantes. O autor conferiu, critério a critério, o MMAT dos 14 textos; nos três estudos mistos, componentes seguem assistidos por IA.
 -->
 
 ---
@@ -507,7 +507,7 @@ class: content-slide tcc-gaps-slide
 <!--
 [0:55] MOSTRAR: os dois cartões: relato e implicação de cada um.
 
-FALA: Dois exemplos ilustram limites, sem indicar frequência. He et al. relatam oito turmas de 45 e amostras de 90 por comparação sem esclarecer a relação; um professor atende as duas turmas de controle, o que motiva declarar denominador e unidade de análise. Nyantah et al. descrevem alocação de formas distintas, grupos diferentes no pré-teste e intervenção combinada; não se pode atribuir o resultado à animação isolada.
+FALA: Dois exemplos ilustram limites, sem indicar frequência. He et al. relatam oito turmas de 45 e amostras de 90 por comparação sem esclarecer a relação; um professor atende as duas turmas de controle, o que motiva declarar denominador e unidade de análise. Nyantah et al. descrevem alocação como aleatória e quase experimental; os grupos já diferiam no pré-teste e a intervenção combinava animação e jigsaw. Não se atribui o resultado à animação isolada.
 -->
 
 ---
@@ -597,7 +597,7 @@ class: content-slide tcc-rules-slide
 <div class="tcc-caption">Fluxogramas 2 e 3 do TCC. Nenhuma das regras foi aplicada: não houve treinamento com dados reais nem painel docente.</div>
 
 <!--
-[1:15] MOSTRAR: painel esquerdo, condições i a iii; painel direito, regra docente e conferência técnica.
+[1:10] MOSTRAR: painel esquerdo, condições i a iii; painel direito, regra docente e conferência técnica.
 
 FALA: Antes de dados reais, defini regressão logística regularizada como referência. Um modelo mais complexo precisa melhorar a perda logarítmica com intervalo de 95% por reamostragem pareada por estudante, não piorar Brier nem erro de calibração, e oferecer explicação local conferível; caso contrário, fica a referência. No OE4, cinco docentes avaliam cada requisito em duas rodadas; exige-se ao menos quatro notas 3 ou 4 por dimensão e nenhum problema crítico. A conferência técnica é separada. Nada foi aplicado; isso depende de parecer ético.
 -->
