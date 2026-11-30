@@ -302,8 +302,7 @@ small { font-size: 0.73rem; }
 .slidev-layout:not(.cover-page)::before,
 .slidev-layout:not(.cover-page)::after { content: none !important; }
 .slidev-layout.content-slide > h1,
-.slidev-layout.image-slide > h1 { max-width: 100%; margin: 0 auto 1.1rem; text-align: center; font-size: 2.45rem; line-height: 1.02; letter-spacing: -0.045em; }
-.slidev-layout .slide-kicker { display: none; }
+.slidev-layout.image-slide > h1 { max-width: 100%; margin: 0 0 0.65rem; text-align: left; font-size: 2.4rem; line-height: 1.04; letter-spacing: -0.045em; }
 .slidev-layout.content-slide > * { position: relative; z-index: 1; }
 
 .tcc-question-grid { display: flex; min-height: 20.5rem; align-items: center; margin-top: 0.35rem; padding: 1.6rem 2rem; border-left: 0.35rem solid #2d707e; background: #f3f8fa; }
@@ -571,8 +570,9 @@ small { font-size: 0.73rem; }
 .tcc-source-grid small { display: block; margin-top: 0.38rem; color: #52616d; font-size: 0.75rem; }
 
 .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
-.slidev-layout.tcc-prisma-slide { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 !important; background: #fff !important; }
-.tcc-prisma-slide .tcc-prisma-image { display: block; width: 100%; height: 100%; max-width: none !important; max-height: none !important; margin: 0; object-fit: contain; }
+.slidev-layout.tcc-prisma-slide { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; padding: 2.1rem 3.2rem 1.35rem !important; background: #fff !important; }
+.tcc-prisma-slide > .my-auto { display: flex; flex: 1 1 0; flex-direction: column; min-height: 0; margin: 0 !important; }
+.tcc-prisma-slide .tcc-prisma-image { display: block; flex: 1 1 0; min-height: 0; width: 100%; height: 0; max-width: none !important; max-height: none !important; margin: 0 auto; object-fit: contain; }
 .tcc-prisma-slide .source-note { display: none; }
 
 .tcc-growth-layout { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 1.6rem; align-items: center; min-height: 20.5rem; margin-top: 0.25rem; }
@@ -1100,13 +1100,21 @@ small { font-size: 0.73rem; }
   font-family: 'Times New Roman', 'Nimbus Roman', Times, serif !important;
 }
 
-/* Composição vertical: usar o palco disponível sem alterar os slides excepcionais. */
+/* Slidev wraps Markdown slide bodies in .my-auto; make that wrapper the shared stage. */
 .slidev-layout.content-slide:not(.tcc-objectives-slide) {
   display: flex;
   flex-direction: column;
 }
 
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > :is(
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 100%;
+  margin: 0 !important;
+}
+
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > :is(
   .tcc-challenge-layout,
   .tcc-objective-layout,
   .tcc-question-grid,
@@ -1145,18 +1153,18 @@ small { font-size: 0.73rem; }
   line-height: 1;
 }
 
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > .tcc-challenge-layout,
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > .tcc-objective-layout {
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .tcc-challenge-layout,
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .tcc-objective-layout {
   align-items: center;
 }
 
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > .interpretation-ladder {
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .interpretation-ladder {
   align-content: center;
 }
 
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > .tcc-question-grid,
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > .tcc-source-grid,
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > .tcc-gaps-grid {
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .tcc-question-grid,
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .tcc-source-grid,
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .tcc-gaps-grid {
   align-content: stretch;
 }
 
@@ -1319,7 +1327,7 @@ small { font-size: 0.73rem; }
 .chain-node span { color: #1f2a37 !important; font-size: 0.8rem; }
 .chain-node.chain-key { border-color: var(--def-navy); background: var(--def-navy); }
 .chain-node.chain-key small, .chain-node.chain-key strong, .chain-node.chain-key span { color: #ffffff !important; }
-.tcc-specification-slide .tcc-spec-layout { min-height: 0; margin-top: 0; align-items: start; }
+.tcc-specification-slide .tcc-spec-layout { min-height: 0; margin-top: 0; align-items: center; }
 .tcc-specification-slide .tcc-requirement-examples p { margin-top: 0.5rem; font-size: 0.86rem; }
 .tcc-specification-slide .tcc-spec-delivery p { font-size: 0.9rem; line-height: 1.22; }
 
@@ -1393,14 +1401,12 @@ small { font-size: 0.73rem; }
 
 /* Section signposting: reveal the existing labels without changing slide flow. */
 .slidev-layout:not(.cover-page) .slide-kicker {
-  position: absolute;
-  top: 0.62rem;
-  left: 3.5rem;
-  z-index: 3;
+  position: static;
+  align-self: flex-start;
   display: inline-flex;
   align-items: center;
   width: max-content;
-  margin: 0;
+  margin: 0 0 0.42rem;
   padding: 0.2rem 0.48rem;
   border: 0;
   border-left: 0.16rem solid #27834f;
@@ -1408,6 +1414,17 @@ small { font-size: 0.73rem; }
   color: #304b78 !important;
   font: 700 0.62rem/1.1 'Asap', 'Arial', sans-serif;
   letter-spacing: 0.11em;
+}
+
+.slidev-layout.content-slide h1:not(.sr-only),
+.slidev-layout.image-slide h1:not(.sr-only) {
+  align-self: stretch;
+  width: 100%;
+  margin: 0 0 0.65rem !important;
+  text-align: left !important;
+  font-size: 2.4rem;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
 }
 
 .slidev-layout .tcc-caption {
