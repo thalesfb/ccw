@@ -125,6 +125,9 @@ p { margin: 0 0 14px; }
 .hero-meta { border-top: 1px solid rgba(255,255,255,.2); color: #d5e0da; font-size: .82rem; line-height: 1.4; margin-top: 17px; padding-top: 13px; }
 .hero-panel-link { display: inline-block; color: #c8f0d0; font-size: .87rem; font-weight: 700; margin-top: 14px; position: relative; text-decoration-thickness: 1px; text-underline-offset: 3px; z-index: 1; }
 .hero-panel-link:hover { color: #fff; }
+.hero-selection-detail { border-top: 1px solid rgba(255,255,255,.2); margin-top: 12px; position: relative; z-index: 1; }
+.hero-selection-detail summary { color: #c8f0d0; cursor: pointer; font-size: .82rem; font-weight: 700; padding: 11px 0 2px; }
+.hero-selection-detail p { color: #d5e0da; font-size: .8rem; line-height: 1.4; margin: 10px 0 0; max-width: none; }
 
 .section { margin-top: 68px; }
 .section-heading { align-items: end; display: flex; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
