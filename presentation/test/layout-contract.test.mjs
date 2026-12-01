@@ -30,8 +30,21 @@ test('the objectives roadmap uses the available vertical stage', () => {
 
 test('remaining content slides fill a shared vertical stage without touching the exceptions', () => {
   assert.match(css, /\.slidev-layout\.content-slide:not\(\.tcc-objectives-slide\)\s*\{[^}]*display:\s*flex;[^}]*flex-direction:\s*column;/)
-  assert.match(css, /\.slidev-layout\.content-slide:not\(\.tcc-objectives-slide\)\s*>\s*:is\([\s\S]*\.tcc-next-layout\s*\)\s*\{[\s\S]*flex:\s*1 1 auto;[\s\S]*min-height:\s*22rem;/)
+  assert.match(css, /\.slidev-layout\.content-slide:not\(\.tcc-objectives-slide\)\s*>\s*\.my-auto\s*>\s*:is\([\s\S]*\.tcc-next-layout\s*\)\s*\{[\s\S]*flex:\s*1 1 auto;[\s\S]*min-height:\s*22rem;/)
   assert.doesNotMatch(css, /\.slidev-layout\.tcc-prisma-slide\s*\{[^}]*flex:\s*1 1 auto;/)
+})
+
+test('content slide headers use an in-flow left-aligned title hierarchy', () => {
+  assert.match(css, /\.slidev-layout:not\(\.cover-page\) \.slide-kicker\s*\{[^}]*position:\s*static;[^}]*display:\s*inline-flex;/)
+  assert.match(css, /\.slidev-layout\.content-slide\s+h1:not\(\.sr-only\),[\s\S]*?\.slidev-layout\.image-slide\s+h1:not\(\.sr-only\)\s*\{[^}]*text-align:\s*left(?:\s*!important)?;/)
+  const prismaSlide = slides.split('class: image-slide tcc-prisma-slide')[1]?.split('<!--')[0] ?? ''
+  assert.match(prismaSlide, /<h1>Fluxo PRISMA da seleção<\/h1>/)
+  assert.doesNotMatch(prismaSlide, /<h1 class="sr-only">/)
+})
+
+test('content-stage wrapper fills the frame so body and notes share one vertical rhythm', () => {
+  assert.match(css, /\.slidev-layout\.content-slide:not\(\.tcc-objectives-slide\)\s*>\s*\.my-auto\s*\{[^}]*display:\s*flex;[^}]*flex-direction:\s*column;[^}]*min-height:\s*100%;/)
+  assert.match(css, /\.slidev-layout\.content-slide:not\(\.tcc-objectives-slide\)\s*>\s*\.my-auto\s*>\s*:is\([\s\S]*\.tcc-next-layout\s*\)\s*\{[^}]*flex:\s*1 1 auto;/)
 })
 
 test('key narrative slides use the shared inline SVG icon system', () => {

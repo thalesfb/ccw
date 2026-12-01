@@ -251,7 +251,7 @@ class: image-slide tcc-prisma-slide
 
 <div class="slide-kicker">09 / FLUXO PRISMA</div>
 
-<h1 class="sr-only">Representação operacional do processo de seleção, com referência ao PRISMA 2020</h1>
+<h1>Fluxo PRISMA da seleção</h1>
 <p class="sr-only" id="prisma-flow-description">Fluxo: 11.904 registros identificados; 29 duplicatas removidas; 11.875 triados; 9.393 excluídos na triagem; 2.482 priorizados; 2.464 excluídos na priorização; 18 relatórios na lista; 1 excluído após resumo; 17 relatórios procurados; 2 não recuperados; 15 avaliados em texto completo; 1 protocolo excluído; 14 textos recuperados; 15 estudos na seleção original.</p>
 
 <img src="/images/prisma_flow.png" alt="Fluxograma de seleção dos estudos da revisão" aria-describedby="prisma-flow-description" class="feature-image prisma-image tcc-prisma-image" />
