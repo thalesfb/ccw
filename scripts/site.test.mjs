@@ -33,6 +33,12 @@ for (const page of expectedPages) {
 }
 
 const homepage = read('index.html');
+assert.match(homepage, /<body class="home-page">/, 'the overview must use its scoped editorial layout');
+assert.match(homepage, /class="metric-grid home-metric-band"/, 'the overview metrics must read as one continuous band');
+assert.match(homepage, /class="home-path-layout"[\s\S]*class="home-path-primary"[\s\S]*class="home-path-list"/, 'the main research route must have a distinct visual weight from secondary routes');
+assert.match(homepage, /<ol class="result-ledger">[\s\S]*class="result-entry"/, 'objective results must use a sequential evidence ledger');
+assert.match(homepage, /class="section home-scope"[\s\S]*class="home-scope-main"[\s\S]*class="home-scope-pending"/, 'scope and pending work must use distinct editorial surfaces');
+assert.doesNotMatch(homepage, /class="feature-card"|class="surface-card"/, 'the overview must avoid repeating the same feature-card pattern');
 assert.match(homepage, /Ver MMAT · conferido em 13\/11\/2026/i, 'the homepage must promote the current dated MMAT review');
 assert.doesNotMatch(homepage, /MMAT histórico \(referência\)/i, 'the homepage must not present the historical page as current');
 assert.match(homepage, /15 estudos empíricos integram a seleção original/i, 'the homepage must identify the 15-study selection as historical');
