@@ -35,7 +35,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 ## 1. Capa — 0:25
 
-**Mostrar:** título e a faixa inferior (revisão, 15 estudos, especificação conceitual).
+**Mostrar:** título e recorte empírico: 15 estudos na seleção original, 14 textos completos recuperados e a ressalva sobre Sokkhey.
 
 **Fala:** Boa tarde. Este TCC reúne uma revisão sistemática de técnicas computacionais no ensino de matemática e a especificação documental de um protótipo para apoiar a interpretação docente. Não apresenta sistema validado em escola.
 
