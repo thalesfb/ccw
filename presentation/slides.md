@@ -644,7 +644,7 @@ class: closing-slide
     </div>
     <p>A avaliação com docentes permanece como etapa futura do trabalho.</p>
   </div>
-  <div class="closing-main">
+  <div class="closing-copy">
     <span class="closing-kicker">TRABALHO DE CONCLUSÃO DE CURSO</span>
     <h1>Obrigado.</h1>
     <h2>Perguntas e discussão</h2>

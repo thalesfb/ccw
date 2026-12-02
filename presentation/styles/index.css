@@ -2318,16 +2318,17 @@ small { font-size: 0.73rem; }
   line-height: 1.4;
 }
 
-.closing-main {
+.closing-copy {
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding: 3.5rem 4.4rem;
+  border-left: 0;
   background: var(--deck-paper);
   text-align: left;
 }
 
-.slidev-layout.closing-slide .closing-main h1 {
+.slidev-layout.closing-slide .closing-copy h1 {
   margin: 0.7rem 0 0.3rem !important;
   color: var(--deck-ink) !important;
   font-size: 4.2rem;
@@ -2335,14 +2336,14 @@ small { font-size: 0.73rem; }
   text-align: left;
 }
 
-.slidev-layout.closing-slide .closing-main h2 {
+.slidev-layout.closing-slide .closing-copy h2 {
   margin: 0;
   color: #4d6170 !important;
   font-size: 1.32rem;
   text-align: left;
 }
 
-.closing-main .close-title {
+.closing-copy .close-title {
   max-width: 42rem;
   margin: 1.25rem 0 1.5rem;
   color: #425767 !important;
@@ -2351,9 +2352,9 @@ small { font-size: 0.73rem; }
   text-align: left;
 }
 
-.closing-main .close-title strong { color: var(--deck-ink); }
+.closing-copy .close-title strong { color: var(--deck-ink); }
 
-.closing-main .closing-resource {
+.closing-copy .closing-resource {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   gap: 0.9rem 1.2rem;
@@ -2364,7 +2365,7 @@ small { font-size: 0.73rem; }
   background: transparent;
 }
 
-.closing-main .close-repository {
+.closing-copy .close-repository {
   grid-column: 1;
   grid-row: 1 / span 2;
   gap: 0;
@@ -2377,9 +2378,9 @@ small { font-size: 0.73rem; }
   background: #fff;
 }
 
-.closing-main .close-repository-copy { display: none; }
+.closing-copy .close-repository-copy { display: none; }
 
-.closing-main .close-sources {
+.closing-copy .close-sources {
   grid-column: 2;
   margin: 0;
   color: #53616b !important;
