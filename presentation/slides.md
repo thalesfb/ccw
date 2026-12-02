@@ -18,28 +18,23 @@ transition: slide-left
 mdc: true
 ---
 
-<div class="cover-art cover-art-top-left" aria-hidden="true">∫ f(x) · dx = e<sup>nt</sup> = g(x)<br>f(x) = ∫ f′(x) dx</div>
-<div class="cover-art cover-art-top" aria-hidden="true">∂² / ∂x² &nbsp;&nbsp; lim Δx→0</div>
-<div class="cover-art cover-art-top-right" aria-hidden="true">P = {2, 1, 3} &nbsp; M = [a<sub>ij</sub>]<br>A = [a₁&nbsp; a₂&nbsp; a₃]</div>
-<div class="cover-art cover-art-left" aria-hidden="true">x − z<br>────── · dx<br>2πr + 1</div>
-<div class="cover-art cover-art-right" aria-hidden="true">A = [a₁&nbsp; a₂&nbsp; a₃]<br>△ ABC &nbsp;&nbsp; ∂f / ∂x</div>
-<div class="cover-art cover-art-bottom-left" aria-hidden="true">R₀ = hθ<sup>2</sup> / 2<br>y = (x − 1)²</div>
-<div class="cover-art cover-art-bottom" aria-hidden="true">∫∫ R f(x,y) dA</div>
-<div class="cover-art cover-art-bottom-right" aria-hidden="true">n = −√(a²x²)<br>sin(x) = Δπ / n</div>
-
 <div class="ifc-mark" aria-label="Instituto Federal Catarinense — Campus Videira">
   <img class="ifc-logo" src="/branding/ifc-campus-videira-horizontal.png" alt="Instituto Federal Catarinense — Campus Videira">
 </div>
 
 <div class="cover-slide">
-  <h1>Ensino Personalizado de Matemática:<br><span class="cover-subtitle">revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</span></h1>
+  <span class="cover-kicker">TRABALHO DE CONCLUSÃO DE CURSO</span>
+  <h1>Ensino Personalizado<br>de Matemática</h1>
+  <p class="cover-subtitle">Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
   <div class="cover-credits">
-    <strong>Trabalho de Conclusão de Curso (TCC)</strong><br>
-    <span class="cover-author">Thales Ferreira Batista<br>Ciência da Computação</span>
-    <span class="cover-supervision">Orientador: Prof. Dr. Rafael Zanin<br>Coorientador: Prof. Dr. Manassés Ribeiro<br>Instituto Federal Catarinense - Campus Videira</span>
+    <div class="cover-author"><strong>Thales Ferreira Batista</strong><span>Ciência da Computação</span></div>
+    <div class="cover-supervision">
+      <div><span>Orientador</span><strong>Prof. Dr. Rafael Zanin</strong></div>
+      <div><span>Coorientador</span><strong>Prof. Dr. Manassés Ribeiro</strong></div>
+    </div>
   </div>
 </div>
-<div class="cover-snapshot">Revisão sistemática · seleção original de 15 estudos · especificação conceitual</div>
+<div class="cover-snapshot"><span>Revisão sistemática</span><span>Seleção original de 15 estudos</span><span>Especificação conceitual</span></div>
 
 <!--
 [0:25] MOSTRAR: título e a faixa inferior (revisão, 15 estudos, especificação conceitual).
@@ -86,7 +81,7 @@ class: content-slide tcc-objective-general-slide
 
 <div class="tcc-objective-layout">
   <div class="tcc-objective-box tcc-action"><span>OBJETO</span><p>Técnicas computacionais aplicadas à educação matemática, 2015–2026.</p></div>
-  <div class="tcc-objective-core">Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.</div>
+  <div class="tcc-objective-core"><span class="objective-label">OBJETIVO GERAL</span><p>Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.</p></div>
   <div class="tcc-objective-box tcc-impact"><span>PARA QUÊ</span><p>Oferecer ao professor indícios de desempenho e de incerteza por habilidade, sem substituir seu julgamento.</p></div>
   <div class="tcc-objective-box tcc-scope"><span>ESCOPO</span><p>Revisão sistemática e especificação documental. Não inclui protótipo validado nem avaliação de eficácia.</p></div>
 </div>
@@ -630,19 +625,20 @@ class: closing-slide
 ---
 
 <div class="closing-slide-content">
-<div class="close-mark" aria-hidden="true">∫</div>
-
-<h1>Obrigado</h1>
-
-<h2>Perguntas e discussão</h2>
-
-<div class="close-rule"></div>
-<div class="close-repository">
-  <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
-  <div class="close-repository-copy"><strong>Aponte a câmera para a fonte pública</strong><span>código, dados derivados e apresentação versionados</span></div>
-</div>
-<p class="close-title"><strong>Ensino Personalizado de Matemática</strong><br>Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
-<p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a> · repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
+  <div class="closing-copy">
+    <span class="closing-kicker">TRABALHO DE CONCLUSÃO DE CURSO</span>
+    <h1>Obrigado.</h1>
+    <h2>Perguntas e discussão</h2>
+    <div class="close-rule"></div>
+    <p class="close-title"><strong>Ensino Personalizado de Matemática</strong><br>Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
+  </div>
+  <div class="closing-resource">
+    <div class="close-repository">
+      <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
+      <div class="close-repository-copy"><strong>Acesse o projeto</strong><span>Código, dados derivados e apresentação versionados</span></div>
+    </div>
+    <p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a><br>Repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
+  </div>
 </div>
 
 <!--
