@@ -36,17 +36,17 @@ mdc: true
   <h1>Ensino Personalizado de Matemática:<br><span class="cover-subtitle">revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</span></h1>
   <div class="cover-rule" aria-hidden="true"></div>
   <div class="cover-credits">
-    <div class="cover-person"><span class="cover-role">Formando</span><strong class="cover-author">Thales Ferreira Batista</strong></div>
-    <div class="cover-person"><span class="cover-role">Orientador</span><strong>Prof. Dr. Rafael Zanin</strong></div>
-    <div class="cover-person"><span class="cover-role">Coorientador</span><strong>Prof. Dr. Manassés Ribeiro</strong></div>
+    <div class="cover-person cover-person-author"><strong class="cover-author">Thales Ferreira Batista</strong></div>
+    <div class="cover-person cover-person-advisor"><span class="cover-role">Orientador</span><strong>Dr. Rafael Antônio Zanin</strong></div>
+    <div class="cover-person cover-person-coadvisor"><span class="cover-role">Coorientador</span><strong>Dr. Manassés Ribeiro</strong></div>
   </div>
-  <p class="cover-place">Instituto Federal Catarinense — Campus Videira · Videira, 4 de dezembro de 2026</p>
+  <p class="cover-place"><span>Instituto Federal Catarinense — Campus Videira</span><time datetime="2026-12-04">4 de dezembro de 2026</time></p>
 </div>
 
 <!--
-[0:25] MOSTRAR: título, subtítulo, formando, orientação e instituição.
+[0:25] MOSTRAR: Título, autoria e orientação.
 
-FALA: Boa tarde. Este TCC reúne uma revisão sistemática de técnicas computacionais no ensino de matemática e a especificação documental de um protótipo para apoiar a interpretação docente. Não apresenta sistema validado em escola.
+FALA: Boa tarde. Sou Thales Ferreira Batista. Neste trabalho, investiguei como as técnicas computacionais podem ajudar o professor a interpretar evidências de desempenho em matemática. Vou mostrar o caminho que vai da revisão da literatura até uma especificação com requisitos, exemplos de saída e critérios para avaliação futura.
 -->
 
 ---
@@ -64,7 +64,7 @@ class: content-slide tcc-challenge-slide
     <p class="tcc-emphasis">Técnicas computacionais podem organizar essas evidências, desde que o professor continue responsável pela interpretação.</p>
   </div>
   <div class="tcc-challenge-list">
-    <div class="tcc-challenge-item tcc-blue"><span class="tcc-line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="11" cy="11" r="3.6"/><circle cx="21" cy="12" r="3"/><path d="M4.5 25c.8-4.1 3.1-6.2 6.5-6.2s5.7 2.1 6.5 6.2M17 20c.9-2.3 2.7-3.6 5.1-3.6 2.5 0 4.4 1.5 5.3 4.4"/></svg></span><p><strong>Turmas heterogêneas:</strong> a média esconde percursos individuais.</p></div>
+    <div class="tcc-challenge-item tcc-blue"><span class="tcc-line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="11" cy="11" r="3.6"/><circle cx="21" cy="12" r="3"/><path d="M4.5 25c.8-4.1 3.1-6.2 6.5-6.2s5.7 2.1 6.5 6.2M17 20c.9-2.3 2.7-3.6 5.1-3.6 2.5 0 4.4 1.5 5.3 4.4"/></svg></span><p><strong>Pontos de partida:</strong> estudantes chegam a níveis diferentes na mesma turma.</p></div>
     <div class="tcc-challenge-item tcc-amber"><span class="tcc-line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l4.8 3M6.5 6.5l2.4 2.4m14.2-2.4-2.4 2.4"/></svg></span><p><strong>Tempo docente:</strong> analisar registros disputa espaço com o planejamento.</p></div>
     <div class="tcc-challenge-item tcc-purple"><span class="tcc-line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m4 10 12-6 12 6-12 6zM4 16l12 6 12-6M4 22l12 6 12-6"/></svg></span><p><strong>Ensino uniforme:</strong> a mesma intervenção não atende necessidades distintas.</p></div>
     <div class="tcc-challenge-item tcc-red"><span class="tcc-line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 5h13a4 4 0 0 1 4 4v18H10a4 4 0 0 0-4 4zM23 27h3a2 2 0 0 0 2-2V9a4 4 0 0 0-4-4"/><path d="M10 11h8m-8 5h8m-8 5h5"/></svg></span><p><strong>Literatura dispersa:</strong> técnicas, alvos e contextos variam entre os estudos.</p></div>
@@ -72,9 +72,9 @@ class: content-slide tcc-challenge-slide
 </div>
 
 <!--
-[0:45] MOSTRAR: frase em destaque à esquerda; depois os quatro cartões, de cima para baixo.
+[0:40] MOSTRAR: Começar pela ideia da média à esquerda. Usar a lista à direita para desenvolver o contexto e retomar o papel do professor.
 
-FALA: Em turmas heterogêneas, a média não mostra a situação de cada estudante nem a força da evidência. A literatura sobre técnicas computacionais também está dispersa. A proposta é organizar indícios para o professor, que mantém a responsabilidade pela interpretação.
+FALA: Uma média resume a turma, mas dois estudantes com a mesma nota podem ter dificuldades diferentes. Esse é o desafio de uma turma em que cada um chega com conhecimentos prévios e ritmos distintos. O professor precisa interpretar os registros e planejar o que fazer, e uma única intervenção pode deixar algumas necessidades de fora. Na pesquisa, existe outro desafio: os estudos usam técnicas, alvos e contextos diferentes. Foi por isso que eu organizei essa literatura e usei os achados para definir como a tecnologia poderia apoiar a interpretação do professor.
 -->
 
 ---
@@ -89,14 +89,14 @@ class: content-slide tcc-objective-general-slide
 <div class="tcc-objective-layout">
   <div class="tcc-objective-box tcc-action"><span>OBJETO</span><p>Técnicas computacionais aplicadas à educação matemática, 2015–2026.</p></div>
   <div class="tcc-objective-core">Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.</div>
-  <div class="tcc-objective-box tcc-impact"><span>PARA QUÊ</span><p>Oferecer ao professor indícios de desempenho e de incerteza por habilidade, sem substituir seu julgamento.</p></div>
+  <div class="tcc-objective-box tcc-impact"><span>PARA QUÊ</span><p>Oferecer ao professor indícios pontuais de desempenho e incerteza por estudante e habilidade.</p></div>
   <div class="tcc-objective-box tcc-scope"><span>ESCOPO</span><p>Revisão sistemática e especificação documental. Não inclui protótipo validado nem avaliação de eficácia.</p></div>
 </div>
 
 <!--
-[0:35] MOSTRAR: caixa central com o objetivo geral; depois PARA QUÊ e ESCOPO.
+[0:50] MOSTRAR: Começar por OBJETO. Desenvolver o objetivo central e ligar PARA QUÊ ao ESCOPO.
 
-FALA: O objetivo é especificar, com base na literatura, um protótipo que apresente indícios de desempenho e incerteza por estudante e habilidade, sem substituir o julgamento docente. Escopo documental: sem protótipo validado ou avaliação de eficácia.
+FALA: Eu parti das pesquisas sobre técnicas computacionais aplicadas à educação matemática, no recorte de 2015 a 2026. Com base nesse mapeamento, propus uma especificação técnica e pedagógica de protótipo. Imagine o professor consultando evidências de uma atividade por estudante e habilidade. A proposta é mostrar o que foi observado e a incerteza dessa leitura, para que o professor decida como ajustar o ensino. É nesse sentido que falo em personalização. O que eu entrego aqui é a revisão e a especificação documental. A validação do protótipo e a avaliação de eficácia ficam para outra etapa.
 -->
 
 ---
@@ -111,9 +111,9 @@ class: content-slide tcc-problem-slide
 <div class="rq-grid tcc-question-grid"><p class="tcc-question-text">Como estruturar uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática a partir das evidências e técnicas computacionais identificadas na literatura?</p></div>
 
 <!--
-[0:30] MOSTRAR: ler a pergunta inteira, sem paráfrase.
+[0:25] MOSTRAR: Acompanhar a pergunta na tela até o trecho sobre as evidências da literatura.
 
-FALA: A pergunta é: “Como estruturar uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática a partir das evidências e técnicas computacionais identificadas na literatura?” Busco requisitos rastreáveis, não um modelo vencedor.
+FALA: A pergunta é: como estruturar uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática a partir das evidências e técnicas computacionais identificadas na literatura? Para responder, eu precisava mostrar de onde vêm os requisitos, que funções os atendem e como verificar se a saída faz sentido para quem ensina.
 -->
 
 ---
@@ -138,9 +138,9 @@ class: content-slide
 <div class="tcc-caption">Elaboração do autor com base em National Research Council (2001), OECD (2023) e Brasil / BNCC (2018); não é uma escala validada.</div>
 
 <!--
-[1:10] MOSTRAR: a escada de 01 a 05, em ordem; ao final, a regra de leitura.
+[1:00] MOSTRAR: Percorrer as cinco distinções e terminar pela regra de leitura.
 
-FALA: Distingo desempenho observado, probabilidade preditiva, proficiência estimada, competência e aprendizagem. Uma previsão depende de alvo e dados; não equivale a proficiência. Proficiência requer modelo de mensuração e validade. Competência envolve mobilizar conhecimentos, habilidades, atitudes e valores. Aqui, aprendizagem significa mudança ao longo do tempo. Uma saída computacional organiza evidências, mas não observa sozinha a aprendizagem nem demonstra eficácia.
+FALA: Desempenho observado é o que o estudante fez numa tarefa, como o número de acertos. Probabilidade preditiva é uma estimativa do modelo para um alvo definido. Proficiência estimada já exige um modelo de mensuração e evidência de validade. Competência envolve mobilizar conhecimentos, habilidades, atitudes e valores em uma situação. Aprendizagem pressupõe mudança ao longo do tempo. Essas distinções mudam o projeto: uma taxa de acertos descreve aquela atividade, e a probabilidade responde à pergunta que o modelo foi treinado para estimar. Para chamar qualquer uma dessas saídas de proficiência ou de aprendizagem, seria preciso apresentar evidência adicional. Isso fica mais claro com um exemplo de sala de aula.
 -->
 
 ---
@@ -169,9 +169,9 @@ class: content-slide tcc-mission-slide
 </div>
 
 <!--
-[0:45] MOSTRAR: o exemplo do 7º ano; depois o cartão 0/1 ≠ diagnóstico.
+[0:45] MOSTRAR: Apontar o exemplo do 7º ano e comparar os dois tipos de erro antes do quadro de diagnóstico.
 
-FALA: Duval destaca a coordenação entre registros de representação; Brousseau, que erros podem expressar obstáculos. No exemplo, errar a tradução para 2x + 5 = 15 difere de errar ao isolar x, embora ambos virem zero no registro binário. A especificação mostra indícios e incerteza; o diagnóstico permanece com o professor, e codificar registros é trabalho futuro.
+FALA: Imagine uma situação que o aluno precisa traduzir para dois x mais cinco igual a quinze. Um aluno pode interpretar mal o enunciado e escrever outra equação. Outro pode montar a equação certa e errar ao isolar o x. Os dois recebem zero num registro binário, mas as respostas pedem intervenções diferentes. Duval ajuda a entender a passagem entre os registros de representação, e Brousseau ajuda a pensar no erro como indício de um obstáculo. O professor pode examinar as estratégias escritas. A codificação desses registros fica como trabalho futuro.
 -->
 
 ---
@@ -193,9 +193,9 @@ class: content-slide tcc-objectives-slide
 <div class="tcc-caption">Meios: revisão de 2015–2026 relatada com o PRISMA 2020, apreciação MMAT conferida pelo autor e fluxo de processamento versionado. O protocolo está proposto; sua aplicação está pendente.</div>
 
 <!--
-[0:45] MOSTRAR: os quatro passos e, em cada um, o produto indicado pela seta.
+[0:45] MOSTRAR: Percorrer os quatro objetivos e associar cada um ao respectivo produto.
 
-FALA: OE1 categoriza técnicas e finalidades nos 15 estudos; OE2 codifica limites metodológicos e de relato pelo MMAT e discute riscos; OE3 produz 26 grupos de requisitos e arquitetura; OE4 propõe um protocolo para avaliar coerência e viabilidade. O protocolo ainda não foi aplicado.
+FALA: O primeiro objetivo categorizou as técnicas e finalidades nos 15 estudos. O segundo registrou sistematicamente limitações metodológicas e de relato e discutiu as dimensões técnica, pedagógica e ética. O terceiro levou os achados à especificação: são 26 grupos de requisitos, critérios para escolher dados e modelos e uma arquitetura de referência. O quarto definiu como avaliar a coerência e a viabilidade dessa especificação. O protocolo já fixa os critérios da avaliação, cuja aplicação é futura.
 -->
 
 ---
@@ -217,9 +217,9 @@ class: content-slide tcc-search-slide
 <div class="tcc-method-strip"><span><b>Relato</b> PRISMA 2020 — Page et al. (2021)</span><span><b>Qualidade</b> MMAT 2018 — Hong et al. (2018)</span><span><b>Consulta</b> “matemática” AND “técnica” AND “educação”</span></div>
 
 <!--
-[0:45] MOSTRAR: os hexágonos (três camadas); o cartão de 72 consultas; a faixa PRISMA/MMAT.
+[0:35] MOSTRAR: Destacar os três conjuntos de termos, o total de consultas e a faixa PRISMA e MMAT.
 
-FALA: A busca combinou termos de matemática, técnica computacional e educação: 72 consultas, 48 em inglês e 24 em português, em quatro bases, para 2015 a 2026. A busca terminou em 31 de agosto de 2026. PRISMA 2020 orienta o relato e MMAT 2018, a apreciação metodológica.
+FALA: Combinei três conjuntos de termos: matemática, técnica computacional e educação. Foram 72 consultas, 48 em inglês e 24 em português, em quatro bases, com recorte de 2015 a 2026. A busca terminou em 31 de agosto de 2026. O PRISMA 2020 orienta como relato as etapas da revisão. O MMAT 2018 orienta a apreciação metodológica dos textos recuperados. São tarefas diferentes: uma torna a seleção transparente, a outra examina o material disponível.
 -->
 
 ---
@@ -241,9 +241,9 @@ class: content-slide tcc-sources-slide
 <div class="tcc-caption">11.875 registros após a remoção histórica de 29 duplicatas (27 por DOI/URL e 2 confirmadas manualmente). A base indicada é a origem da versão mantida; não mede cobertura exclusiva. Teses e dissertações também podiam ser elegíveis.</div>
 
 <!--
-[0:25] MOSTRAR: os quatro cartões com as contagens; a legenda.
+[0:25] MOSTRAR: Apontar o conjunto das quatro fontes e a legenda das contagens.
 
-FALA: As fontes foram Semantic Scholar, OpenAlex, Crossref e CORE. Após remover 29 duplicatas, restaram 11.875 registros. As contagens indicam a origem da versão mantida, não cobertura exclusiva.
+FALA: Usei Semantic Scholar, OpenAlex, Crossref e CORE. Após remover 29 duplicatas, ficaram 11.875 registros na triagem. Cada contagem indica a base de origem da versão que ficou no conjunto. Um mesmo trabalho podia aparecer em mais de uma fonte, por isso essas contagens não medem a cobertura exclusiva de cada base.
 -->
 
 ---
@@ -259,9 +259,9 @@ class: image-slide tcc-prisma-slide
 <img src="/images/prisma_flow.png" alt="Fluxograma de seleção dos estudos da revisão" aria-describedby="prisma-flow-description" class="feature-image prisma-image tcc-prisma-image" />
 
 <!--
-[1:05] MOSTRAR: percorrer o fluxograma de cima para baixo, apontando cada caixa.
+[0:55] MOSTRAR: Percorrer primeiro a triagem e a priorização, depois a recuperação e a avaliação dos textos completos.
 
-FALA: O fluxo parte de 11.904 registros; após 29 duplicatas, 11.875 foram triados. Regras automáticas excluíram 9.393, em geral por resumo ausente ou curto. Dos 2.482 priorizados, o corte 4,0 deixou 18; um saiu após o resumo. Dois dos 17 relatórios procurados não foram recuperados. Quinze textos foram avaliados; um protocolo sem resultados saiu. A seleção original manteve 15 estudos.
+FALA: O fluxo começou com 11.904 registros. Depois de retirar as duplicatas, as regras de triagem excluíram 9.393, principalmente por resumo ausente ou curto. Restaram 2.482 para a priorização. Nessa etapa, 2.459 não avançaram pelo escore e cinco pelo escopo, o que deixou uma lista preliminar de 18. Um saiu após a leitura do resumo. Dos 17 relatórios procurados, dois não foram recuperados. Entre os 15 textos avaliados, um era protocolo sem resultados concluídos. Isso deixa 14 textos empíricos recuperados. O quadro seguinte explica por que a seleção original reúne 15 estudos.
 -->
 
 ---
@@ -283,9 +283,9 @@ class: content-slide tcc-retained-slide
 </div>
 
 <!--
-[0:35] MOSTRAR: o número 15 e a divisão 14 + 1.
+[0:35] MOSTRAR: Apontar o total de 15 e a divisão entre 14 textos e um estudo sem cópia verificável.
 
-FALA: A seleção original reúne 15 estudos: 14 textos foram recuperados e conferidos. Sokkhey permanece sem texto verificável e sua síntese usa apenas o resumo, sem MMAT. Zeng não foi recuperado e ficou fora dos 15.
+FALA: Dos 15 estudos da seleção original, 14 têm texto completo recuperado. O estudo de Sokkhey permanece na seleção porque ela não foi refeita após a conferência. Para esse estudo, a síntese se baseia apenas no resumo publicado e não houve apreciação MMAT. O relatório de Zeng também não foi recuperado, mas está fora dos 15. Essa distinção explica por que os resultados de categorização e do MMAT usam totais diferentes.
 -->
 
 ---
@@ -315,9 +315,9 @@ class: content-slide tcc-score-slide
 <div class="tcc-caption">Os estratos usam desenhos amostrais diferentes; as frações não se somam nem estimam a perda total. O escore não mede qualidade metodológica.</div>
 
 <!--
-[1:00] MOSTRAR: as três barras; o número 4,0; o aviso de limitação.
+[0:55] MOSTRAR: Apontar o corte 4,0, comparar os três grupos e concluir pela limitação do recorte.
 
-FALA: O corte 4,0 priorizou a leitura, mas havia elegíveis abaixo dele: 13 de 45 no censo entre 3,75 e 3,95; 29 de 54 na seleção dirigida entre 3,50 e 3,74; e 5 de 30 na amostra entre 3,00 e 3,49. Como os desenhos diferem, não somo proporções nem estimo perda total. O recorte não é censo, e o escore mede relevância, não qualidade.
+FALA: O escore de relevância serviu para priorizar a leitura. Para examinar o efeito do corte 4,0, o trabalho registra três verificações abaixo dele. Na faixa mais próxima do corte, apareceram 13 elegíveis entre 45 examinados por censo. Na faixa seguinte, foram 29 entre 54 de uma seleção dirigida. Na terceira, cinco entre 30 de uma amostra aleatória estratificada. Os denominadores vêm do levantamento original, antes das correções de duplicatas e anos. Como os procedimentos de seleção diferem, não combino essas proporções para estimar o que ficou de fora. O resultado é suficiente para mostrar que havia elegíveis abaixo do corte e delimitar a cobertura da revisão.
 -->
 
 ---
@@ -348,9 +348,9 @@ class: content-slide tcc-mmat-slide
 <div class="tcc-mmat-result"><strong>Estado:</strong> nos 14 textos recuperados, o autor conferiu S1 (14 Y) e S2 (13 Y; 1 CT). Sokkhey (E10) permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. Nos três estudos de métodos mistos, respostas dos componentes qualitativo e quantitativo seguem identificadas como assistidas por IA. Q1–Q5 variam por categoria; sem escore agregado.</div>
 
 <!--
-[0:45] MOSTRAR: S1 e S2; a legenda Y/N/CT; a faixa de estado embaixo.
+[0:45] MOSTRAR: Apontar S1, S2, a legenda e a faixa sobre a conferência do autor.
 
-FALA: O MMAT combina duas perguntas de triagem e cinco critérios da categoria, respondidos como Sim, Não ou Não é possível concluir. Nos 14 textos, S1 teve 14 Sim; S2, 13 Sim e um resultado inconclusivo. Apresento critério a critério, sem nota global. Nos três estudos mistos, respostas dos componentes seguem identificadas como assistidas por IA.
+FALA: O MMAT começa com duas perguntas de triagem, aplicadas a todos os textos, e depois usa critérios próprios de cada categoria. Nos 14 textos, a primeira pergunta teve 14 respostas Sim. A segunda teve 13 Sim e uma inconclusiva. As respostas aparecem critério a critério, sem nota global. Fiz a conferência como revisor único. Nos três estudos mistos, as apreciações separadas dos componentes quantitativo e qualitativo ficaram fora dessa conferência e seguem identificadas como assistidas por IA.
 -->
 
 ---
@@ -380,9 +380,9 @@ class: content-slide tcc-typology-slide
 <div class="tcc-caption">Uma finalidade principal por estudo, sem dupla contagem (Tabela 2 e Quadro 4 do TCC). Frequências descrevem o recorte; não indicam eficácia nem predominância na literatura.</div>
 
 <!--
-[1:10] MOSTRAR: as cinco barras; depois o aviso de categorias não homogêneas.
+[0:50] MOSTRAR: Começar pela categoria mais frequente e usar as demais barras para mostrar a variedade de usos.
 
-FALA: No OE1, as finalidades principais foram predição ou classificação em oito estudos, personalização ou tutoria em três, intervenção didática em dois, modelagem cognitiva em um e integração curricular em um. Em predição, a finalidade pedagógica é inferida pelo alvo. As categorias não são homogêneas; descrevem apenas este recorte.
+FALA: Predição ou classificação foi a categoria principal em oito dos 15 estudos. Personalização ou tutoria apareceu em três. Intervenção didática apareceu em dois, modelagem cognitiva em um e integração curricular em um. A primeira categoria é definida pela tarefa computacional. As outras descrevem finalidades de uso. Essa diferença importa: saber que um estudo usou um classificador diz pouco sobre seu papel em sala. Para interpretar o resultado, precisamos saber o que ele tentou prever, para quem e em que contexto. Essa é uma das razões para explicitar alvo e população na especificação.
 -->
 
 ---
@@ -412,9 +412,9 @@ class: content-slide tcc-reporting-slide
 <div class="tcc-caption">Tabela 3 do TCC. Respostas conferidas pelo autor (revisor único); não somadas em escore. Nenhum estudo na categoria randomizada.</div>
 
 <!--
-[0:55] MOSTRAR: a grade; destacar a linha quantitativo descritivo (Q2 a Q4 com 7 de 7).
+[0:55] MOSTRAR: Destacar Q2 a Q4 na linha dos sete estudos quantitativos descritivos e ligar o padrão às exigências de projeto.
 
-FALA: No OE2, Q2, Q3 e Q4 foram inconclusivos nos sete estudos quantitativos descritivos. Isso indica falta de informação nos relatos, não falha demonstrada. A especificação exige declarar alvo, população, transformações dos dados e avaliação.
+FALA: Nos sete estudos quantitativos descritivos, Q2, Q3 e Q4 ficaram inconclusivos. Essa resposta indica que a evidência disponível ao revisor não foi suficiente para decidir sobre o critério, por exemplo, sobre representatividade, medidas ou não resposta. O resultado ajuda a dizer o que uma futura aplicação precisa documentar. Precisamos saber quem compõe a população, como os dados foram selecionados e transformados, o que o modelo prevê e com que avaliação o resultado foi obtido. Sem essa informação, o desempenho reportado tem alcance restrito ao contexto descrito.
 -->
 
 ---
@@ -435,9 +435,9 @@ class: content-slide tcc-axes-slide
 <div class="tcc-axes-foot"><strong>Equidade:</strong> a análise por subgrupos (R23) não foi operacionalizada, pois o contrato de dados vigente não declara colunas de subgrupo aprovadas.</div>
 
 <!--
-[0:50] MOSTRAR: as três colunas e os códigos R e F de cada uma; o rodapé de equidade.
+[0:55] MOSTRAR: Percorrer as três colunas de risco e terminar pelo rodapé de equidade.
 
-FALA: Os riscos viraram requisitos. Tecnicamente, R20 registra quando o desfecho é definido e quais atributos estão disponíveis; F03 bloqueia vazamento. Pedagogicamente, previsão não deve ser chamada de proficiência; o professor interpreta. Eticamente, prevê-se finalidade, minimização e pseudonimização, considerando o art. 14 da LGPD para crianças e adolescentes. R23, equidade, não foi operacionalizado sem colunas de subgrupo aprovadas.
+FALA: Esses três eixos vêm da discussão conceitual. No eixo técnico, é preciso registrar o momento em que o desfecho é definido e quais dados estariam disponíveis naquele ponto. O requisito evita usar, na previsão, informação que só aparece depois do desfecho. No eixo pedagógico, a saída identifica a previsão como previsão, e o professor interpreta os indícios com o contexto da turma. No eixo ético, a especificação prevê finalidade, minimização, pseudonimização e controle de acesso. A análise de equidade por subgrupos ficou pendente porque o contrato de dados vigente não declara colunas aprovadas para isso.
 -->
 
 ---
@@ -461,9 +461,9 @@ class: content-slide tcc-synthesis-slide
 <div class="tcc-caption">A síntese organiza o recorte examinado; não estabelece eficácia pedagógica geral.</div>
 
 <!--
-[0:45] MOSTRAR: a frase de título do bloco e os três pontos numerados.
+[0:40] MOSTRAR: Acompanhar os três pontos numerados, do alvo à incerteza.
 
-FALA: Como populações, alvos e métricas variam, não ranqueio modelos. A evidência sustenta condições de projeto: alvo explícito, regressão logística como referência simples e incerteza visível, sobretudo quando há poucas respostas.
+FALA: Os estudos lidam com populações, alvos e métricas diferentes. Em vez de tentar produzir um ranking entre resultados de contextos distintos, a especificação começa por declarar qual alvo será previsto e para qual população. Depois, fixa uma referência simples para uma comparação futura. E, na apresentação dos resultados, exige que o professor veja quanto foi observado, a partir de quantas respostas, e qual incerteza acompanha essa observação. Esses são critérios de projeto derivados da discussão integrada.
 -->
 
 ---
@@ -484,9 +484,9 @@ class: content-slide tcc-boundary-slide
 <div class="tcc-boundary-foot"><strong>Limitações:</strong> revisor único, com triagem e extração produzidas por IA e MMAT conferido pelo autor; 14 de 15 com texto recuperado; sensibilidade abaixo de 4,0 com 13/45, 29/54 e 5/30; sem aplicação com participantes.</div>
 
 <!--
-[0:40] MOSTRAR: as duas colunas; o rodapé de limitações.
+[0:35] MOSTRAR: Comparar as duas colunas e terminar com as limitações do rodapé.
 
-FALA: O TCC entrega mapa auditável e especificação rastreável, mas não demonstra eficácia nem validação escolar. Limites: revisor único; triagem e extração apoiadas por IA; 14 de 15 textos recuperados; elegíveis abaixo do corte; e ausência de aplicação com participantes. O autor conferiu, critério a critério, o MMAT dos 14 textos; nos três estudos mistos, componentes seguem assistidos por IA.
+FALA: O produto é uma revisão com contagens auditáveis e uma especificação que permite rastrear decisões. Houve uma implementação exploratória para verificar o fluxo técnico com dados sintéticos. A validação em escola e a avaliação de eficácia ficaram como trabalho futuro. A revisão teve um único revisor. A triagem em texto completo e a extração usaram IA, e eu conferi o MMAT dos 14 textos recuperados. O corte deixou elegíveis de fora, e a especificação ainda não foi aplicada com participantes.
 -->
 
 ---
@@ -500,16 +500,16 @@ class: content-slide tcc-gaps-slide
 
 <p class="tcc-gaps-intro">Dois exemplos dos textos recuperados; ilustram limites, não sua frequência no corpus.</p>
 <div class="tcc-gaps-grid">
-  <div><h2>He et al. (2025)</h2><p><strong>Relato:</strong> oito turmas de 45 estudantes e amostra de 90 por comparação, sem explicitar a relação; um professor responde pelas duas turmas de controle.</p><p><strong>Implicação:</strong> explicitar denominadores e unidade de análise ao interpretar resultados.</p></div>
-  <div><h2>Nyantah et al. (2025)</h2><p><strong>Relato:</strong> alocação das escolas descrita como aleatória e depois como quase-experimental; grupos já diferiam no pré-teste; animação combinada com jigsaw.</p><p><strong>Implicação:</strong> não presumir randomização nem atribuir o resultado à animação isoladamente.</p></div>
+  <div><div class="tcc-gap-copy"><h2>He et al. (2025)</h2><p><strong>Relato:</strong> oito turmas de 45 estudantes e amostra de 90 por comparação, sem explicitar a relação; um professor responde pelas duas turmas de controle.</p><p><strong>Implicação:</strong> explicitar denominadores e unidade de análise ao interpretar resultados.</p></div></div>
+  <div><div class="tcc-gap-copy"><h2>Nyantah et al. (2025)</h2><p><strong>Relato:</strong> alocação das escolas descrita como aleatória e depois como quase-experimental; grupos já diferiam no pré-teste; animação combinada com jigsaw.</p><p><strong>Implicação:</strong> não presumir randomização nem atribuir o resultado à animação isoladamente.</p></div></div>
 </div>
 
 <div class="tcc-gaps-foot"><strong>Escopo:</strong> exemplos ilustrativos, sem estimativa de prevalência.</div>
 
 <!--
-[0:55] MOSTRAR: os dois cartões: relato e implicação de cada um.
+[0:50] MOSTRAR: Em cada exemplo, ligar a informação do relato à consequência para a interpretação.
 
-FALA: Dois exemplos ilustram limites, sem indicar frequência. He et al. relatam oito turmas de 45 e amostras de 90 por comparação sem esclarecer a relação; um professor atende as duas turmas de controle, o que motiva declarar denominador e unidade de análise. Nyantah et al. descrevem alocação como aleatória e quase experimental; os grupos já diferiam no pré-teste e a intervenção combinava animação e jigsaw. Não se atribui o resultado à animação isolada.
+FALA: No primeiro exemplo, He e colegas relatam oito turmas de 45 e amostras de 90 nas comparações. A relação entre esses números não fica clara, e o mesmo professor atende as duas turmas de controle. Isso motiva explicitar o denominador e a unidade de análise. No segundo, Nyantah e colegas descrevem a alocação das escolas ora como aleatória, ora como quase experimental. Era uma escola por condição, com diferenças já presentes no pré-teste. A intervenção combina animação e jigsaw. Logo, o resultado se refere à intervenção combinada e às condições daquele estudo. Os dois exemplos ilustram por que delimitei as inferências na especificação.
 -->
 
 ---
@@ -535,9 +535,9 @@ class: content-slide tcc-specification-slide
 </div>
 
 <!--
-[1:00] MOSTRAR: a cadeia da esquerda para a direita; depois o exemplo R04 e o quadro das duas matrizes.
+[1:10] MOSTRAR: Ler a cadeia da esquerda para a direita. Explicar a diferença entre as duas matrizes e fechar com R04, F04 e F07.
 
-FALA: A Figura 3 liga revisão, 26 grupos de requisitos, sete funções, critérios de aceitação e protocolo. No exemplo, R04 exige finalidade, minimização e acesso controlado; F04 limita consultas e F07 registra versões. As matrizes relacionam 15 estudos a 18 grupos; seis são citados diretamente em sete grupos. Isso motiva decisões, não valida requisitos.
+FALA: O centro da contribuição é este caminho da revisão até algo que possa ser verificado. A cadeia liga a evidência analisada a 26 grupos de requisitos, sete funções, critérios de aceitação e um protocolo. A matriz de origem diz por que existe cada requisito e até onde vai sua justificativa. Nela, seis estudos são citados diretamente em sete grupos. A matriz por estudo percorre os 15 trabalhos e os relaciona a 18 grupos. Essa leitura mais ampla registra decisões de projeto motivadas pelos trabalhos. Há também requisitos baseados em teoria, normas ou escolhas de engenharia. Por exemplo, a proteção de dados tem fundamento normativo. Em F04, o critério limita a consulta individual a perfis autorizados. Em F07, o pacote de exportação deve permitir rastrear a saída usando identificadores pseudonimizados e evitando dados pessoais desnecessários. Assim, a justificativa ganha uma condição concreta que pode ser conferida.
 -->
 
 ---
@@ -550,23 +550,23 @@ class: content-slide tcc-architecture-slide
 # O professor vê indícios e incerteza, não um veredito
 
 <div class="tcc-architecture-layout">
-  <div class="tcc-architecture-path"><div class="arch-node arch-data"><b>F01</b><strong>Ingestão</strong><span>fonte, licença, dicionário</span></div><i>↓</i><div class="arch-node arch-prep"><b>F02</b><strong>Preparação</strong><span>vínculo curricular</span></div><i>↓</i><div class="arch-node arch-model"><b>F03</b><strong>Modelagem</strong><span>alvo e candidatos</span></div><i>↓</i><div class="arch-node arch-eval"><b>F05</b><strong>Avaliação</strong><span>métricas e explicações</span></div><i>↓</i><div class="arch-node arch-present"><b>F04·F06</b><strong>Apresentação</strong><span>revisão docente</span></div></div>
+  <div class="tcc-architecture-path"><div class="arch-node arch-data"><b>F01</b><strong>Ingestão</strong><span>fonte, licença, dicionário</span></div><i>↓</i><div class="arch-node arch-prep"><b>F02</b><strong>Preparação</strong><span>vínculo curricular</span></div><i>↓</i><div class="arch-node arch-model"><b>F03</b><strong>Modelagem</strong><span>alvo e candidatos</span></div><i>↓</i><div class="arch-node arch-eval"><b>F03/F05</b><strong>Avaliação</strong><span>métricas e explicações</span></div><i>↓</i><div class="arch-node arch-present"><b>F04/F05</b><strong>Apresentação</strong><span>indícios e incerteza</span></div><i>↓</i><div class="arch-node arch-present"><b>F06</b><strong>Revisão docente</strong><span>decisão e justificativa</span></div></div>
   <div class="tcc-output-card" aria-label="Exemplo fictício de saída por estudante e habilidade">
     <div class="tcc-output-head">F07 · registro e exportação · saída fictícia, sem treino real</div>
     <p class="tcc-output-who"><strong>Estudante A</strong> · comparação de frações</p>
     <div class="tcc-output-metric"><span>Taxa de acertos observada</span><strong>4 de 6 = 0,67</strong><small>intervalo de Wilson de 95%: 0,30–0,90</small></div>
     <div class="tcc-output-scale" aria-hidden="true"><i class="scale-band" style="left: 30%; width: 60%"></i><i class="scale-dot" style="left: 66.7%"></i><i class="scale-cross" style="left: 65%">×</i><span style="left: 0">0</span><span style="left: 50%">0,5</span><span style="left: 100%">1</span></div>
     <div class="tcc-output-metric"><span>Média das probabilidades previstas</span><strong>0,65</strong><small>sem intervalo próprio</small></div>
-    <ul><li>calibração não examinada; validação externa pendente</li><li>alerta de risco desabilitado; não usar como nota</li><li>professora registra: examinar as estratégias escritas (F06)</li></ul>
+    <ul><li>calibração em dados reais ainda não avaliada</li><li>alerta de risco desabilitado; não usar como nota</li><li>professora registra: examinar as estratégias escritas (F06)</li></ul>
   </div>
 </div>
 
 <div class="tcc-caption">Figuras 4 e 5 do TCC. Com 6 respostas, o intervalo cobre de 0,30 a 0,90: pouca evidência não sustenta conclusão sobre o estudante.</div>
 
 <!--
-[1:15] MOSTRAR: o fluxo F01 a F06 à esquerda; no cartão, apontar o intervalo 0,30–0,90 na régua.
+[1:45] MOSTRAR: Percorrer o fluxo à esquerda. Na saída fictícia, apontar os seis itens, a taxa observada, o intervalo de Wilson e a previsão separada.
 
-FALA: A arquitetura cobre ingestão (F01), preparação (F02), modelagem (F03), avaliação (F05) e apresentação com revisão docente (F04 e F06); F07 registra e exporta. A saída fictícia mostra 4 acertos em 6, taxa 0,67 e intervalo de Wilson de 95% entre 0,30 e 0,90. Não permite concluir sobre o estudante; a média das probabilidades previstas não tem intervalo próprio, calibração não foi examinada e o alerta de risco está desabilitado. A professora decide o próximo passo.
+FALA: À esquerda, a arquitetura começa com a fonte, a licença e o dicionário dos dados. Na preparação, é preciso documentar o vínculo entre o item e a habilidade. Depois vêm a modelagem e a avaliação. A apresentação mostra os indícios e explica o que a previsão significa e em que contexto pode ser interpretada. Na etapa de revisão, o professor registra sua decisão e a justificativa. O registro e a exportação guardam as versões para que a saída possa ser rastreada. À direita, imagine uma professora olhando a habilidade de comparar frações. O estudante acertou quatro de seis itens, o que dá uma taxa observada de 0,67. O intervalo de Wilson de 95 por cento vai de 0,30 a 0,90. Ele é amplo porque temos poucas respostas. Isso mostra por que o denominador precisa aparecer junto da taxa. Em separado, a tela mostra a média das probabilidades previstas. No exemplo, essa média é 0,65 e não tem intervalo próprio. Ainda não há evidência de calibração em dados educacionais reais, e o alerta de risco fica desabilitado. O cartão é fictício. Numa conversa pedagógica, a professora poderia examinar as estratégias escritas antes de escolher a atividade seguinte. É assim que a saída apoia uma decisão docente sem converter seis respostas em diagnóstico.
 -->
 
 ---
@@ -582,7 +582,7 @@ class: content-slide tcc-rules-slide
   <div class="tcc-rule-panel">
     <h2>Escolha de modelo <em>OE3</em></h2>
     <p class="tcc-rule-start">Referência: regressão logística regularizada</p>
-    <ol class="tcc-rule-steps"><li><b>i</b> melhora a perda logarítmica, com IC 95% por estudante</li><li><b>ii</b> Brier não piora; ECE não aumenta</li><li><b>iii</b> explicação local conferível (F05)</li></ol>
+    <ol class="tcc-rule-steps"><li><b>i</b> na validação, limite superior do IC 95% da diferença de perda logarítmica abaixo de zero</li><li><b>ii</b> Brier não piora; ECE não aumenta</li><li><b>iii</b> explicação local conferível (F05)</li></ol>
     <div class="tcc-rule-outcomes"><span class="ok">três condições → adota o candidato</span><span class="keep">se falhar → mantém a referência</span></div>
     <small>Regra para um único candidato; não aplicada a dados educacionais reais.</small>
   </div>
@@ -599,9 +599,9 @@ class: content-slide tcc-rules-slide
 <div class="tcc-caption">Fluxogramas 2 e 3 do TCC. Nenhuma das regras foi aplicada: não houve treinamento com dados reais nem painel docente.</div>
 
 <!--
-[1:10] MOSTRAR: painel esquerdo, condições i a iii; painel direito, regra docente e conferência técnica.
+[1:25] MOSTRAR: Comparar o painel de escolha de modelo com a avaliação da especificação. Destacar as três condições e a regra do painel docente.
 
-FALA: Antes de dados reais, defini regressão logística regularizada como referência. Um modelo mais complexo precisa melhorar a perda logarítmica com intervalo de 95% por reamostragem pareada por estudante, não piorar Brier nem erro de calibração, e oferecer explicação local conferível; caso contrário, fica a referência. No OE4, cinco docentes avaliam cada requisito em duas rodadas; exige-se ao menos quatro notas 3 ou 4 por dimensão e nenhum problema crítico. A conferência técnica é separada. Nada foi aplicado; isso depende de parecer ético.
+FALA: Há duas decisões futuras distintas. A primeira é a escolha de modelo. A referência é uma regressão logística regularizada. Um candidato mais complexo só entra se cumprir três condições na validação: melhorar a perda logarítmica, com o limite superior do intervalo de 95 por cento da diferença abaixo de zero na reamostragem pareada por estudante, não piorar Brier nem o erro de calibração esperado e oferecer uma explicação local que possa ser conferida. Se uma condição falhar, fica a referência. O conjunto de teste fica reservado para relatar o modelo escolhido. A segunda decisão examina a especificação documental. Cinco docentes participariam de duas rodadas. A regra exige que pelo menos quatro deem nota três ou quatro em cada dimensão, sem problema crítico. A conferência técnica examina separadamente a origem do requisito, a consistência com a arquitetura e as condições técnicas de execução. Os dois procedimentos foram definidos antes da aplicação. O painel depende de tramitação ética.
 -->
 
 ---
@@ -615,15 +615,15 @@ class: content-slide tcc-next-slide
 
 <div class="tcc-next-layout">
   <div class="tcc-next-list"><div><b>01</b><span><strong>Tipologia</strong> de finalidades, com limite declarado (OE1).</span></div><div><b>02</b><span><strong>Rastreabilidade</strong> da evidência a 26 grupos de requisitos (OE2, OE3).</span></div><div><b>03</b><span><strong>Regras pré-fixadas</strong> de escolha de modelo e de avaliação (OE3, OE4).</span></div><div><b>04</b><span><strong>Lacunas de relato</strong> como orientação para estudos primários (MMAT conferido pelo autor).</span></div></div>
-  <div class="tcc-next-decision"><span>PRÓXIMOS PASSOS</span><ul><li>Aplicar o protocolo com docentes, após parecer ético.</li><li>Testar a regra de modelo em dados reais documentados.</li><li>Codificar itens por registro de representação.</li></ul></div>
+  <div class="tcc-next-decision"><span>PRÓXIMOS PASSOS</span><ul><li>Aplicar o protocolo com docentes, após parecer ético.</li><li>Testar a regra de modelo em dados reais documentados.</li><li>Construir e validar a correspondência com a BNCC.</li><li>Codificar itens por registro de representação.</li></ul></div>
 </div>
 
 <div class="tcc-caption">Contribuições delimitadas pelo escopo documental. Dados, código e testes versionados permitem reproduzir as contagens e os quadros.</div>
 
 <!--
-[1:05] MOSTRAR: as quatro contribuições; depois os próximos passos.
+[1:10] MOSTRAR: Retomar a pergunta de pesquisa, percorrer as quatro contribuições e concluir com os próximos passos.
 
-FALA: Respondendo à pergunta: a especificação liga alvo e população à evidência, transforma achados em requisitos e define a leitura docente das saídas. OE1 mapeou finalidades; OE2 evidenciou lacunas de relato; OE3 converteu-as em exigências; OE4 definiu avaliação futura. Próximos passos: parecer ético e aplicação com docentes, teste em dados documentados, correspondência com a BNCC e codificação dos registros de representação.
+FALA: Voltando à pergunta de pesquisa, a especificação começa por vincular o alvo e a população às evidências disponíveis. Em seguida, transforma as observações em requisitos com origem explícita e estabelece como o professor poderá examinar as saídas. A tipologia organiza as finalidades dos estudos. As matrizes tornam as decisões de projeto rastreáveis. As regras definidas com antecedência dizem como comparar um modelo e como avaliar a coerência da especificação. E as lacunas do MMAT ajudam a orientar o que estudos futuros precisam relatar. Agora, o próximo passo é aplicar o protocolo com docentes após a tramitação ética e testar a regra de modelo com dados documentados. Para aproximar a proposta da sala de aula brasileira, também é preciso construir e validar a correspondência com a BNCC e estudar a codificação dos registros de representação.
 -->
 
 ---
@@ -631,22 +631,29 @@ layout: center
 class: closing-slide
 ---
 
-<div class="close-mark" aria-hidden="true">∫</div>
-
-<h1>Obrigado</h1>
-
-<h2>Perguntas e discussão</h2>
-
-<div class="close-rule"></div>
-<div class="close-repository">
-  <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
-  <div class="close-repository-copy"><strong>Aponte a câmera para a fonte pública</strong><span>código, dados derivados e apresentação versionados</span></div>
+<div class="closing-slide-content">
+  <div class="close-mark" aria-hidden="true">∫</div>
+  <h1>Obrigado</h1>
+  <h2>Perguntas e discussão</h2>
+  <div class="close-rule" aria-hidden="true"></div>
+  <p class="close-title">
+    <strong>Ensino Personalizado de Matemática:</strong>
+    <span>revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</span>
+  </p>
+  <div class="close-repository">
+    <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
+    <div class="close-repository-copy">
+      <p>Código, dados derivados e apresentação versionados</p>
+      <div class="close-links">
+        <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">TCC em PDF</a>
+        <a href="https://github.com/thalesfb/ccw">Repositório</a>
+      </div>
+    </div>
+  </div>
 </div>
-<p class="close-title"><strong>Ensino Personalizado de Matemática</strong><br>Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
-<p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a> · repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
 
 <!--
-[0:15] MOSTRAR: o QR do repositório.
+[0:15] MOSTRAR: Apontar o QR e a referência ao texto do TCC.
 
-FALA: Obrigado. O texto, os dados derivados e o código estão no repositório pelo QR. Fico à disposição para perguntas.
+FALA: Obrigado pela atenção. O QR leva ao repositório, onde estão o texto, os dados derivados e o código. Fico à disposição para as perguntas.
 -->
