@@ -22,6 +22,17 @@ mdc: true
   <img class="ifc-logo" src="/branding/ifc-campus-videira-horizontal.png" alt="Instituto Federal Catarinense — Campus Videira">
 </div>
 
+<div class="cover-visual" role="img" aria-label="Na seleção original havia 15 estudos empíricos; 14 relatórios foram recuperados em texto completo. Sokkhey permanece sem cópia verificável.">
+  <span class="cover-visual-heading">O RECORTE EMPÍRICO</span>
+  <div class="cover-counts">
+    <div><strong>15</strong><span>estudos na seleção original</span></div>
+    <span class="cover-count-divider">/</span>
+    <div><strong>14</strong><span>textos completos<br>recuperados</span></div>
+  </div>
+  <div class="cover-coverage" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="cover-not-recovered"></i></div>
+  <span class="cover-visual-foot">Sokkhey permanece sem cópia verificável do texto completo.</span>
+</div>
+
 <div class="cover-slide">
   <span class="cover-kicker">TRABALHO DE CONCLUSÃO DE CURSO</span>
   <h1>Ensino Personalizado<br>de Matemática</h1>
@@ -34,10 +45,10 @@ mdc: true
     </div>
   </div>
 </div>
-<div class="cover-snapshot"><span>Revisão sistemática</span><span>Seleção original de 15 estudos</span><span>Especificação conceitual</span></div>
+<div class="cover-snapshot">Revisão sistemática · seleção original de 15 estudos · especificação conceitual</div>
 
 <!--
-[0:25] MOSTRAR: título e a faixa inferior (revisão, 15 estudos, especificação conceitual).
+[0:25] MOSTRAR: título e recorte empírico: 15 estudos na seleção original, 14 textos completos recuperados e a ressalva sobre Sokkhey.
 
 FALA: Boa tarde. Este TCC reúne uma revisão sistemática de técnicas computacionais no ensino de matemática e a especificação documental de um protótipo para apoiar a interpretação docente. Não apresenta sistema validado em escola.
 -->
@@ -81,7 +92,7 @@ class: content-slide tcc-objective-general-slide
 
 <div class="tcc-objective-layout">
   <div class="tcc-objective-box tcc-action"><span>OBJETO</span><p>Técnicas computacionais aplicadas à educação matemática, 2015–2026.</p></div>
-  <div class="tcc-objective-core"><span class="objective-label">OBJETIVO GERAL</span><p>Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.</p></div>
+  <div class="tcc-objective-core">Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.</div>
   <div class="tcc-objective-box tcc-impact"><span>PARA QUÊ</span><p>Oferecer ao professor indícios de desempenho e de incerteza por habilidade, sem substituir seu julgamento.</p></div>
   <div class="tcc-objective-box tcc-scope"><span>ESCOPO</span><p>Revisão sistemática e especificação documental. Não inclui protótipo validado nem avaliação de eficácia.</p></div>
 </div>
@@ -625,19 +636,26 @@ class: closing-slide
 ---
 
 <div class="closing-slide-content">
+  <div class="closing-visual">
+    <span>ESCOPO DA CONTRIBUIÇÃO</span>
+    <div class="closing-claim">
+      <small>CONCLUSÃO</small>
+      <strong>Uma especificação verificável antes dos dados.</strong>
+    </div>
+    <p>A avaliação com docentes permanece como etapa futura do trabalho.</p>
+  </div>
   <div class="closing-copy">
     <span class="closing-kicker">TRABALHO DE CONCLUSÃO DE CURSO</span>
     <h1>Obrigado.</h1>
     <h2>Perguntas e discussão</h2>
-    <div class="close-rule"></div>
     <p class="close-title"><strong>Ensino Personalizado de Matemática</strong><br>Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
-  </div>
-  <div class="closing-resource">
-    <div class="close-repository">
-      <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
-      <div class="close-repository-copy"><strong>Acesse o projeto</strong><span>Código, dados derivados e apresentação versionados</span></div>
+    <div class="closing-resource">
+      <div class="close-repository">
+        <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
+        <div class="close-repository-copy"><strong>Acesse o projeto</strong><span>Código, dados derivados e apresentação versionados</span></div>
+      </div>
+      <p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a><br>Repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
     </div>
-    <p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a><br>Repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
   </div>
 </div>
 

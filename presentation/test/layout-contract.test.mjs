@@ -7,12 +7,13 @@ const css = await readFile(new URL('../styles/index.css', import.meta.url), 'utf
 
 test('closing slide separates the Q&A moment from public project access', () => {
   assert.match(slides, /<div class="closing-slide-content">[\s\S]*<div class="closing-copy">[\s\S]*<h1>Obrigado\.?<\/h1>[\s\S]*<div class="closing-resource">[\s\S]*class="repo-qr"/)
-  assert.match(css, /\.slidev-layout\.closing-slide \.closing-slide-content\s*\{[^}]*display:\s*grid;[^}]*grid-template-columns:[^;]*;[^}]*align-items:\s*center;[^}]*width:\s*100%;/)
+  assert.match(css, /\.slidev-layout\.closing-slide \.closing-slide-content\s*\{[^}]*display:\s*grid;[^}]*grid-template-columns:[^;]*;[^}]*align-items:\s*stretch;[^}]*width:\s*100%;/)
 })
 
-test('cover omits worksheet-style mathematical drawings', () => {
+test('cover presents the empirical retrieval gap without worksheet-style drawings', () => {
   assert.doesNotMatch(slides, /class="cover-art [^"]+"/)
-  assert.doesNotMatch(css, /\.cover-art/)
+  assert.match(slides, /class="cover-visual"[\s\S]*<strong>15<\/strong>[\s\S]*<strong>14<\/strong>[\s\S]*Sokkhey permanece sem cópia verificável/i)
+  assert.match(css, /\.cover-visual\s*\{/)
 })
 
 test('visual figures stay inside the presentation frame', () => {
