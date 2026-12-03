@@ -249,9 +249,9 @@ def test_mmat_is_criterion_level_and_has_auditable_provenance() -> None:
     normalized_methodology = " ".join(methodology.split())
     assert "Institute of Medicine" not in methodology
     assert "referências do" not in methodology
-    storyboard = _read(TCC_ROOT / "presentation" / "APRESENTACAO_TCC_SLIDES_CONTEUDO.md")
+    script = _read(TCC_ROOT / "presentation" / "ROTEIRO_FALAS_TCC.md")
     slides = _read(REPO_ROOT / "presentation" / "slides.md")
-    for text in (methodology, storyboard, slides):
+    for text in (methodology, script, slides):
         assert "Nove textos estão arquivados" not in text
         assert "nove fontes" not in text
     assert r"\citeonline{Zeng2025_6923}" in chapter

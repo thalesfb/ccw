@@ -43,8 +43,8 @@ Examples:
 
 The TCC manuscript owns the scientific narrative; versioned evidence artifacts
 support its numerical and documentary claims. A change to either requires
-reviewing every affected README, page, slide, storyboard, parallel export, and
-image in the same pull request. Historical snapshots must remain explicitly dated.
+reviewing every affected README, page, slide, speaker script, and image in the
+same pull request. Historical snapshots must remain explicitly dated.
 
 Run `python scripts/sync_project_docs.py --write` for generated blocks. Review
 manual summaries and images before `--record-review`, then run `--check` and

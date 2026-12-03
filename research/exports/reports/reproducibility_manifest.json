@@ -2,7 +2,7 @@
   "schema_version": "1.3",
   "snapshot_date": "2026-09-03",
   "scope_updated_at": "2026-10-20",
-  "generated_at": "2026-11-27T20:39:42+00:00",
+  "generated_at": "2026-12-03T22:56:28+00:00",
   "database": {
     "path": "research/systematic_review.sqlite",
     "versioned": false,
@@ -621,7 +621,7 @@
     {
       "path": "research/requirements.txt",
       "role": "research runtime dependencies",
-      "sha256": "01536d375fa3e4868c83ebaf7166e639a8547cb1a054e93eb91ef1ffc7802d5b"
+      "sha256": "6129ff1816fd25168ee2de395ec8c3420d28e3a26be48728172dd6d18b2b25c4"
     }
   ],
   "companion_documents": [

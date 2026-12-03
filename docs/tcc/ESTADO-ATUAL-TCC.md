@@ -99,11 +99,10 @@ computacional futura dependerá de decisão e protocolo próprios, incluindo
 fonte, termos de uso, desfecho, limiares e divisão dos dados.
 
 A apresentação de defesa canônica é `presentation/slides.md`, compilada com
-Slidev em 24 slides. O PPTX editável em
-`results/tcc/presentation/ensino_personalizado_de_matematica_tcc.pptx` contém
-19 slides e é uma exportação paralela, gerada por outro script; não é o deck
-Slidev nem é exportado automaticamente dele. Seus resumos devem ser conferidos
-quando o conteúdo canônico mudar, conforme o
+Slidev em 24 slides. O PPTX da defesa, `defesa-tcc.pptx`, é exportado desse
+deck pelo CI, com as notas do apresentador, e publicado em
+`/ccw/presentation/defesa-tcc.pptx`; não é versionado. Os resumos do deck devem
+ser conferidos quando o conteúdo canônico mudar, conforme o
 [contrato de sincronização](DOCUMENTATION_SYNC.md). O material em
 `results/ptc/presentation/` corresponde à apresentação histórica do PTC, não à
 defesa do TCC.

@@ -77,10 +77,8 @@ REVIEW_TARGETS = (
     "results/tcc/images/README.md",
     "index.html", "research/index.html", "results/tcc/index.html",
     "presentation/slides.md",
-    "results/tcc/presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md",
-    "scripts/generate_tcc_presentation.py",
+    "results/tcc/presentation/ROTEIRO_FALAS_TCC.md",
     "scripts/sync_project_docs.py",
-    "results/tcc/presentation/ensino_personalizado_de_matematica_tcc.pptx",
     OVERVIEW,
 )
 

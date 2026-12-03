@@ -83,22 +83,12 @@ def test_study_list_generators_use_registry_citations() -> None:
     assert r"\estudocite{UniversityMathematics2026_6919}" in components
 
 
-def test_slide_generator_reads_current_registry_and_uses_reader_codes() -> None:
+def test_defense_deck_uses_reader_codes_not_operational_numbers() -> None:
     root = Path(__file__).resolve().parents[2]
-    import sys
-
-    sys.path.insert(0, str(root))
-    from scripts.generate_tcc_presentation import build_deck, study_codes_by_id
-
-    codes = study_codes_by_id()
-    assert [codes[study_id] for _, study_id, _ in EXPECTED_CODES] == [row[0] for row in EXPECTED_CODES]
-    deck_text = "\n".join(
-        shape.text for slide in build_deck().slides for shape in slide.shapes if shape.has_text_frame
-    )
-    for code in ("E05", "E07", "E10", "E14", "E15"):
-        assert code in deck_text
-    assert "estudo 5" not in deck_text.lower()
-    assert "estudo 8" not in deck_text.lower()
+    slides = (root / "presentation/slides.md").read_text(encoding="utf-8")
+    assert "Sokkhey (E10)" in slides
+    assert "estudo 5" not in slides.lower()
+    assert "estudo 8" not in slides.lower()
 
 
 def test_study_tables_list_rows_in_code_order() -> None:

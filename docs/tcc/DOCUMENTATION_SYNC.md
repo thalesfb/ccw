@@ -10,7 +10,7 @@ desse relato, não versões independentes do método ou dos objetivos.
 
 | Informação | Fonte | Consumidores que devem ser conferidos juntos |
 | --- | --- | --- |
-| Pergunta, objetivo geral e objetivos específicos | `results/tcc/conteudo/introducao.tex` | READMEs, Slidev, storyboard, export PPTX e infográfico |
+| Pergunta, objetivo geral e objetivos específicos | `results/tcc/conteudo/introducao.tex` | READMEs, Slidev, roteiro de falas e infográfico |
 | Fluxo de seleção e datas do snapshot | `research/exports/reports/reproducibility_manifest.json`, confrontado com o escopo e os exports | Manuscrito, reconciliação, relatórios, site, slides e infográfico |
 | Respostas MMAT e seus denominadores | CSVs de escopo, reapreciação e componentes em `research/data/` | Tabelas geradas, manuscrito, página MMAT, resumos, slides e infográfico |
 | Disponibilidade e cobertura documental | `study_contribution_current.json` e `evidence_sources_current.json` | Matriz de cobertura, auditoria de estudos, notas de estado e páginas |

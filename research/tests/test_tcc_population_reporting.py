@@ -84,7 +84,7 @@ def test_tcc_and_presentation_use_the_updated_primary_text_coverage() -> None:
     methodology = (ROOT / "results/tcc/conteudo/metodologia.tex").read_text(encoding="utf-8")
     results = (ROOT / "results/tcc/conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
     presentation = (
-        ROOT / "results/tcc/presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md"
+        ROOT / "results/tcc/presentation/ROTEIRO_FALAS_TCC.md"
     ).read_text(encoding="utf-8")
     normalized_presentation = " ".join(presentation.split())
 
@@ -97,15 +97,15 @@ def test_tcc_and_presentation_use_the_updated_primary_text_coverage() -> None:
     assert r"dois não foram recuperados: \citeonline{Multimodels2020_002} e \citeonline{Zeng2025_6923}" in results
     assert "dos quais 14 têm texto recuperado" in results
     assert "núcleo empírico" not in results
-    assert "15 estudos, 14 textos recuperados, ressalva de Sokkhey e exclusão de Zeng" in normalized_presentation
-    assert "**Seleção original.** 15 estudos" in normalized_presentation
+    assert "Dos 15 estudos da seleção original, 14 têm texto completo recuperado" in normalized_presentation
+    assert "Zeng também não foi recuperado, mas está fora dos 15" in normalized_presentation
     assert "nove registros tiveram" not in results.lower()
     assert "nove registros tiveram" not in presentation.lower()
 
 
 def test_prisma_counts_are_current_in_tcc_presentation_and_appendix() -> None:
-    storyboard = " ".join(
-        (ROOT / "results/tcc/presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md")
+    script = " ".join(
+        (ROOT / "results/tcc/presentation/ROTEIRO_FALAS_TCC.md")
         .read_text(encoding="utf-8")
         .split()
     )
@@ -120,7 +120,7 @@ def test_prisma_counts_are_current_in_tcc_presentation_and_appendix() -> None:
         encoding="utf-8"
     )
 
-    assert "15 estudos, 14 textos recuperados, ressalva de Sokkhey e exclusão de Zeng" in storyboard
+    assert "Dos 15 estudos da seleção original, 14 têm texto completo recuperado" in script
     flow_description = slides.split('id="prisma-flow-description">', 1)[1].split("</p>", 1)[0]
     assert "17 relatórios procurados; 2 não recuperados; 15 avaliados em texto completo" in flow_description
     assert "14 textos recuperados; 15 estudos na seleção original" in flow_description
@@ -134,7 +134,7 @@ def test_prisma_counts_are_current_in_tcc_presentation_and_appendix() -> None:
     assert r"17 relatórios procurados, dois não foram recuperados: \citeonline{Multimodels2020_002} e \citeonline{Zeng2025_6923}. Quinze foram avaliados" in flow
     assert r"\ref{fig:prisma-flow}" in appendix
     assert r"\ref{tab:stats-descritivas}" in appendix
-    assert "quatro não foi recuperado" not in storyboard
+    assert "quatro não foi recuperado" not in script
     assert "4 não recuperados, 13 avaliados" not in appendix
     assert "quatro descrições se limitam" not in appendix
     assert "Zeng não recuperado e fora dos 15" in export_readme
@@ -144,14 +144,14 @@ def test_prisma_counts_are_current_in_tcc_presentation_and_appendix() -> None:
 
 def test_canonical_defense_deck_uses_reconciled_full_text_counts() -> None:
     slides = " ".join((ROOT / "presentation/slides.md").read_text(encoding="utf-8").split())
-    parallel_pptx = (ROOT / "scripts/generate_tcc_presentation.py").read_text(encoding="utf-8")
+    script = " ".join((ROOT / "results/tcc/presentation/ROTEIRO_FALAS_TCC.md").read_text(encoding="utf-8").split())
     flow_description = slides.split('id="prisma-flow-description">', 1)[1].split("</p>", 1)[0]
 
     assert "17 relatórios procurados; 2 não recuperados; 15 avaliados em texto completo" in flow_description
     assert "2 não recuperados" in flow_description
     assert "15 estudos na seleção original" in flow_description
     assert "para 13, avaliação em texto completo" not in slides
-    assert "Dos 17 relatórios procurados, dois (Sokkhey e Zeng) não foram recuperados e 15 foram avaliados em texto completo" in parallel_pptx
+    assert "Dos 17 relatórios procurados, dois não foram recuperados" in script
 
 
 def test_gray_literature_eligibility_has_an_explicit_methodological_rationale() -> None:
@@ -167,10 +167,7 @@ def test_tcc_and_decks_do_not_call_operational_prioritization_eligibility() -> N
     methodology = (ROOT / "results/tcc/conteudo/metodologia.tex").read_text(encoding="utf-8")
     review = (ROOT / "results/tcc/conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
     slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
-    pptx_source = (ROOT / "scripts/generate_tcc_presentation.py").read_text(encoding="utf-8")
-    storyboard = (
-        ROOT / "results/tcc/presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md"
-    ).read_text(encoding="utf-8")
+    script = (ROOT / "results/tcc/presentation/ROTEIRO_FALAS_TCC.md").read_text(encoding="utf-8")
 
     assert "triagem e a avaliação de elegibilidade, 18 registros" not in results
     assert "priorização por relevância" in review
@@ -178,9 +175,9 @@ def test_tcc_and_decks_do_not_call_operational_prioritization_eligibility() -> N
     assert r"\ref{sec:limitacoes-revisao}" in methodology
     assert "A priorização por metadados e resumos tampouco equivale à elegibilidade por texto completo" in review
     assert "9 tiveram texto primário revisado e 8 foram" not in slides
-    assert "nove registros com texto primário revisado e oito" not in pptx_source
-    assert "na elegibilidade; 2.468 excluídos na elegibilidade" not in storyboard
-    assert "encaminhou 2.486 para elegibilidade" not in storyboard
+    assert "nove registros com texto primário revisado e oito" not in script
+    assert "na elegibilidade; 2.468 excluídos na elegibilidade" not in script + slides
+    assert "encaminhou 2.486 para elegibilidade" not in script + slides
     flow_description = " ".join(slides.split('id="prisma-flow-description">', 1)[1].split("</p>", 1)[0].split())
     assert "11.904 registros identificados" in flow_description
     assert "18 relatórios na lista" in flow_description
