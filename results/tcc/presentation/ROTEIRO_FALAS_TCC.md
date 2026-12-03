@@ -17,25 +17,25 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 | 7 | Objetivos específicos — Quatro objetivos, quatro produtos | 0:45 |
 | 8 | Método — Revisão sistemática: busca em três camadas | 0:45 |
 | 9 | Fontes — Quatro bases de indexação complementares | 0:25 |
-| 10 | Fluxo prisma — Fluxograma de seleção | 1:05 |
+| 10 | Fluxo PRISMA — Fluxograma de seleção | 1:05 |
 | 11 | Seleção original — 15 estudos na seleção; 14 textos recuperados | 0:35 |
 | 12 | Corte de relevância — O corte 4,0 é heurístico: havia elegíveis abaixo dele | 1:00 |
 | 13 | Qualidade metodológica — MMAT conferido: critério a critério, sem nota global | 0:45 |
-| 14 | Resultado — oe1 — Para que as técnicas são usadas nos 15 estudos | 1:10 |
-| 15 | Resultado — oe2 — O que falta nos relatos: a resposta mais comum é “não é possível concluir” | 0:55 |
-| 16 | Resultado — oe2 — Três eixos de risco viraram requisitos | 0:50 |
+| 14 | Resultado — OE1 — Para que as técnicas são usadas nos 15 estudos | 1:10 |
+| 15 | Resultado — OE2 — O que falta nos relatos: a resposta mais comum é “não é possível concluir” | 0:55 |
+| 16 | Resultado — OE2 — Três eixos de risco viraram requisitos | 0:50 |
 | 17 | Síntese — O que a evidência permite especificar | 0:45 |
 | 18 | Alcance — O que o TCC entrega, e o que não entrega | 0:40 |
 | 19 | Evidências e limites — Exemplos de limitações nos estudos consultados | 0:55 |
-| 20 | Resultado — oe3 — Da evidência aos requisitos: uma cadeia rastreável | 1:00 |
+| 20 | Resultado — OE3 — Da evidência aos requisitos: uma cadeia rastreável | 1:00 |
 | 21 | Arquitetura e saída — O professor vê indícios e incerteza, não um veredito | 1:15 |
-| 22 | Oe3 e oe4 — Regras do protocolo proposto | 1:10 |
+| 22 | OE3 e OE4 — Regras do protocolo proposto | 1:10 |
 | 23 | Conclusão — Resposta: uma especificação verificável antes dos dados | 1:05 |
 | 24 | Encerramento | 0:15 |
 
 ## 1. Capa — 0:25
 
-**Mostrar:** título e a faixa inferior (revisão, 15 estudos, especificação conceitual).
+**Mostrar:** título, subtítulo, formando, orientação e instituição.
 
 **Fala:** Boa tarde. Este TCC reúne uma revisão sistemática de técnicas computacionais no ensino de matemática e a especificação documental de um protótipo para apoiar a interpretação docente. Não apresenta sistema validado em escola.
 
@@ -87,7 +87,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Fala:** As fontes foram Semantic Scholar, OpenAlex, Crossref e CORE. Após remover 29 duplicatas, restaram 11.875 registros. As contagens indicam a origem da versão mantida, não cobertura exclusiva.
 
-## 10. Fluxo prisma — Fluxograma de seleção — 1:05
+## 10. Fluxo PRISMA — Fluxograma de seleção — 1:05
 
 **Mostrar:** percorrer o fluxograma de cima para baixo, apontando cada caixa.
 
@@ -111,19 +111,19 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Fala:** O MMAT combina duas perguntas de triagem e cinco critérios da categoria, respondidos como Sim, Não ou Não é possível concluir. Nos 14 textos, S1 teve 14 Sim; S2, 13 Sim e um resultado inconclusivo. Apresento critério a critério, sem nota global. Nos três estudos mistos, respostas dos componentes seguem identificadas como assistidas por IA.
 
-## 14. Resultado — oe1 — Para que as técnicas são usadas nos 15 estudos — 1:10
+## 14. Resultado — OE1 — Para que as técnicas são usadas nos 15 estudos — 1:10
 
 **Mostrar:** as cinco barras; depois o aviso de categorias não homogêneas.
 
 **Fala:** No OE1, as finalidades principais foram predição ou classificação em oito estudos, personalização ou tutoria em três, intervenção didática em dois, modelagem cognitiva em um e integração curricular em um. Em predição, a finalidade pedagógica é inferida pelo alvo. As categorias não são homogêneas; descrevem apenas este recorte.
 
-## 15. Resultado — oe2 — O que falta nos relatos: a resposta mais comum é “não é possível concluir” — 0:55
+## 15. Resultado — OE2 — O que falta nos relatos: a resposta mais comum é “não é possível concluir” — 0:55
 
 **Mostrar:** a grade; destacar a linha quantitativo descritivo (Q2 a Q4 com 7 de 7).
 
 **Fala:** No OE2, Q2, Q3 e Q4 foram inconclusivos nos sete estudos quantitativos descritivos. Isso indica falta de informação nos relatos, não falha demonstrada. A especificação exige declarar alvo, população, transformações dos dados e avaliação.
 
-## 16. Resultado — oe2 — Três eixos de risco viraram requisitos — 0:50
+## 16. Resultado — OE2 — Três eixos de risco viraram requisitos — 0:50
 
 **Mostrar:** as três colunas e os códigos R e F de cada uma; o rodapé de equidade.
 
@@ -147,7 +147,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Fala:** Dois exemplos ilustram limites, sem indicar frequência. He et al. relatam oito turmas de 45 e amostras de 90 por comparação sem esclarecer a relação; um professor atende as duas turmas de controle, o que motiva declarar denominador e unidade de análise. Nyantah et al. descrevem alocação como aleatória e quase experimental; os grupos já diferiam no pré-teste e a intervenção combinava animação e jigsaw. Não se atribui o resultado à animação isolada.
 
-## 20. Resultado — oe3 — Da evidência aos requisitos: uma cadeia rastreável — 1:00
+## 20. Resultado — OE3 — Da evidência aos requisitos: uma cadeia rastreável — 1:00
 
 **Mostrar:** a cadeia da esquerda para a direita; depois o exemplo R04 e o quadro das duas matrizes.
 
@@ -159,7 +159,7 @@ Cada bloco indica o que mostrar na tela e a fala sugerida. Os números e as form
 
 **Fala:** A arquitetura cobre ingestão (F01), preparação (F02), modelagem (F03), avaliação (F05) e apresentação com revisão docente (F04 e F06); F07 registra e exporta. A saída fictícia mostra 4 acertos em 6, taxa 0,67 e intervalo de Wilson de 95% entre 0,30 e 0,90. Não permite concluir sobre o estudante; a média das probabilidades previstas não tem intervalo próprio, calibração não foi examinada e o alerta de risco está desabilitado. A professora decide o próximo passo.
 
-## 22. Oe3 e oe4 — Regras do protocolo proposto — 1:10
+## 22. OE3 e OE4 — Regras do protocolo proposto — 1:10
 
 **Mostrar:** painel esquerdo, condições i a iii; painel direito, regra docente e conferência técnica.
 

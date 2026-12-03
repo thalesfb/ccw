@@ -18,26 +18,33 @@ transition: slide-left
 mdc: true
 ---
 
+<div class="cover-art cover-art-top-left" aria-hidden="true">p(X) = e<sup>β₀ + β₁X₁</sup> / (1 + e<sup>β₀ + β₁X₁</sup>)</div>
+<div class="cover-art cover-art-top" aria-hidden="true">G = Σ<sub>k</sub> p̂<sub>mk</sub>(1 − p̂<sub>mk</sub>)</div>
+<div class="cover-art cover-art-top-right" aria-hidden="true">P(Y = k | X = x) ∝ π<sub>k</sub> ∏<sub>j</sub> f<sub>kj</sub>(x<sub>j</sub>)</div>
+<div class="cover-art cover-art-left" aria-hidden="true">f̂<sub>comb</sub>(x) = (1/B) Σ<sub>b</sub> f̂<sup>b</sup>(x)</div>
+<div class="cover-art cover-art-right" aria-hidden="true">Σ<sub>l</sub> (1/|C<sub>l</sub>|) Σ (x<sub>ij</sub> − x<sub>i′j</sub>)²</div>
+<div class="cover-art cover-art-bottom-left" aria-hidden="true">f(X) = β₀ + Σ<sub>k</sub> β<sub>k</sub> g(w<sub>k0</sub> + Σ<sub>j</sub> w<sub>kj</sub>X<sub>j</sub>)</div>
+<div class="cover-art cover-art-bottom" aria-hidden="true">P(Y = j | X = x₀) = (1/k) Σ<sub>i∈N₀</sub> I(y<sub>i</sub> = j)</div>
+<div class="cover-art cover-art-bottom-right" aria-hidden="true">F₁ = 2 · P · R / (P + R)</div>
+
 <div class="ifc-mark" aria-label="Instituto Federal Catarinense — Campus Videira">
   <img class="ifc-logo" src="/branding/ifc-campus-videira-horizontal.png" alt="Instituto Federal Catarinense — Campus Videira">
 </div>
 
 <div class="cover-slide">
-  <span class="cover-kicker">TRABALHO DE CONCLUSÃO DE CURSO</span>
-  <h1>Ensino Personalizado<br>de Matemática</h1>
-  <p class="cover-subtitle">Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
+  <p class="cover-kicker">Trabalho de Conclusão de Curso · Bacharelado em Ciência da Computação</p>
+  <h1>Ensino Personalizado de Matemática:<br><span class="cover-subtitle">revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</span></h1>
+  <div class="cover-rule" aria-hidden="true"></div>
   <div class="cover-credits">
-    <div class="cover-author"><strong>Thales Ferreira Batista</strong><span>Ciência da Computação</span></div>
-    <div class="cover-supervision">
-      <div><span>Orientador</span><strong>Prof. Dr. Rafael Zanin</strong></div>
-      <div><span>Coorientador</span><strong>Prof. Dr. Manassés Ribeiro</strong></div>
-    </div>
+    <div class="cover-person"><span class="cover-role">Formando</span><strong class="cover-author">Thales Ferreira Batista</strong></div>
+    <div class="cover-person"><span class="cover-role">Orientador</span><strong>Prof. Dr. Rafael Zanin</strong></div>
+    <div class="cover-person"><span class="cover-role">Coorientador</span><strong>Prof. Dr. Manassés Ribeiro</strong></div>
   </div>
+  <p class="cover-place">Instituto Federal Catarinense — Campus Videira · Videira, 4 de dezembro de 2026</p>
 </div>
-<div class="cover-snapshot"><span>Revisão sistemática</span><span>Seleção original de 15 estudos</span><span>Especificação conceitual</span></div>
 
 <!--
-[0:25] MOSTRAR: título e a faixa inferior (revisão, 15 estudos, especificação conceitual).
+[0:25] MOSTRAR: título, subtítulo, formando, orientação e instituição.
 
 FALA: Boa tarde. Este TCC reúne uma revisão sistemática de técnicas computacionais no ensino de matemática e a especificação documental de um protótipo para apoiar a interpretação docente. Não apresenta sistema validado em escola.
 -->
@@ -81,7 +88,7 @@ class: content-slide tcc-objective-general-slide
 
 <div class="tcc-objective-layout">
   <div class="tcc-objective-box tcc-action"><span>OBJETO</span><p>Técnicas computacionais aplicadas à educação matemática, 2015–2026.</p></div>
-  <div class="tcc-objective-core"><span class="objective-label">OBJETIVO GERAL</span><p>Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.</p></div>
+  <div class="tcc-objective-core">Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.</div>
   <div class="tcc-objective-box tcc-impact"><span>PARA QUÊ</span><p>Oferecer ao professor indícios de desempenho e de incerteza por habilidade, sem substituir seu julgamento.</p></div>
   <div class="tcc-objective-box tcc-scope"><span>ESCOPO</span><p>Revisão sistemática e especificação documental. Não inclui protótipo validado nem avaliação de eficácia.</p></div>
 </div>
@@ -625,20 +632,19 @@ class: closing-slide
 ---
 
 <div class="closing-slide-content">
-  <div class="closing-copy">
-    <span class="closing-kicker">TRABALHO DE CONCLUSÃO DE CURSO</span>
-    <h1>Obrigado.</h1>
-    <h2>Perguntas e discussão</h2>
-    <div class="close-rule"></div>
-    <p class="close-title"><strong>Ensino Personalizado de Matemática</strong><br>Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
-  </div>
-  <div class="closing-resource">
-    <div class="close-repository">
-      <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
-      <div class="close-repository-copy"><strong>Acesse o projeto</strong><span>Código, dados derivados e apresentação versionados</span></div>
-    </div>
-    <p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a><br>Repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
-  </div>
+<div class="close-mark" aria-hidden="true">∫</div>
+
+<h1>Obrigado</h1>
+
+<h2>Perguntas e discussão</h2>
+
+<div class="close-rule"></div>
+<div class="close-repository">
+  <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">
+  <div class="close-repository-copy"><strong>Aponte a câmera para a fonte pública</strong><span>código, dados derivados e apresentação versionados</span></div>
+</div>
+<p class="close-title"><strong>Ensino Personalizado de Matemática</strong><br>Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
+<p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a> · repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
 </div>
 
 <!--
