@@ -6,16 +6,18 @@ const slides = await readFile(new URL('../slides.md', import.meta.url), 'utf8')
 const css = await readFile(new URL('../styles/index.css', import.meta.url), 'utf8')
 
 test('closing slide keeps the Q&A moment and public project access on a centered axis', () => {
-  assert.match(slides, /<div class="close-mark"[\s\S]*<h1>Obrigado<\/h1>[\s\S]*<h2>Perguntas e discussão<\/h2>[\s\S]*class="repo-qr"[\s\S]*class="close-sources"/)
+  const closingSlide = slides.split('class: closing-slide')[1]?.split('<!--')[0] ?? ''
+  assert.match(closingSlide, /class="closing-slide-content"[\s\S]*class="close-mark"[\s\S]*<h1>Obrigado<\/h1>[\s\S]*<h2>Perguntas e discussão<\/h2>/)
+  assert.match(closingSlide, /class="repo-qr"[\s\S]*class="close-links"[\s\S]*>TCC em PDF<\/a>[\s\S]*>Repositório<\/a>/)
   assert.match(css, /\.slidev-layout\.closing-slide h1\s*\{[^}]*text-align:\s*center;/)
-  assert.match(css, /\.slidev-layout\.closing-slide \.close-repository\s*\{[^}]*display:\s*flex;/)
+  assert.match(css, /\.slidev-layout\.closing-slide \.close-repository\s*\{[^}]*display:\s*flex;[^}]*flex-direction:\s*column;[^}]*align-items:\s*center;/)
 })
 
 test('cover shows the full academic title and metadata with decorative formulae hidden from assistive technology', () => {
   assert.doesNotMatch(slides, /class="cover-visual"/)
   assert.match(slides, /Ensino Personalizado de Matemática:<br><span class="cover-subtitle">revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente/)
   assert.match(slides, /Bacharelado em Ciência da Computação/)
-  assert.match(slides, /Videira, 4 de dezembro de 2026/)
+  assert.match(slides, /Campus Videira<\/span>\s*<time datetime="2026-12-04">4 de dezembro de 2026<\/time>/)
   const decorativeBlocks = [...slides.matchAll(/<div class="cover-art [^"]+"([^>]*)>/g)]
   assert.ok(decorativeBlocks.length >= 8)
   assert.equal(decorativeBlocks.every(([, attributes]) => /aria-hidden="true"/.test(attributes)), true)
