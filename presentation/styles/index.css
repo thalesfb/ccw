@@ -637,10 +637,10 @@ small { font-size: 0.73rem; }
 .tcc-open-slide > h1,
 .tcc-next-slide > h1 { text-align: left !important; max-width: 100% !important; }
 .tcc-retained-layout { display: grid; grid-template-columns: 0.78fr 1.22fr; gap: 3.1rem; align-items: center; min-height: 20.8rem; margin-top: 0.8rem; }
-.tcc-retained-number { padding-left: 0.45rem; }
+.tcc-retained-number { justify-self: center; text-align: center; }
 .tcc-retained-number > strong { display: block; color: #2d75a0 !important; font: 800 7.6rem/0.78 'Asap', sans-serif; letter-spacing: -0.11em; }
 .tcc-retained-number > span { display: block; margin-top: 0.7rem; font: 800 1.2rem/1.03 'Asap', sans-serif; }
-.tcc-retained-rule { width: 9.5rem; height: 0.28rem; margin: 1.1rem 0 0.75rem; background: #e3a429; }
+.tcc-retained-rule { width: 9.5rem; height: 0.28rem; margin: 1.1rem auto 0.75rem; background: #e3a429; }
 .tcc-retained-number p { color: #555 !important; font: italic 0.98rem/1.16 'Asap', sans-serif; }
 .tcc-retained-copy { padding: 0.25rem 0 0.25rem 1.25rem; border-left: 1px solid #cfcfcf; }
 .tcc-retained-strata { display: grid; grid-template-columns: 3.3rem 1fr; align-items: center; gap: 0.45rem 0.65rem; margin-bottom: 1.05rem; }
