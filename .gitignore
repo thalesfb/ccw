@@ -227,3 +227,9 @@ brainstorm.txt
 
 # Acervo privado de fontes e revisões locais (nunca publicar)
 research/private/
+
+# Local tooling and generated exports
+/.claude/
+/.codex-remote-attachments/
+/.pnpm-store/
+/presentation/exports/

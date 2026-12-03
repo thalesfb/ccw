@@ -54,9 +54,15 @@ O workflow separa fonte e exportação:
   de 19 slides.
 - O build Slidev não incorpora PPTX local: o arquivo só chega ao Pages porque o
   job copia `results/ptc` e `results/tcc` para `_site/results/`.
+- O deck da defesa em PPTX é exportado do próprio Slidev (`npm run export:pptx`,
+  um slide em imagem por página e as notas do apresentador em cada slide). O job
+  `presentation-validation` confere 24 slides e 24 notas e anexa o arquivo como
+  artefato `defesa-tcc-pptx`; o deploy publica a mesma exportação em
+  `/ccw/presentation/defesa-tcc.pptx`. Esse arquivo não é versionado
+  (`presentation/exports/` está no `.gitignore`).
 
-Por isso, `/ccw/presentation/` não é uma pasta de download do PPTX. Após merge e
-deploy bem-sucedido, os endereços públicos esperados são [Slidev](https://thalesfb.github.io/ccw/presentation/),
+Após merge e deploy bem-sucedido, os endereços públicos esperados são [Slidev](https://thalesfb.github.io/ccw/presentation/),
+[PPTX da defesa, exportado do Slidev](https://thalesfb.github.io/ccw/presentation/defesa-tcc.pptx),
 [PPTX do TCC](https://thalesfb.github.io/ccw/results/tcc/presentation/ensino_personalizado_de_matematica_tcc.pptx)
 e [PPTX histórico do PTC](https://thalesfb.github.io/ccw/results/ptc/presentation/ensino_personalizado_de_matematica.pptx).
 Os URLs não confirmam publicação antes de um deploy concluído.

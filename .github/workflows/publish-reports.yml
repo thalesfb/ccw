@@ -104,7 +104,12 @@ jobs:
       - name: Build presentation
         working-directory: presentation
         run: npm run build -- --base /ccw/presentation/
-      
+
+      - name: Export defense deck to PPTX
+        working-directory: presentation
+        run: |
+          npm run export:pptx -- --executable-path "$(command -v google-chrome)"
+
       - name: Prepare Pages content
         run: |
           echo "📦 Preparing content for GitHub Pages..."
@@ -144,6 +149,7 @@ jobs:
           fi
           test -d "presentation/dist"
           cp -r presentation/dist _site/presentation
+          cp presentation/exports/defesa-tcc.pptx _site/presentation/defesa-tcc.pptx
           echo "✅ Copied results/ directory"
           echo "✅ Copied presentation/ directory"
           
