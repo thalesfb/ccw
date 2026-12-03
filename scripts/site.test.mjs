@@ -33,7 +33,15 @@ for (const page of expectedPages) {
 }
 
 const homepage = read('index.html');
-assert.match(homepage, /Ver MMAT · conferido em 13\/11\/2026/i, 'the homepage must promote the current dated MMAT review');
+assert.match(homepage, /<body class="home-page">/, 'the overview must use its scoped editorial layout');
+assert.match(homepage, /class="metric-grid home-metric-band"/, 'the overview metrics must read as one continuous band');
+assert.match(homepage, /<a class="btn btn-primary" href="#objectives-title">Ver síntese e resultados<\/a>/, 'the hero should guide readers into the homepage content');
+assert.doesNotMatch(homepage, /Escolha um caminho|home-path-|class="hero-panel-link"/, 'the overview must not repeat the global page navigation in its content');
+const homepageMain = homepage.split('<main>', 2)[1].split('</main>', 1)[0];
+assert.doesNotMatch(homepageMain, /href="(?:research\/index\.html|research\/exports\/analysis\/mmat_current\.html|presentation\/)"/, 'top-level pages should be linked from the shared navigation only');
+assert.match(homepage, /<ol class="result-ledger">[\s\S]*class="result-entry"/, 'objective results must use a sequential evidence ledger');
+assert.match(homepage, /class="section home-scope"[\s\S]*class="home-scope-main"[\s\S]*class="home-scope-pending"/, 'scope and pending work must use distinct editorial surfaces');
+assert.doesNotMatch(homepage, /class="feature-card"|class="surface-card"/, 'the overview must avoid repeating the same feature-card pattern');
 assert.doesNotMatch(homepage, /MMAT histórico \(referência\)/i, 'the homepage must not present the historical page as current');
 assert.match(homepage, /15 estudos empíricos integram a seleção original/i, 'the homepage must identify the 15-study selection as historical');
 assert.match(homepage, /com 14 relatórios recuperados/i, 'the homepage must distinguish recovered reports from the historical selection');
