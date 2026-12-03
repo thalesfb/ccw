@@ -13,17 +13,15 @@
 ## Arquivo da defesa
 
 `slides.md` é o deck canônico da defesa: contém 24 slides, incluindo a capa, e
-é a fonte usada para compilar a apresentação pública. `results/tcc/presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md`
-é o storyboard de 24 slides que documenta sua progressão; não é a fonte de
-renderização.
+é a fonte usada para compilar a apresentação pública. Mudanças no TCC exigem
+conferir os resumos do deck, conforme
+[`DOCUMENTATION_SYNC.md`](../docs/tcc/DOCUMENTATION_SYNC.md).
 
-O arquivo `results/tcc/presentation/ensino_personalizado_de_matematica_tcc.pptx`
-é um export editável paralelo de 19 slides, gerado por outro script. Ele não é
-o arquivo da defesa, não é exportado de `slides.md` e não permanece sincronizado
-automaticamente. Isso não autoriza divergências científicas: mudanças no TCC
-exigem conferir os resumos do Slidev, do storyboard e do export paralelo, conforme
-[`DOCUMENTATION_SYNC.md`](../docs/tcc/DOCUMENTATION_SYNC.md). Para apresentar o
-TCC, use o deck Slidev.
+O PPTX da defesa, `defesa-tcc.pptx`, é exportado deste mesmo deck com
+`npm run export:pptx`: um slide em imagem por página e as notas do apresentador
+em cada slide. O arquivo fica em `exports/` (não versionado); o CI o anexa como
+artefato `defesa-tcc-pptx` e o deploy o publica em
+`/ccw/presentation/defesa-tcc.pptx`. Não há outro export PPTX do TCC.
 
 A fala integra o deck canônico como notas do apresentador em cada slide
 (tecla `P` no Slidev). O mesmo texto, com o que mostrar e o tempo de cada

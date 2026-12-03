@@ -76,7 +76,7 @@ Propor uma especificação técnica e pedagógica de protótipo para apoiar a in
 │   ├── exports/        # Snapshot, relatórios e visualizações versionados
 │   └── private/        # Acervo e auditorias locais; ignorados pelo Git
 ├── prototype/          # Código técnico com testes sintéticos, sem ensaio educacional
-├── results/            # PTC histórico e fontes, PDF e export paralelo do TCC
+├── results/            # PTC histórico e fontes, PDF e roteiro de falas do TCC
 ├── presentation/       # Fonte canônica da apresentação Slidev
 ├── scripts/            # Compilação, publicação e sincronização documental
 └── README.md           # Visão geral derivada do TCC e dos artefatos

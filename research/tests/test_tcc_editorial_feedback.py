@@ -112,12 +112,12 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("98 respostas", root_readme)
         self.assertIn("Sokkhey permanece na seleção original sem apreciação MMAT", root_readme)
         slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
-        storyboard = (ROOT / "results/tcc/presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md").read_text(encoding="utf-8")
-        self.assertNotIn("3 de 98", slides + storyboard)
-        for text in (slides, storyboard):
-            self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT", text)
+        script = (ROOT / "results/tcc/presentation/ROTEIRO_FALAS_TCC.md").read_text(encoding="utf-8")
+        self.assertNotIn("3 de 98", slides + script)
+        self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT", slides)
+        for text in (slides, script):
             self.assertNotIn("não revalidadas", text)
-        self.assertIn("respostas dos componentes qualitativo e quantitativo", slides + storyboard)
+        self.assertIn("respostas dos componentes qualitativo e quantitativo", slides)
         foundation = (TCC / "conteudo/fundamentacao.tex").read_text(encoding="utf-8")
         self.assertNotIn(r"\citeonline[p.~42--44]{NRC2001}", foundation)
         self.assertIn(r"\citeonline{NRC2001}", foundation)
@@ -223,18 +223,18 @@ class EditorialFeedbackTests(unittest.TestCase):
         results = (TCC / "conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
         self.assertIn("Pendente: texto integral da tese não recuperado; MMAT não aplicado.", results)
 
-    def test_defense_deck_and_parallel_pptx_are_distinguished(self):
+    def test_defense_pptx_is_exported_from_the_slidev_deck(self):
         slidev_readme = (ROOT / "presentation/README.md").read_text(encoding="utf-8")
-        pptx_readme = (TCC / "presentation/README.md").read_text(encoding="utf-8")
-        storyboard = (TCC / "presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md").read_text(encoding="utf-8")
+        tcc_readme = " ".join((TCC / "presentation/README.md").read_text(encoding="utf-8").lower().split())
         slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
-        normalized_pptx_readme = re.sub(r"\s+", " ", pptx_readme.lower())
         self.assertIn("deck canônico da defesa", slidev_readme.lower())
         self.assertIn("24 slides", slidev_readme)
-        self.assertIn("export editável paralelo", pptx_readme.lower())
-        self.assertIn("19 slides", pptx_readme)
-        self.assertIn("não é o arquivo da defesa", normalized_pptx_readme)
-        self.assertEqual(len(re.findall(r"^\d+\. \*\*", storyboard, re.M)), 24)
+        self.assertIn("defesa-tcc.pptx", slidev_readme)
+        self.assertIn("defesa-tcc.pptx", tcc_readme)
+        self.assertIn("exportado do deck slidev", tcc_readme)
+        self.assertFalse((TCC / "presentation/ensino_personalizado_de_matematica_tcc.pptx").exists())
+        self.assertFalse((ROOT / "scripts/generate_tcc_presentation.py").exists())
+        self.assertFalse((TCC / "presentation/APRESENTACAO_TCC_SLIDES_CONTEUDO.md").exists())
         self.assertEqual(len(re.findall(r"^layout: \w+$", slides, re.M)), 24)
 
     def test_speech_lives_in_presenter_notes_and_script(self):
@@ -247,9 +247,8 @@ class EditorialFeedbackTests(unittest.TestCase):
         export_readme = " ".join(
             (TCC / "presentation/README.md").read_text(encoding="utf-8").lower().split()
         )
-        self.assertIn("a fala não integra este export paralelo", export_readme)
         self.assertIn("roteiro de falas do deck canônico slidev", export_readme)
-        self.assertIn("não se aplica ao export paralelo", export_readme)
+        self.assertIn("notas do apresentador", export_readme)
 
     def test_public_evidence_note_states_scope_without_private_workflow(self):
         note_path = ROOT / "docs/TCC_REPRODUCIBILITY_NOTE.md"
@@ -274,21 +273,18 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn(date.fromisoformat(coverage["review_date"]).strftime("%d/%m/%Y"), status)
         self.assertIn("Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT", status)
         self.assertIn("Slidev em 24 slides", status)
-        self.assertIn("19 slides", status)
-        self.assertIn("exportação paralela", status)
+        self.assertIn("defesa-tcc.pptx", status)
+        self.assertNotIn("exportação paralela", status)
         self.assertNotIn("Colab CLI", status)
         self.assertNotIn("MCP", status)
         slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
-        pptx_source = (ROOT / "scripts/generate_tcc_presentation.py").read_text(encoding="utf-8")
         self.assertIn("o autor conferiu S1 (14 Y) e S2 (13 Y; 1 CT)", slides)
         self.assertIn("sem escore agregado", slides)
         self.assertNotIn("não usar na defesa", slides)
         self.assertNotIn("Snapshot: 03/09/2026", slides)
-        self.assertNotIn("Snapshot adjudicado: 03/09/2026", pptx_source)
-        self.assertIn("Versão para a defesa, MMAT conferido pelo autor", pptx_source)
-        self.assertNotIn("não usar na defesa", pptx_source)
-        self.assertIn("não recebeu MMAT", pptx_source)
-        self.assertNotIn("não receberam MMAT", pptx_source)
+        self.assertNotIn("Snapshot adjudicado: 03/09/2026", slides)
+        self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT", slides)
+        self.assertNotIn("não receberam MMAT", slides)
 
     def test_presentation_governance_matches_current_article_access_counts(self):
         registry_path = ROOT / "research/data/mmat_current_study_registry.csv"
@@ -467,12 +463,12 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("dupla avaliação independente", conclusion)
         self.assertIn("As respostas MMAT dos 14 estudos com texto recuperado foram conferidas pelo autor", conclusion)
         self.assertNotIn("ainda precisam de conferência humana", conclusion)
-        pptx_source = (ROOT / "scripts/generate_tcc_presentation.py").read_text(encoding="utf-8")
-        self.assertNotIn("um único revisor", pptx_source)
-        self.assertNotIn("dupla avaliação independente", pptx_source)
-        self.assertIn("MMAT conferido nos 14 estudos com texto recuperado; Sokkhey permanece na seleção original sem apreciação MMAT", pptx_source)
-        self.assertNotIn("um único pesquisador", pptx_source)
-        self.assertNotIn("conferência humana pendente", pptx_source)
+        slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
+        self.assertNotIn("dupla avaliação independente", slides)
+        self.assertIn("MMAT conferido", slides)
+        self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT", slides)
+        self.assertNotIn("um único pesquisador", slides)
+        self.assertNotIn("conferência humana pendente", slides)
 
     def test_technical_term_is_defined_without_unclear_translation(self):
         theory = (TCC / "conteudo/fundamentacao.tex").read_text(encoding="utf-8")
@@ -692,9 +688,6 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("pipeline", speaker_script.lower())
         slide_source = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
         self.assertNotIn("pipeline", slide_source.lower())
-        pptx_source = (ROOT / "scripts/generate_tcc_presentation.py").read_text(encoding="utf-8")
-        self.assertIn("processamento automatizado são meios", pptx_source)
-        self.assertNotIn("pipeline são meios", pptx_source)
         bodies = []
         for text in (portuguese, english):
             body = text.split(r"\noindent", 1)[1].strip()
