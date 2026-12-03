@@ -108,8 +108,7 @@ jobs:
       - name: Export defense deck to PPTX
         working-directory: presentation
         run: |
-          npx playwright install --with-deps chromium
-          npm run export:pptx
+          npm run export:pptx -- --executable-path "$(command -v google-chrome)"
 
       - name: Prepare Pages content
         run: |

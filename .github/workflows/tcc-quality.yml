@@ -179,14 +179,10 @@ jobs:
         working-directory: presentation
         run: npm run build -- --base /ccw/presentation/
 
-      - name: Install Chromium for the PPTX export
-        working-directory: presentation
-        run: npx playwright install --with-deps chromium
-
       - name: Export defense deck to PPTX with presenter notes
         working-directory: presentation
         run: |
-          npm run export:pptx
+          npm run export:pptx -- --executable-path "$(command -v google-chrome)"
           expected=$(grep -c '\] MOSTRAR:' slides.md)
           slides=$(unzip -Z1 exports/defesa-tcc.pptx | grep -c '^ppt/slides/slide[0-9]*\.xml$')
           notes=$(unzip -Z1 exports/defesa-tcc.pptx | grep -c '^ppt/notesSlides/notesSlide[0-9]*\.xml$')
