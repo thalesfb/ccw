@@ -7,13 +7,15 @@
     "export": "slidev export",
     "validate": "node validate.mjs",
     "test": "node --test",
-    "generate:qr": "node scripts/generate-qr.mjs"
+    "generate:qr": "node scripts/generate-qr.mjs",
+    "export:pptx": "node -e \"require('fs').mkdirSync('exports',{recursive:true})\" && slidev export --format pptx --timeout 120000 --output exports/defesa-tcc.pptx"
   },
   "dependencies": {
     "@slidev/cli": "^52.19.1",
     "@slidev/theme-default": "latest"
   },
   "devDependencies": {
+    "playwright-chromium": "^1.65.2",
     "shiki": "^4.4.3",
     "uqr": "^0.1.3"
   }

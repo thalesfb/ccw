@@ -149,7 +149,7 @@ jobs:
   presentation-validation:
     name: presentation-validation
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -178,6 +178,28 @@ jobs:
       - name: Build presentation
         working-directory: presentation
         run: npm run build -- --base /ccw/presentation/
+
+      - name: Install Chromium for the PPTX export
+        working-directory: presentation
+        run: npx playwright install --with-deps chromium
+
+      - name: Export defense deck to PPTX with presenter notes
+        working-directory: presentation
+        run: |
+          npm run export:pptx
+          expected=$(grep -c '\] MOSTRAR:' slides.md)
+          slides=$(unzip -Z1 exports/defesa-tcc.pptx | grep -c '^ppt/slides/slide[0-9]*\.xml$')
+          notes=$(unzip -Z1 exports/defesa-tcc.pptx | grep -c '^ppt/notesSlides/notesSlide[0-9]*\.xml$')
+          echo "slides=$slides notes=$notes expected=$expected"
+          test "$slides" -eq "$expected"
+          test "$notes" -eq "$expected"
+
+      - name: Upload defense deck PPTX
+        uses: actions/upload-artifact@v4
+        with:
+          name: defesa-tcc-pptx
+          path: presentation/exports/defesa-tcc.pptx
+          if-no-files-found: error
 
   site-validation:
     name: site-validation
