@@ -5,23 +5,26 @@ import { readFile } from 'node:fs/promises'
 const slides = await readFile(new URL('../slides.md', import.meta.url), 'utf8')
 const css = await readFile(new URL('../styles/index.css', import.meta.url), 'utf8')
 
-test('closing slide keeps its complete content on one explicit centered axis', () => {
-  assert.match(slides, /<div class="closing-slide-content">[\s\S]*<h1>Obrigado<\/h1>[\s\S]*<\/div>/)
-  assert.match(css, /\.closing-slide-content\s*\{[^}]*display:\s*flex;[^}]*width:\s*100%;[^}]*align-items:\s*center;[^}]*text-align:\s*center;/)
+test('closing slide keeps the Q&A moment and public project access on a centered axis', () => {
+  assert.match(slides, /<div class="close-mark"[\s\S]*<h1>Obrigado<\/h1>[\s\S]*<h2>Perguntas e discussão<\/h2>[\s\S]*class="repo-qr"[\s\S]*class="close-sources"/)
+  assert.match(css, /\.slidev-layout\.closing-slide h1\s*\{[^}]*text-align:\s*center;/)
+  assert.match(css, /\.slidev-layout\.closing-slide \.close-repository\s*\{[^}]*display:\s*flex;/)
 })
 
-test('decorative mathematical drawings are hidden from assistive technology', () => {
+test('cover shows the full academic title and metadata with decorative formulae hidden from assistive technology', () => {
+  assert.doesNotMatch(slides, /class="cover-visual"/)
+  assert.match(slides, /Ensino Personalizado de Matemática:<br><span class="cover-subtitle">revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente/)
+  assert.match(slides, /Bacharelado em Ciência da Computação/)
+  assert.match(slides, /Videira, 4 de dezembro de 2026/)
   const decorativeBlocks = [...slides.matchAll(/<div class="cover-art [^"]+"([^>]*)>/g)]
   assert.ok(decorativeBlocks.length >= 8)
   assert.equal(decorativeBlocks.every(([, attributes]) => /aria-hidden="true"/.test(attributes)), true)
+  assert.match(css, /\.slidev-layout\.cover-page \.cover-art\s*\{[^}]*pointer-events:\s*none;/)
 })
 
 test('visual figures stay inside the presentation frame', () => {
   assert.match(css, /\.tcc-prisma-slide \.tcc-prisma-image\s*\{[^}]*transform:\s*none;/)
-  assert.match(css, /\.slidev-layout\.cover-page \.cover-art-top\s*\{\s*top:\s*2\.2rem;/)
-  assert.match(css, /\.slidev-layout\.cover-page \.cover-art-bottom\s*\{\s*bottom:\s*2\.1rem;/)
-  assert.match(css, /\.cover-art-top\s*\{\s*top:\s*2\.2rem;/)
-  assert.match(css, /\.cover-art-bottom\s*\{\s*bottom:\s*2\.1rem;/)
+  assert.match(css, /\.slidev-layout\.cover-page \.cover-person\s*\{[^}]*display:\s*flex;/)
 })
 
 test('the objectives roadmap uses the available vertical stage', () => {

@@ -631,7 +631,6 @@ layout: center
 class: closing-slide
 ---
 
-<div class="closing-slide-content">
 <div class="close-mark" aria-hidden="true">∫</div>
 
 <h1>Obrigado</h1>
@@ -645,7 +644,6 @@ class: closing-slide
 </div>
 <p class="close-title"><strong>Ensino Personalizado de Matemática</strong><br>Revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</p>
 <p class="close-sources">Fonte pública do TCC: <a href="https://thalesfb.github.io/ccw/results/tcc/main.pdf">thalesfb.github.io/ccw/results/tcc/main.pdf</a> · repositório: <a href="https://github.com/thalesfb/ccw">github.com/thalesfb/ccw</a></p>
-</div>
 
 <!--
 [0:15] MOSTRAR: o QR do repositório.
