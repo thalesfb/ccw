@@ -30,20 +30,21 @@ Ao alterar o texto, siga o [contrato de sincronização](../../docs/tcc/DOCUMENT
 e confira também os resumos manuais e as imagens. Elementos opcionais do modelo
 continuam disponíveis; não devem ser removidos para atualizar a documentação.
 
-## Elementos opcionais editáveis
+## Dedicatória, agradecimentos e elementos opcionais
 
-Os arquivos `pretextuais/dedicatoria.tex`, `pretextuais/agradecimentos.tex`,
-`pretextuais/epigrafe.tex` e `pretextuais/folhadeautorizacao.tex` permanecem
-disponíveis para preenchimento pelo autor. O formulário de autorização conserva
-a estrutura e o texto histórico do modelo, com os campos pessoais em branco;
-não foi substituído por um título vazio. Os exemplos dos outros elementos estão
-preservados como comentários editáveis, não como declarações pessoais prontas.
-Suas linhas `\include` continuam comentadas em `main.tex`, como já ocorria com
-a autorização no modelo anterior, portanto não geram páginas no PDF padrão.
+Os arquivos `pretextuais/dedicatoria.tex` e
+`pretextuais/agradecimentos.tex` estão preenchidos e incluídos em `main.tex`,
+portanto aparecem no PDF padrão. `pretextuais/epigrafe.tex` e
+`pretextuais/folhadeautorizacao.tex` permanecem disponíveis como elementos
+opcionais. O formulário de autorização conserva a estrutura e o texto histórico
+do modelo, com os campos pessoais em branco; não foi substituído por um título
+vazio. Elementos opcionais ainda inativos não devem ser tratados como declarações
+pessoais prontas.
 
-Para utilizar um elemento, preencha seu arquivo e remova o `%` da respectiva
-linha `\include` em `main.tex`. Recompile e confira o resultado. Não ative
-elementos ainda vazios nem utilize citações sem conferir autoria e fonte.
+Para ativar um elemento opcional ainda inativo, preencha o respectivo arquivo e
+remova o comentário da linha `\include` correspondente em `main.tex`. Recompile
+e confira o resultado. Não inclua elementos vazios nem citações sem conferir
+autoria e fonte.
 
 ### Autorização de publicação e proteção dos dados
 
