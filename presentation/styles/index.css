@@ -1475,11 +1475,20 @@ small { font-size: 0.73rem; }
   width: min(46rem, 76%);
 }
 
-.slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .interpretation-ladder {
-  grid-template-rows: repeat(2, minmax(7.6rem, 1fr));
-  gap: 1.1rem 1rem;
-  min-height: 27rem;
-  margin-top: 0.7rem;
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .interpretation-ladder {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .interpretation-ladder > :nth-child(-n + 3) {
+  grid-column: span 2;
+}
+
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .interpretation-ladder > :nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.slidev-layout.content-slide:not(.tcc-objectives-slide) > .interpretation-ladder > :nth-child(5) {
+  grid-column: 4 / span 2;
 }
 
 .tcc-mission-slide .tcc-mission-layout {
