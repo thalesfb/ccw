@@ -29,9 +29,9 @@ slide, está em
 [`ROTEIRO_FALAS_TCC.md`](../results/tcc/presentation/ROTEIRO_FALAS_TCC.md);
 `research/tests/test_presentation_script.py` confere a correspondência.
 
-O material em `results/ptc/presentation/` é uma terceira apresentação,
-histórica, referente ao PTC. Serve apenas como referência narrativa e visual,
-nunca como fonte dos números atuais do TCC.
+O material em `results/ptc/presentation/` é a apresentação histórica do PTC.
+Serve apenas como referência narrativa e visual, nunca como fonte dos números
+atuais do TCC.
 
 Os gráficos versionados e as contagens do fluxo descrevem a seleção original
 de 15 estudos sob o corte 4,0. Não houve mudança do corte, nova seleção ou
@@ -41,7 +41,7 @@ Sokkhey. Nos três estudos de métodos mistos, o autor não conferiu
 separadamente as respostas dos componentes qualitativo e quantitativo; elas
 permanecem identificadas como assistidas por IA.
 
-## Sequência da defesa (11/2026)
+## Sequência da defesa (04/12/2026)
 
 A sequência atual parte do problema de pesquisa literal, apresenta método e
 fluxo PRISMA uma vez, distingue a seleção original da análise de sensibilidade
