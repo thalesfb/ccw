@@ -396,7 +396,7 @@ p { margin: 0 0 14px; }
   .section-heading p { text-align: left; }
   .mmat-evidence-grid { grid-template-columns: 1fr; }
   .generated-report table { display: block; overflow-x: auto; }
-  .home-page .hero { gap: 22px; }
+  .home-page .hero { gap: 22px; grid-template-columns: 1fr; }
   .home-page .hero-copy { padding: 18px 0 6px; }
   .home-page .home-scope { grid-template-columns: 1fr; }
 }
