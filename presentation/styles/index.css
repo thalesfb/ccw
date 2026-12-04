@@ -1666,28 +1666,6 @@ small { font-size: 0.73rem; }
   .tcc-mission-slide .tcc-mission-copy {
     gap: 0.8rem;
   }
-
-  .slidev-layout.content-slide:not(.tcc-objectives-slide) > .my-auto > .interpretation-ladder,
-  .tcc-mission-slide .tcc-mission-layout,
-  .tcc-sources-slide .tcc-source-grid,
-  .tcc-retained-slide .tcc-retained-layout,
-  .tcc-synthesis-slide .tcc-synthesis-layout,
-  .tcc-boundary-slide .tcc-boundary-layout,
-  .tcc-gaps-slide .tcc-gaps-grid {
-    min-height: 0;
-  }
-
-  .tcc-sources-slide .tcc-source-grid {
-    grid-template-rows: none;
-  }
-
-  .tcc-gaps-slide .tcc-gaps-grid {
-    grid-template-rows: none;
-  }
-
-  .slidev-layout.tcc-objectives-slide .tcc-objective-roadmap {
-    min-height: 0;
-  }
 }
 /* Bookend the defense with evidence and the scope of the contribution. */
 .slidev-layout.cover-page {
