@@ -18,7 +18,7 @@ A numeração inclui a capa e segue o endereço no Slidev. Cada bloco indica o q
 | 6 | Didática da matemática — Acertar ou errar não revela o tipo de erro | 0:40 | 3:25 |
 | 7 | Objetivos específicos — Quatro objetivos, quatro produtos | 0:40 | 4:05 |
 | 8 | Método — Revisão sistemática: busca em três camadas | 0:30 | 4:35 |
-| 9 | Fontes — Quatro bases de indexação complementares | 0:20 | 4:55 |
+| 9 | Fontes — Quatro bases gratuitas com API | 0:20 | 4:55 |
 | 10 | Fluxo PRISMA — Fluxo PRISMA da seleção | 0:50 | 5:45 |
 | 11 | Seleção original — 15 estudos na seleção; 14 textos recuperados | 0:30 | 6:15 |
 | 12 | Corte de relevância — O corte 4,0 é heurístico: havia elegíveis abaixo dele | 0:45 | 7:00 |
@@ -83,7 +83,7 @@ A numeração inclui a capa e segue o endereço no Slidev. Cada bloco indica o q
 
 **Fala:** Combinei termos de matemática, técnica computacional e educação em 72 consultas, 48 em inglês e 24 em português, em quatro bases, de 2015 a 2026. A busca terminou em 31 de agosto de 2026. O PRISMA 2020 orienta o relato da seleção, e o MMAT 2018, a apreciação metodológica dos textos recuperados.
 
-## 9. Fontes — Quatro bases de indexação complementares — 0:20
+## 9. Fontes — Quatro bases gratuitas com API — 0:20
 
 **Mostrar:** Apontar o conjunto das quatro fontes e a legenda das contagens.
 

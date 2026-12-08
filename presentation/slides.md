@@ -228,7 +228,7 @@ class: content-slide tcc-sources-slide
 
 <div class="slide-kicker">08 / FONTES</div>
 
-# Quatro bases de indexação complementares
+# Quatro bases gratuitas com API
 
 <div class="tcc-source-grid">
   <div><span class="tcc-source-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="8" cy="16" r="3"/><circle cx="24" cy="9" r="3"/><circle cx="24" cy="23" r="3"/><path d="m10.8 14.8 10.4-4.6m-10.4 7 10.4 4.6"/></svg></span><p><strong>Semantic Scholar</strong><br>Computação e métricas de influência.<small>1.931 registros</small></p></div>
