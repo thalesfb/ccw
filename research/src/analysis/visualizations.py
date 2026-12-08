@@ -514,6 +514,83 @@ class ReviewVisualizer:
         logger.info(f"Database coverage chart saved to {save_path}")
         return save_path
 
+    def below_cutoff_exploration(
+        self,
+        status_path: Optional[Path] = None,
+        save_path: Optional[Path] = None
+    ) -> Path:
+        """Plot recorded outcomes of the exploration below the 4.0 cutoff.
+
+        Each score band was examined with a different method (census, directed
+        candidate review, stratified random sample), so the chart shows counts
+        per outcome and names the method; it does not compare rates or project
+        the directed review onto its band.
+
+        Args:
+            status_path: Path to ``selection_status_current.json``
+            save_path: Path to save the plot
+
+        Returns:
+            Path to saved plot
+        """
+        import json
+
+        if status_path is None:
+            status_path = Path(__file__).resolve().parents[2] / "data" / "selection_status_current.json"
+        if save_path is None:
+            save_path = self.output_dir / "below_cutoff_exploration.png"
+
+        rationale = json.loads(Path(status_path).read_text(encoding="utf-8"))["rationale"]
+        bands = [
+            ("census_3_75_to_3_95", "3,75 a 3,95", "censo dos {population}"),
+            ("directed_3_50_to_3_74", "3,50 a 3,74", "{examined} escolhidos entre {population}\n(não representa a faixa)"),
+            ("stratified_random_3_00_to_3_49", "3,00 a 3,49", "amostra aleatória de {examined}\nentre {population}"),
+        ]
+        outcomes = [
+            ("eligible", "Elegíveis", "#246b55"),
+            ("ineligible", "Inelegíveis", "#9e9e9e"),
+            ("uncertain", "Incertos", "#d1b477"),
+            ("not_retrieved", "Sem texto recuperado", "#aac5df"),
+        ]
+
+        labels = []
+        rows = []
+        for key, band, method in bands:
+            entry = rationale[key]
+            counts = [int(entry[outcome]) for outcome, _, _ in outcomes]
+            if sum(counts) != int(entry["examined"]):
+                raise ValueError(f"Outcome counts do not add up to examined records for {key}")
+            labels.append(f"{band}\n{method.format(**entry)}")
+            rows.append(counts)
+
+        fig, ax = plt.subplots(figsize=(10, 4.8))
+        y_positions = list(range(len(rows)))[::-1]
+        lefts = [0] * len(rows)
+        for index, (_, name, color) in enumerate(outcomes):
+            values = [row[index] for row in rows]
+            bars = ax.barh(y_positions, values, left=lefts, color=color,
+                           edgecolor="white", linewidth=1.2, label=name)
+            for bar, value in zip(bars, values):
+                if value:
+                    ax.text(bar.get_x() + bar.get_width() / 2, bar.get_y() + bar.get_height() / 2,
+                            str(value), ha="center", va="center", fontsize=11,
+                            color="white" if color in ("#246b55", "#9e9e9e") else "black")
+            lefts = [left + value for left, value in zip(lefts, values)]
+
+        ax.set_yticks(y_positions)
+        ax.set_yticklabels(labels)
+        ax.set_xlabel("Registros examinados")
+        ax.set_ylabel("Faixa de escore")
+        ax.grid(axis="y", visible=False)
+        ax.set_axisbelow(True)
+        ax.legend(ncol=4, loc="upper center", bbox_to_anchor=(0.5, -0.18), frameon=False)
+        plt.tight_layout()
+        plt.savefig(save_path, dpi=300, bbox_inches='tight')
+        plt.close()
+
+        logger.info(f"Below-cutoff exploration chart saved to {save_path}")
+        return save_path
+
     def relevance_score_distribution(
         self,
         df: pd.DataFrame,
@@ -721,6 +798,9 @@ Desvio Padrão: {scores.std():.2f}"""
 
             # Relevance scores
             generated_files.append(self.relevance_score_distribution(df))
+
+            # Below-cutoff exploration (recorded outcomes)
+            generated_files.append(self.below_cutoff_exploration())
 
             # Selection funnel (pass stats if available)
             generated_files.append(self.selection_stages_funnel(df, stats=stats))

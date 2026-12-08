@@ -25,6 +25,7 @@ from typing import Iterable
 
 SCHEMA_VERSION = 1
 ASSET_NAMES = (
+    "below_cutoff_exploration.png",
     "database_coverage.png",
     "papers_by_year.png",
     "prisma_flow.png",

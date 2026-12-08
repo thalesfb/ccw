@@ -64,7 +64,8 @@ class EditorialFeedbackTests(unittest.TestCase):
     def test_illustration_captions_precede_images(self):
         review = (TCC / "conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
         blocks = re.findall(r"\\begin\{(?:grafico|figure|fluxograma)\}.*?\\end\{(?:grafico|figure|fluxograma)\}", review, re.S)
-        self.assertEqual(len(blocks), 2)
+        self.assertEqual(len(blocks), 3)
+        self.assertIn(r"\label{fig:below-cutoff}", review)
         self.assertIn(r"\begin{fluxograma}[H]", review)
         self.assertIn(r"\caption{Seleção dos estudos da revisão sistemática.}", review)
         self.assertNotIn(r"\label{fig:selection-funnel}", review)
@@ -458,7 +459,9 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn("sem estimativa de frequência", review)
         self.assertIn("tampouco equivale à elegibilidade por texto completo", review)
         self.assertIn(r"\ref{sec:limitacoes-revisao}", method)
-        self.assertIn("não permite reconstruir integralmente as consultas históricas", conclusion)
+        self.assertIn("A coleta não é reprodutível", conclusion)
+        self.assertIn("A análise é reprodutível", conclusion)
+        self.assertIn("leitura dos textos completos não são reproduzíveis", conclusion)
         self.assertIn("um único revisor, o autor", conclusion)
         self.assertNotIn("dupla avaliação independente", conclusion)
         self.assertIn("As respostas MMAT dos 14 estudos com texto recuperado foram conferidas pelo autor", conclusion)
@@ -742,19 +745,24 @@ class EditorialFeedbackTests(unittest.TestCase):
     def test_missing_abstract_and_sensitivity_limits_are_reported(self):
         results = (TCC / "conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
         conclusion = (TCC / "conteudo/conclusao.tex").read_text(encoding="utf-8")
-        self.assertIn("4.093", results)
-        self.assertIn("Esse subconjunto de 4.093 registros corresponde a", results)
-        self.assertIn("34,47\\%", results)
-        self.assertIn("43,58\\%", results)
+        method = (TCC / "conteudo/metodologia.tex").read_text(encoding="utf-8")
+        # Committee review (2026-12): the 4,094 missing-abstract exclusions came from an
+        # enrichment placeholder, not from the protocol; percentages use 4,094.
+        self.assertIn("falha de implementação", method)
+        self.assertIn("4.093 campos vazios", method)
+        self.assertIn("Esse subconjunto de 4.094 registros corresponde a", results)
+        self.assertIn("34,48\\%", results)
+        self.assertIn("43,59\\%", results)
+        self.assertIn("3.198 vieram do Crossref", results)
         for text in (results, conclusion):
             self.assertIn("sensibilidade", text)
-            self.assertIn("fonte ou idioma", text)
-        # The conclusion states these limits qualitatively (advisor feedback, 2026-11-19).
-        for detail in ("4.093", "34,47", "43,58", "4.314"):
+        self.assertIn("4.094 registros sem resumo", conclusion)
+        for detail in ("34,48", "43,59", "4.314"):
             self.assertNotIn(detail, conclusion)
-        self.assertIn("13 registros classificados como elegíveis entre os 45", results)
+        self.assertIn("não conferida pelo autor, 47 registros", results)
+        self.assertIn("13 na faixa de 3,75 a 3,95", results)
         self.assertIn("29 entre os 54", results)
-        self.assertIn("cinco entre os 30", results)
+        self.assertIn("5 na amostra aleatória", results)
         summary = (TCC / "pretextuais/resumo.tex").read_text(encoding="utf-8")
         self.assertIn("13 de 45", summary)
         self.assertIn("29 de 54", summary)

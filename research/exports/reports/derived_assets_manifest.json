@@ -7,7 +7,7 @@
   },
   "source_fingerprint": {
     "algorithm": "sha256",
-    "sha256": "5feb529c710a83e6ad3fda20a72c43c93437feead8efeb212697ba651b81f572",
+    "sha256": "f47539434d9cc5b9c288713bf743f7be5edade043ae7a55750cdfb301f651560",
     "paths": [
       "research/data/adjudicated_population_decisions.csv",
       "research/data/adjudicated_record_corrections.csv",
@@ -92,6 +92,23 @@
     ]
   },
   "assets": [
+    {
+      "name": "below_cutoff_exploration.png",
+      "canonical_path": "research/exports/visualizations/below_cutoff_exploration.png",
+      "canonical_sha256": "2fbf0f391149f3eb5ae6a166fd9a9556a47630c2638874c27de6cfc8c5e7ad01",
+      "copies": [
+        {
+          "consumer": "tcc",
+          "path": "results/tcc/images/below_cutoff_exploration.png",
+          "sha256": "2fbf0f391149f3eb5ae6a166fd9a9556a47630c2638874c27de6cfc8c5e7ad01"
+        },
+        {
+          "consumer": "presentation",
+          "path": "presentation/public/images/below_cutoff_exploration.png",
+          "sha256": "2fbf0f391149f3eb5ae6a166fd9a9556a47630c2638874c27de6cfc8c5e7ad01"
+        }
+      ]
+    },
     {
       "name": "database_coverage.png",
       "canonical_path": "research/exports/visualizations/database_coverage.png",
