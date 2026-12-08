@@ -121,7 +121,7 @@ Consultas, critérios e código foram mantidos sob controle de versão. Os julga
 \section{Avaliação da Qualidade Metodológica}
 \label{sec:avaliacao-qualidade}
 
-Os 14 estudos analisados têm registros de apreciação estruturada com o \textit{Mixed Methods Appraisal Tool} (MMAT), versão 2018 \cite{MMAT2018}. A triagem em texto completo, a extração de dados e as respostas aos critérios do MMAT foram conduzidas pelo autor com apoio de ferramentas de inteligência artificial generativa (Apêndice~\ref{apendice:ferramentas-ia}), a partir do protocolo e dos critérios definidos. O autor conferiu as respostas MMAT dos 14 estudos com texto recuperado, critério a critério, com base nas evidências localizadas. As ferramentas auxiliaram a localizar trechos, e os trechos citados foram verificados nos respectivos estudos. Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas referentes aos componentes qualitativo e quantitativo. Essas respostas permanecem identificadas como assistidas por IA. O instrumento oferece critérios específicos para estudos qualitativos, quantitativos randomizados, quantitativos não randomizados, quantitativos descritivos e de métodos mistos. As adaptações de categoria e os julgamentos por estudo são apresentados na Seção~\ref{sec:qualidade-estudos}.
+Os 14 estudos analisados têm registros de apreciação estruturada com o \textit{Mixed Methods Appraisal Tool} (MMAT), versão 2018 \cite{MMAT2018}. As respostas aos critérios do MMAT foram propostas com apoio de ferramentas de inteligência artificial generativa (Apêndice~\ref{apendice:ferramentas-ia}), a partir do protocolo e dos critérios definidos. O autor conferiu as respostas MMAT dos 14 estudos, critério a critério, com base nas evidências localizadas. As ferramentas auxiliaram a localizar trechos, e os trechos citados foram verificados nos respectivos estudos. Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas referentes aos componentes qualitativo e quantitativo. Essas respostas permanecem identificadas como assistidas por IA. O instrumento oferece critérios específicos para estudos qualitativos, quantitativos randomizados, quantitativos não randomizados, quantitativos descritivos e de métodos mistos. As adaptações de categoria e os julgamentos por estudo são apresentados na Seção~\ref{sec:qualidade-estudos}.
 
 Inicialmente foram registradas as perguntas S1, ``Há perguntas de pesquisa claras?'', e S2, ``Os dados coletados permitem responder às perguntas de pesquisa?''. Em seguida foram registrados o desenho, os cinco critérios Q1--Q5 correspondentes e as justificativas. Cada critério recebeu Y (``Sim''), N (``Não'') ou \textit{Can't tell} (CT, ``Não é possível concluir com a evidência disponível''). A ausência de avaliação é distinta de CT e não constitui resposta adicional do instrumento.
 
@@ -133,6 +133,46 @@ As respostas foram apresentadas por critério, sem pontuação geral, média, or
 \label{sec:uso-ferramentas-ia}
 
 Além das etapas de revisão, ferramentas de inteligência artificial generativa apoiaram a redação e a revisão ortográfica, gramatical e de clareza do texto. Também foram utilizadas no desenvolvimento e na revisão do código versionado: scripts de pontuação e processamento, validadores, geração de quadros, site e materiais de apresentação. Esses usos são distintos do emprego de técnicas computacionais nos estudos examinados na revisão.
+
+O Quadro~\ref{qua:etapas-ia} descreve, etapa por etapa, como cada parte da revisão foi executada e o que o autor conferiu.
+
+\begin{quadro}[H]
+\TCCQuadroSetup{qua:etapas-ia}
+\centering
+\caption{Execução das etapas da revisão e conferência pelo autor.}
+\label{qua:etapas-ia}
+\small
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{Etapa} & \textbf{Como foi feita} & \textbf{O que o autor conferiu} \\
+\hline
+Estratégia de busca, bases e critérios & Pelo autor. & --- \\
+\hline
+Código de coleta, triagem e escore & Desenvolvido pelo autor, com apoio de IA generativa. & O autor revisou o código. \\
+\hline
+Coleta, deduplicação, triagem por regras e escore & Execução do código, sem IA generativa. & As exclusões automáticas não foram revistas uma a uma. \\
+\hline
+Exceções e correções da seleção & Oito adjudicações de registros com escore acima do corte e quatro correções de identidade e de ano, preparadas com apoio de IA generativa. & O autor aprovou cada uma. \\
+\hline
+Corte de relevância 4,0 & Escolha do autor. & --- \\
+\hline
+Recuperação dos textos completos & Por código e por busca manual. & --- \\
+\hline
+Exploração abaixo do corte (129 registros) & Classificação feita com IA generativa. & Não conferida. \\
+\hline
+Elegibilidade em texto completo & Decisões propostas com apoio de IA generativa. & O autor leu os 14 estudos incluídos; da tese de \citeonline{Computational2017_008}, leu parte (38 de 108 páginas). Leu \citeonline{Machine2019_007}, excluído pelo resumo. Não leu o protocolo de \citeonline{Imperatrice2025_6921}, excluído nessa etapa. \\
+\hline
+Extração dos dados & Feita com IA generativa. & Não conferida. \\
+\hline
+Apreciação MMAT & Respostas propostas com apoio de IA generativa. & O autor conferiu critério a critério nos 14 estudos, exceto os componentes dos três estudos de métodos mistos. \\
+\hline
+Verificação de afirmações sobre os estudos & Conferência por outras ferramentas de IA generativa. & Não revisada pelo autor; não equivale a validação humana. \\
+\hline
+Síntese e requisitos do protótipo & Propostos com apoio de IA generativa. & O autor revisou. \\
+\hline
+\end{tabularx}
+\fonte{Elaborado pelo autor (2026).}
+\end{quadro}
 
 Na seleção e na apreciação metodológica, o apoio incluiu leitura de títulos, resumos e textos disponíveis, localização de evidências, elaboração de propostas de respostas e justificativas do MMAT e conferência documental por agentes. A conferência incluiu inspeção visual de páginas selecionadas de arquivos em formato \textit{Portable Document Format} (PDF).
 
