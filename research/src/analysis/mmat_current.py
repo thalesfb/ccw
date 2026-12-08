@@ -26,19 +26,20 @@ from .study_codes import code_by_id
 
 CURRENT_RECORD_IDS = CANDIDATE_STUDY_IDS
 CURRENT_EMPIRICAL_STUDY_IDS: tuple[int, ...] = (
-    1, 2, 3, 4, 5, 6, 7, 8, 10, 14, 6915, 6916, 6917, 6919, 6920
+    1, 2, 4, 5, 6, 7, 8, 10, 14, 6915, 6916, 6917, 6919, 6920
 )
 PENDING_UNIT_ADJUDICATION_STUDY_IDS: tuple[int, ...] = ()
 CURRENT_MMAT_STUDY_IDS: tuple[int, ...] = (
     1, 2, 4, 5, 6, 7, 8, 10, 14, 6915, 6916, 6917, 6919, 6920
 )
-# Author decision (2026-11-14): the study remains in the original selection, but
-# without a verifiable copy it receives no MMAT answers.
-SOURCE_UNAVAILABLE_STUDY_IDS: tuple[int, ...] = (3,)
+# Author decision (2026-11-14): Sokkhey stayed in the original selection without MMAT
+# answers. Post-defense decision (2026-12-08): without a verifiable copy it leaves the
+# analysed selection, like Zeng; it is kept only as a not-retrieved report.
+SOURCE_UNAVAILABLE_STUDY_IDS: tuple[int, ...] = ()
 # Compatibility alias: historical callers use this for the 18-record ledger.
 CURRENT_STUDY_IDS = CURRENT_RECORD_IDS
 CONTEXT_ONLY_STUDY_IDS = (9,)
-PENDING_FULL_TEXT_STUDY_IDS = (6923,)
+PENDING_FULL_TEXT_STUDY_IDS = (3, 6923)
 CONTEXTUAL_PROTOCOL_STUDY_IDS = (6921,)
 SYNTHESIS_SCOPE_PATH = CANDIDATE_SCOPE_PATH
 VALID_RESPONSES = {"", "Y", "N", "CT"}
@@ -541,7 +542,7 @@ def validate_current_artifacts(
     category_appraised_rows = [row for row in core_reassessment if row["design"] != "design_pending"]
     study_codes = code_by_id()
     blocking_reasons = [
-        "The historical empirical selection contains 15 studies; 14 with recovered text have current MMAT responses. Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available.",
+        "The analysed selection contains 14 studies, all with recovered text and current MMAT responses. Sokkhey, without a verifiable full-text copy, was part of the historical 15-study selection and was removed after the defense (2026-12-08).",
         f"Studies {study_codes['5']} and {study_codes['7']} use an operational category-3 route, study {study_codes['8']} an adapted category-4 route, and study {study_codes['14']} a category-3 route with conflicting allocation reports.",
         "MMAT responses are reported by criterion and must not be interpreted as a quality score or ranking.",
         f"Study {study_codes['8']} is one thesis/report with mathematical components; fractions reused across chapters must not be counted twice and seven-domain results are not mathematics-only estimates.",
