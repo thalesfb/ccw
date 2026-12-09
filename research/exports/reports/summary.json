@@ -1,7 +1,7 @@
 {
   "title": "Resumo operacional da revisão sistemática",
   "subtitle": "Técnicas computacionais no ensino de matemática: revisão sistemática e especificação de um protótipo de apoio à interpretação docente",
-  "generated_at": "14/11/2026 11:57",
+  "generated_at": "08/12/2026 01:03",
   "data_scope": {
     "interpretation": "Este JSON preserva contagens do export operacional e uma sobreposição de recuperação reconciliada. Para a seleção científica histórica, consulte o registro de escopo; para a recuperação de fontes, consulte o registro de situação atual. Os contadores operacionais não substituem esses registros.",
     "selection_source": "research/data/current_synthesis_scope.csv",
@@ -16,9 +16,9 @@
       "duplicates_removed": 29,
       "screening": 11875,
       "screening_excluded": 9393,
-      "eligibility": 16,
+      "eligibility": 15,
       "eligibility_excluded": 1,
-      "included": 15,
+      "included": 14,
       "deduplication_audit": {
         "raw_rows": 11904,
         "operationally_flagged_rows": 0,
@@ -63,17 +63,17 @@
         "prioritization_excluded_of_prioritization": 99.27,
         "shortlisted_of_prioritization": 0.73,
         "abstract_screening_excluded_of_shortlist": 5.56,
-        "reports_not_retrieved_of_reports_sought": 5.88,
-        "full_text_excluded_of_assessed": 6.25,
-        "included_of_assessed": 93.75,
-        "eligibility_excluded_of_eligibility": 6.25,
-        "included_of_eligibility": 93.75,
-        "included_of_identification": 0.13
+        "reports_not_retrieved_of_reports_sought": 11.76,
+        "full_text_excluded_of_assessed": 6.67,
+        "included_of_assessed": 93.33,
+        "eligibility_excluded_of_eligibility": 6.67,
+        "included_of_eligibility": 93.33,
+        "included_of_identification": 0.12
       },
       "_audit": {
-        "raw_included_total": 15,
+        "raw_included_total": 14,
         "duplicates_marked_included": 0,
-        "included_without_operational_flag": 15,
+        "included_without_operational_flag": 14,
         "expected_delta": 0,
         "actual_delta": 0
       },
@@ -82,7 +82,7 @@
       "shortlisted": 18,
       "abstract_screening_excluded": 1,
       "reports_sought": 17,
-      "reports_not_retrieved": 1,
+      "reports_not_retrieved": 2,
       "current_source_retrieval": {
         "date": "2026-11-06",
         "shortlisted": 18,
@@ -104,6 +104,7 @@
         "historical_empirical_selection": 15,
         "historical_empirical_without_verifiable_copy": 1,
         "interpretation": "This current source-retrieval overlay does not reapply selection or change the historical 15-study selection. Two reports (Sokkhey and Zeng) have no verifiable copy; 15 reports were assessed, the Imperatrice protocol was excluded, and 14 empirical reports have recovered text. Sokkhey remains in the original 15-study selection without MMAT appraisal because no verifiable full-text copy is available. Machine2019_007 remains the abstract-stage exclusion.",
+        "analysed_empirical_selection": 14,
         "stage_percentages": {
           "reports_not_retrieved_of_reports_sought": 11.76,
           "full_text_exclusions_of_assessed": 6.67,
@@ -115,7 +116,7 @@
       "raw_rows": 11904,
       "distinct_doi": 10657,
       "duplicates_removed": 29,
-      "included_without_operational_flag": 15,
+      "included_without_operational_flag": 14,
       "operationally_flagged_rows": 0,
       "deterministic_identity_duplicate_rows": 27,
       "adjudicated_same_report_duplicate_rows": 2,
@@ -165,12 +166,12 @@
       "prioritization_excluded_of_prioritization": 99.27,
       "shortlisted_of_prioritization": 0.73,
       "abstract_screening_excluded_of_shortlist": 5.56,
-      "reports_not_retrieved_of_reports_sought": 5.88,
-      "full_text_excluded_of_assessed": 6.25,
-      "included_of_assessed": 93.75,
-      "eligibility_excluded_of_eligibility": 6.25,
-      "included_of_eligibility": 93.75,
-      "included_of_identification": 0.13
+      "reports_not_retrieved_of_reports_sought": 11.76,
+      "full_text_excluded_of_assessed": 6.67,
+      "included_of_assessed": 93.33,
+      "eligibility_excluded_of_eligibility": 6.67,
+      "included_of_eligibility": 93.33,
+      "included_of_identification": 0.12
     },
     "years": {
       "min": 2015,
@@ -233,7 +234,7 @@
       "Textos integrais avaliados": 15,
       "Relatórios empíricos recuperados": 14,
       "Excluídos após texto integral": 1,
-      "Estudos da seleção histórica": 15
+      "Estudos da seleção histórica": 14
     }
   },
   "config": {},
@@ -269,14 +270,6 @@
       "venue": "SpringerOpen",
       "doi": "10.1186/s40561-025-00389-y",
       "url": "https://doi.org/10.1186/s40561-025-00389-y"
-    },
-    {
-      "title": "Multi-models of Educational Data Mining for Predicting Student Performance in Mathematics: A Case Study on High Schools in Cambodia",
-      "authors": "Phauk Sokkhey; Sin Navy; Ly Tong; Okazaki Takeo",
-      "year": 2020,
-      "venue": "IEIE Transactions on Smart Processing and Computing",
-      "doi": "10.5573/ieiespc.2020.9.3.217",
-      "url": "https://openalex.org/W3038720994"
     },
     {
       "title": "Analysis of Feature Selection and Data Mining Techniques to Predict Student Academic Performance",
