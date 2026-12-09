@@ -91,7 +91,11 @@ def test_tcc_and_presentation_use_the_updated_primary_text_coverage() -> None:
     assert r"\citeonline{Zeng2025_6923} não foi recuperado" in results
     # Post-defense decision (2026-12-08): Sokkhey left the analysed selection.
     assert "Os 14 estudos analisados têm registros de apreciação estruturada" in methodology
-    assert r"o estudo de \citeonline{Multimodels2020_002}, sem cópia verificável do texto completo, foi retirado" in methodology
+    assert (
+        r"o estudo associado ao relatório de \citeonline{Multimodels2020_002} foi retirado "
+        "do conjunto analisado"
+    ) in methodology
+    assert "os dois relatórios sem texto completo recuperado receberam o mesmo tratamento" in methodology
     assert "Dois relatórios não foram recuperados e não integram a seleção" in (ROOT / "results/tcc/pretextuais/resumo.tex").read_text(encoding="utf-8")
     assert "Zeng2025_6923} e de \\citeonline{Multimodels2020_002} não foram recuperados e não integram os 14 estudos analisados" in (ROOT / "results/tcc/conteudo/conclusao.tex").read_text(encoding="utf-8")
     assert "os dados disponíveis ao protótipo não contêm as variáveis necessárias" in (ROOT / "results/tcc/conteudo/conclusao.tex").read_text(encoding="utf-8")
