@@ -88,9 +88,9 @@ def test_manifest_describes_current_snapshot_without_sqlite() -> None:
         "screening": 9393,
         "prioritization": 2464,
         "abstract_screening": 1,
-        "not_retrieved": 1,
+        "not_retrieved": 2,
         "eligibility": 1,
-        "included": 15,
+        "included": 14,
     }
     assert counts["prisma"] == {
         "identification": 11904,
@@ -102,15 +102,14 @@ def test_manifest_describes_current_snapshot_without_sqlite() -> None:
         "shortlisted": 18,
         "abstract_screening_excluded": 1,
         "reports_sought": 17,
-        "reports_not_retrieved": 1,
-        "eligibility": 16,
+        "reports_not_retrieved": 2,
+        "eligibility": 15,
         "eligibility_excluded": 1,
-        "included": 15,
+        "included": 14,
     }
-    assert snapshot["included_ids"] == [
+    assert snapshot["included_ids"] == [  # 3 (Sokkhey) removed 2026-12-08
         1,
         2,
-        3,
         4,
         5,
         6,
@@ -125,36 +124,36 @@ def test_manifest_describes_current_snapshot_without_sqlite() -> None:
         6920,
     ]
     assert snapshot["scope_record_status_counts"] == {
-        "awaiting_full_text": 1,
+        "awaiting_full_text": 2,
         "context_only": 1,
-        "included_empirical_core": 15,
+        "included_empirical_core": 14,
         "protocol_context_only": 1,
     }
     assert snapshot["candidate_audit"]["operational_candidates"] == 23
     assert snapshot["candidate_audit"]["manual_overrides_recorded"] == 7
     assert snapshot["candidate_audit"]["metadata_corrections_recorded"] == 1
-    assert snapshot["candidate_audit"]["current_included"] == 15
+    assert snapshot["candidate_audit"]["current_included"] == 14  # Sokkhey removed 2026-12-08
     assert snapshot["candidate_audit"]["shortlisted_records"] == 18
     interpretation = snapshot["candidate_audit"]["interpretation"]
-    assert "15 empirical studies" in interpretation
-    assert "1 historical full-text report not retrieved" in interpretation
+    assert "14 empirical studies" in interpretation
+    assert "2 historical full-text reports not retrieved" in interpretation
     assert "four full-text reports not retrieved" not in interpretation
     assert "false_positives_removed" not in snapshot["candidate_audit"]
 
     assert "18 records in the preliminary list" in manifest["bibliography"]["separation_rule"]
-    assert "15 remain in the historical empirical selection under the 4.0 cutoff" in manifest["bibliography"]["separation_rule"]
+    assert "14 are analysed; the original selection under the 4.0 cutoff had 15" in manifest["bibliography"]["separation_rule"]
     appraisal = manifest["methodological_appraisal"]["interpretation"]
     assert "S1/S2 screening for 14 studies and category-specific appraisal for 14" in appraisal
     assert "category-specific appraisal for 14" in appraisal
     assert "three screened studies await design adjudication" not in appraisal
-    assert "Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available" in appraisal
-    assert "Zeng is outside the 15-study selection" in appraisal
+    assert "Sokkhey, without a verifiable full-text copy, was removed from the analysed selection after the defense (2026-12-08) and has no MMAT appraisal" in appraisal
+    assert "Zeng is outside the selection and has no MMAT appraisal" in appraisal
     assert "Rafael Zanin" not in appraisal
     assert "Manassés Ribeiro" not in appraisal
-    assert "15 records remain in the historical empirical selection" in appraisal
+    assert "14 records are analysed" in appraisal
     assert "study E07 a category-3 route" in appraisal
     assert "study E07 a category-2 route" not in appraisal
-    assert "Studies E14 and E15 use an operational category-3 route" in appraisal
+    assert "Studies E13 and E14 use an operational category-3 route" in appraisal  # renumbered after Sokkhey removal
     assert "study E05 an adapted category-4 route" in appraisal
     assert "recorded appraisals remain preliminary" not in appraisal
     assert "historical and is not presented as the final corpus" in interpretation
@@ -225,10 +224,10 @@ def test_manifest_hashes_and_bibliography_scope_are_current() -> None:
     assert current_mmat["evidence_levels"]["abstract_and_metadata_only"] == 0
     assert current_mmat["record_evidence_levels"]["primary_full_text_reviewed_externally"] == 14
     assert current_mmat["record_evidence_levels"]["historical_appraisal_source_unavailable"] == 0
-    assert current_mmat["record_evidence_levels"]["source_unavailable_not_appraised"] == 1
+    assert current_mmat["record_evidence_levels"].get("source_unavailable_not_appraised", 0) == 0  # Sokkhey removed 2026-12-08
     assert current_mmat["record_evidence_levels"]["abstract_and_metadata_only"] == 0
     assert current_mmat["record_evidence_levels"]["primary_full_text_scope_exclusion"] == 1
-    assert current_mmat["record_evidence_levels"]["pending_full_text_not_appraised"] == 1
+    assert current_mmat["record_evidence_levels"]["pending_full_text_not_appraised"] == 2  # Sokkhey and Zeng
 
     assert manifest["artifact_scope"] == "research_snapshot"
     for artifact in manifest["artifacts"]:
@@ -246,7 +245,7 @@ def test_manifest_hashes_and_bibliography_scope_are_current() -> None:
         "results/tcc/referencias.bib",
         "results/tcc/referencias_pedagogicas.bib",
     ]
-    assert "15 remain in the historical empirical selection under the 4.0 cutoff" in bibliography["separation_rule"]
+    assert "14 are analysed; the original selection under the 4.0 cutoff had 15" in bibliography["separation_rule"]
     artifact_paths = {artifact["path"] for artifact in manifest["artifacts"]}
     assert "research/data/mmat_assessments.csv" in artifact_paths
     assert "research/data/protocol_execution_2025.json" in artifact_paths
@@ -327,7 +326,7 @@ def test_published_summary_images_use_paths_relative_to_the_report() -> None:
     html = report_path.read_text(encoding="utf-8")
     image_sources = re.findall(r'<img src="(\.\./visualizations/[^\"]+)"', html)
 
-    assert len(image_sources) == 6
+    assert len(image_sources) == 7  # below_cutoff_exploration (item 3.5)
     assert all(source.startswith("../visualizations/") for source in image_sources)
     assert all(
         (report_path.parent / source).resolve().exists() for source in image_sources
@@ -365,16 +364,16 @@ def test_public_pages_do_not_present_operational_scope_as_final_results() -> Non
 
     assert "15/15 tests passing" not in root_html
     assert "MMAT: 14 estudos com texto recuperado conferidos pelo autor" in root_html
-    assert "Sokkhey permanece na seleção original sem apreciação MMAT" in root_html
+    assert "Sokkhey foi retirado sem apreciação MMAT" in root_html
     assert "98 respostas" not in root_html
     assert "95 foram mantidas" not in root_html
     assert "3 alteradas" not in root_html
     assert "Seleção original" in root_html
-    assert "O corte 4,0 e os 15 estudos permanecem inalterados" in root_html
+    assert "O corte 4,0 permanece inalterado" in root_html
     assert "emenda aprovada" not in root_html
     assert "na priorização histórica" in root_html
     assert "encaminhados à elegibilidade" not in root_html
-    assert "A seleção original mantém 15 estudos empíricos sob o corte 4,0" in tcc_html
+    assert "A seleção original reunia 15 estudos empíricos sob o corte 4,0; os 14 com texto recuperado compõem o conjunto analisado" in tcc_html
     assert "conferida pelo autor, abrange os 14 estudos com texto recuperado" in tcc_html.lower()
     assert "A aplicação funcional e a validação experimental estão fora do escopo" in tcc_html
     mmat_html = (REPOSITORY_ROOT / "research" / "exports" / "analysis" / "mmat_current.html").read_text(

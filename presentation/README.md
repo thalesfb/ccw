@@ -3,12 +3,12 @@
 > **Versão para a defesa:** `slides.md` é o arquivo que será usado na defesa
 > (banca prevista para 04/12/2026). O TCC é a fonte dos números e das
 > classificações. A conferência do MMAT pelo autor abrange os 14 estudos com
-> texto recuperado; Sokkhey permanece na seleção original sem apreciação MMAT, por falta
-> de cópia verificável do texto completo. Nos três estudos de métodos mistos, o autor não
+> texto recuperado; Sokkhey, sem cópia verificável do texto completo, foi
+> retirado após a defesa, sem apreciação MMAT. Nos três estudos de métodos mistos, o autor não
 > conferiu separadamente as respostas dos componentes qualitativo e
 > quantitativo; elas permanecem identificadas como assistidas por IA. A
-> apresentação descreve a seleção
-> original de 15 estudos sob o corte 4,0.
+> apresentação, ajustada após a defesa, descreve os 14 estudos analisados; a
+> seleção original sob o corte 4,0 reunia 15.
 
 ## Arquivo da defesa
 
@@ -33,11 +33,11 @@ O material em `results/ptc/presentation/` é a apresentação histórica do PTC.
 Serve apenas como referência narrativa e visual, nunca como fonte dos números
 atuais do TCC.
 
-Os gráficos versionados e as contagens do fluxo descrevem a seleção original
-de 15 estudos sob o corte 4,0. Não houve mudança do corte, nova seleção ou
-incorporação de estudos adicionais. Os materiais resumem a conferência do MMAT
-nos 14 estudos com texto recuperado e mantêm explícitas as ressalvas sobre
-Sokkhey. Nos três estudos de métodos mistos, o autor não conferiu
+Os gráficos versionados e as contagens do fluxo descrevem os 14 estudos
+analisados. A seleção original sob o corte 4,0 reunia 15; após a defesa,
+Sokkhey, sem cópia verificável, foi retirado. Não houve mudança do corte, nova
+seleção ou incorporação de estudos adicionais. Os materiais resumem a
+conferência do MMAT nos 14 estudos analisados. Nos três estudos de métodos mistos, o autor não conferiu
 separadamente as respostas dos componentes qualitativo e quantitativo; elas
 permanecem identificadas como assistidas por IA.
 
@@ -136,7 +136,7 @@ tipográfica e legibilidade devem ser verificadas no ambiente de exportação.
 Os títulos usam o peso negrito 700, espaçamento natural entre letras e
 entrelinha mínima de 1,12. Não reutilize o espaçamento negativo da composição
 sans-serif anterior com Times: essa combinação comprime e sobrepõe glifos.
-O slide do fluxo usa a figura canônica do TCC; a seleção original e a ressalva
+O slide do fluxo usa a figura canônica do TCC; a seleção original e a retirada
 de Sokkhey aparecem em um slide separado. Ressalvas científicas após o título
 não recebem a opacidade reduzida do tema padrão; sua leitura integra a revisão
 visual do PDF.
@@ -163,13 +163,12 @@ Após o merge, o workflow de publicação compila o deck e o disponibiliza em
   empíricos foram mantidos; um registro foi excluído após o resumo, dois dos 17
   relatórios procurados não foram recuperados, 15 foram avaliados em texto
   completo, um protocolo foi excluído e 14 relatórios empíricos foram recuperados;
-  Sokkhey permanece entre os 15 apenas como inclusão da seleção original sem cópia verificável;
+  após a defesa, Sokkhey, sem cópia verificável, foi retirado e os 14 compõem o conjunto analisado;
 - no MMAT, as respostas dos 14 estudos com texto recuperado foram conferidas
-  pelo autor; Sokkhey permanece na seleção original sem apreciação MMAT, por falta de
-  cópia verificável do texto completo. Nos três estudos de métodos mistos, o autor não conferiu
+  pelo autor; Sokkhey foi retirado sem apreciação MMAT. Nos três estudos de métodos mistos, o autor não conferiu
   separadamente as respostas dos componentes qualitativo e quantitativo; elas
   permanecem identificadas como assistidas por IA. Não há nota média ou ranking;
-- as frequências técnicas descrevem a seleção original após deduplicação,
+- as frequências técnicas descrevem os 14 estudos analisados após deduplicação,
   não uma síntese de eficácia nem um corpus final;
 - referências teóricas, pedagógicas, metodológicas e técnicas do TCC permanecem
   separadas das referências resultantes do processamento automatizado.

@@ -207,7 +207,7 @@ def test_current_funnel_rendered_values_match_the_versioned_summary(tmp_path):
         assert [bar.get_width() for bar in figure.axes[0].patches] == expected
         labels = [label.get_text() for label in figure.axes[0].get_yticklabels()]
         assert labels == [f'{name}\n(n={value:,})'.replace(',', '.') for name, value in zip(
-            ('Identificação', 'Após deduplicação', 'Priorização por relevância', 'Lista preliminar', 'Seleção original'), expected)]
+            ('Identificação', 'Após deduplicação', 'Priorização por relevância', 'Lista preliminar', 'Estudos analisados'), expected)]
     plt.close(figure)
 
 

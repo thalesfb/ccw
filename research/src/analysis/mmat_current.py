@@ -554,7 +554,7 @@ def validate_current_artifacts(
         )
     if len(PENDING_FULL_TEXT_STUDY_IDS):
         blocking_reasons.append(
-            "The shortlisted report 6923 remains unretrieved and outside the historical 15-study MMAT denominator."
+            "The shortlisted reports 3 (Sokkhey) and 6923 (Zeng) remain unretrieved and outside the 14 analysed studies."
         )
     if source_or_period_hold_rows:
         held_ids = ", ".join(row["study_id"] for row in source_or_period_hold_rows)

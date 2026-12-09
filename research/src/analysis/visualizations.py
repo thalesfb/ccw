@@ -718,7 +718,7 @@ Desvio Padrão: {scores.std():.2f}"""
                 ('Após deduplicação', int(stats['screening']), '#B3E5FC'),
                 ('Priorização por relevância', int(stats['prioritization']), '#81C784'),
                 ('Lista preliminar', int(stats['shortlisted']), '#66BB6A'),
-                ('Seleção original', int(stats['included']), '#4CAF50'),
+                ('Estudos analisados', int(stats['included']), '#4CAF50'),
             ]
 
         stages = [name for name, _, _ in funnel_stages]
