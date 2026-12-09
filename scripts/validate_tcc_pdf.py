@@ -26,9 +26,9 @@ def list_entries(text: str) -> list[tuple[str, str]]:
 
 def validate_quadro_count(auxiliaries: Path) -> int:
     entries = list_entries((auxiliaries / "main.loq").read_text(encoding="utf-8"))
-    if len(entries) != 15:
+    if len(entries) != 16:
         raise ValueError(
-            "Expected fifteen quadros: search strategy, PICOS, study characterization, "
+            "Expected sixteen quadros: search strategy, PICOS, AI steps, study characterization, "
             "two synthesis matrices, MMAT study appraisal, mixed-method components, "
             "requirement traceability, function summary, functional acceptance, "
             "study-requirement matrix, "
