@@ -22,7 +22,7 @@ def test_tcc_does_not_present_heuristic_prioritization_as_full_report_eligibilit
     results = (ROOT / "results/tcc/conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
 
     assert r"\ref{sec:limitacoes-revisao}" in methodology
-    assert "A priorização por metadados e resumos tampouco equivale à elegibilidade por texto completo" in results
+    assert "Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis" in results
     assert "elaborada com referência ao PRISMA 2020" in results
     assert "a priorização não equivale a essa avaliação" in results
 
@@ -47,7 +47,7 @@ def test_results_table_reports_the_final_selection_flow_without_mislabeling_17_r
     assert "Relatórios avaliados em texto completo & 15" in results
     assert "Protocolos excluídos após texto completo & 1" in results
     assert "Relatórios empíricos recuperados & 14" in results
-    assert "Estudos empíricos mantidos na seleção original & 15" in results
+    assert "Estudos empíricos analisados & 14" in results
     assert "mantidos provisoriamente & 15" not in results
     assert "Candidatos empíricos provisórios & 17" not in results
 
@@ -71,8 +71,8 @@ def test_research_readme_uses_operational_prioritization_and_explicit_denominato
     assert "99,27%" in current and "não avançaram sob a regra histórica" in current
     assert "encaminhou 18 registros à lista preliminar (0,73%)" in current
     assert "17 relatórios procurados" in current
-    assert "15 estudos empíricos mantidos na seleção original" in current
-    assert "14 têm relatório recuperado" in current
+    assert "14 estudos empíricos analisados, todos com relatório recuperado" in current
+    assert "integrava a seleção original e foi retirado após a defesa" in current
     assert "2 não foram recuperados (Sokkhey (2020) e Zeng (2025))" in current
     assert "15 foram avaliados em texto completo" in current
     assert "Para diagnóstico da execução no SQLite local" in readme
@@ -89,16 +89,21 @@ def test_tcc_and_presentation_use_the_updated_primary_text_coverage() -> None:
     normalized_presentation = " ".join(presentation.split())
 
     assert r"\citeonline{Zeng2025_6923} não foi recuperado" in results
-    assert "Os 14 estudos da seleção original com texto completo recuperado têm registros de apreciação estruturada" in methodology
-    assert r"\citeonline{Multimodels2020_002} permanece na seleção sem apreciação MMAT, porque não há cópia verificável do texto completo" in methodology
-    assert "o texto de Sokkhey (2020) não pôde ser recuperado" in (ROOT / "results/tcc/pretextuais/resumo.tex").read_text(encoding="utf-8")
-    assert "Zeng2025_6923} não foi recuperado e não integra os 15 estudos" in (ROOT / "results/tcc/conteudo/conclusao.tex").read_text(encoding="utf-8")
+    # Post-defense decision (2026-12-08): Sokkhey left the analysed selection.
+    assert "Os 14 estudos analisados têm registros de apreciação estruturada" in methodology
+    assert (
+        r"o estudo associado ao relatório de \citeonline{Multimodels2020_002} foi retirado "
+        "do conjunto analisado"
+    ) in methodology
+    assert "os dois relatórios sem texto completo recuperado receberam o mesmo tratamento" in methodology
+    assert "Dois relatórios não foram recuperados e não integram a seleção" in (ROOT / "results/tcc/pretextuais/resumo.tex").read_text(encoding="utf-8")
+    assert "Zeng2025_6923} e de \\citeonline{Multimodels2020_002} não foram recuperados e não integram os 14 estudos analisados" in (ROOT / "results/tcc/conteudo/conclusao.tex").read_text(encoding="utf-8")
     assert "os dados disponíveis ao protótipo não contêm as variáveis necessárias" in (ROOT / "results/tcc/conteudo/conclusao.tex").read_text(encoding="utf-8")
     assert r"dois não foram recuperados: \citeonline{Multimodels2020_002} e \citeonline{Zeng2025_6923}" in results
-    assert "dos quais 14 têm texto recuperado" in results
+    assert "Os 14 estudos analisados vêm da seleção pelo corte de relevância 4,0." in results
     assert "núcleo empírico" not in results
-    assert "Dos 15 estudos da seleção original, 14 têm texto completo recuperado" in normalized_presentation
-    assert "Zeng também não foi recuperado, mas está fora dos 15" in normalized_presentation
+    assert "A seleção original reunia 15 estudos. Após a defesa, Sokkhey, sem cópia verificável, foi retirado, como Zeng." in normalized_presentation
+    assert "Os 14 estudos analisados têm texto completo recuperado e apreciação MMAT" in normalized_presentation
     assert "nove registros tiveram" not in results.lower()
     assert "nove registros tiveram" not in presentation.lower()
 
@@ -120,10 +125,10 @@ def test_prisma_counts_are_current_in_tcc_presentation_and_appendix() -> None:
         encoding="utf-8"
     )
 
-    assert "Dos 15 estudos da seleção original, 14 têm texto completo recuperado" in script
+    assert "A seleção original reunia 15 estudos. Após a defesa, Sokkhey, sem cópia verificável, foi retirado, como Zeng." in script
     flow_description = slides.split('id="prisma-flow-description">', 1)[1].split("</p>", 1)[0]
     assert "17 relatórios procurados; 2 não recuperados; 15 avaliados em texto completo" in flow_description
-    assert "14 textos recuperados; 15 estudos na seleção original" in flow_description
+    assert "1 protocolo excluído; 14 estudos incluídos e analisados" in flow_description
     review = " ".join(
         (ROOT / "results/tcc/conteudo/resultadosesperados.tex")
         .read_text(encoding="utf-8").split()
@@ -149,7 +154,7 @@ def test_canonical_defense_deck_uses_reconciled_full_text_counts() -> None:
 
     assert "17 relatórios procurados; 2 não recuperados; 15 avaliados em texto completo" in flow_description
     assert "2 não recuperados" in flow_description
-    assert "15 estudos na seleção original" in flow_description
+    assert "14 estudos incluídos e analisados, todos com texto recuperado" in flow_description
     assert "para 13, avaliação em texto completo" not in slides
     assert "Dos 17 relatórios procurados, dois não foram recuperados" in script
 
@@ -173,7 +178,7 @@ def test_tcc_and_decks_do_not_call_operational_prioritization_eligibility() -> N
     assert "priorização por relevância" in review
     assert "priorização operacional" not in results
     assert r"\ref{sec:limitacoes-revisao}" in methodology
-    assert "A priorização por metadados e resumos tampouco equivale à elegibilidade por texto completo" in review
+    assert "Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis" in review
     assert "9 tiveram texto primário revisado e 8 foram" not in slides
     assert "nove registros com texto primário revisado e oito" not in script
     assert "na elegibilidade; 2.468 excluídos na elegibilidade" not in script + slides

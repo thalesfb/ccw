@@ -7,7 +7,7 @@
   },
   "source_fingerprint": {
     "algorithm": "sha256",
-    "sha256": "5feb529c710a83e6ad3fda20a72c43c93437feead8efeb212697ba651b81f572",
+    "sha256": "00f0b826dda8c0ee3c2ac817a0b8ecde4b9301868dcdeccadba76d51cbe73d39",
     "paths": [
       "research/data/adjudicated_population_decisions.csv",
       "research/data/adjudicated_record_corrections.csv",
@@ -93,36 +93,48 @@
   },
   "assets": [
     {
+      "name": "below_cutoff_exploration.png",
+      "canonical_path": "research/exports/visualizations/below_cutoff_exploration.png",
+      "canonical_sha256": "2fbf0f391149f3eb5ae6a166fd9a9556a47630c2638874c27de6cfc8c5e7ad01",
+      "copies": [
+        {
+          "consumer": "presentation",
+          "path": "presentation/public/images/below_cutoff_exploration.png",
+          "sha256": "2fbf0f391149f3eb5ae6a166fd9a9556a47630c2638874c27de6cfc8c5e7ad01"
+        }
+      ]
+    },
+    {
       "name": "database_coverage.png",
       "canonical_path": "research/exports/visualizations/database_coverage.png",
-      "canonical_sha256": "effbe1ba7db620ec8ca5147bdbc9cac7e5a7c4c58f348b34d9ad979aa9532ecf",
+      "canonical_sha256": "7c437a1b3b591ee273fbe8d396e026d5557b99a5041fc19f1eb85c29fad30116",
       "copies": [
         {
           "consumer": "tcc",
           "path": "results/tcc/images/database_coverage.png",
-          "sha256": "effbe1ba7db620ec8ca5147bdbc9cac7e5a7c4c58f348b34d9ad979aa9532ecf"
+          "sha256": "7c437a1b3b591ee273fbe8d396e026d5557b99a5041fc19f1eb85c29fad30116"
         },
         {
           "consumer": "presentation",
           "path": "presentation/public/images/database_coverage.png",
-          "sha256": "effbe1ba7db620ec8ca5147bdbc9cac7e5a7c4c58f348b34d9ad979aa9532ecf"
+          "sha256": "7c437a1b3b591ee273fbe8d396e026d5557b99a5041fc19f1eb85c29fad30116"
         }
       ]
     },
     {
       "name": "papers_by_year.png",
       "canonical_path": "research/exports/visualizations/papers_by_year.png",
-      "canonical_sha256": "5cbe60a131b0d9bfdd85bca534084d4fade8b718ec1429aa1869d317277b3b7c",
+      "canonical_sha256": "ade8ed14616490ecb0fb8bd1792816dd81da4f487e6027de457a16d625fcbf63",
       "copies": [
         {
           "consumer": "tcc",
           "path": "results/tcc/images/papers_by_year.png",
-          "sha256": "5cbe60a131b0d9bfdd85bca534084d4fade8b718ec1429aa1869d317277b3b7c"
+          "sha256": "ade8ed14616490ecb0fb8bd1792816dd81da4f487e6027de457a16d625fcbf63"
         },
         {
           "consumer": "presentation",
           "path": "presentation/public/images/papers_by_year.png",
-          "sha256": "5cbe60a131b0d9bfdd85bca534084d4fade8b718ec1429aa1869d317277b3b7c"
+          "sha256": "ade8ed14616490ecb0fb8bd1792816dd81da4f487e6027de457a16d625fcbf63"
         }
       ]
     },
@@ -146,51 +158,51 @@
     {
       "name": "relevance_distribution.png",
       "canonical_path": "research/exports/visualizations/relevance_distribution.png",
-      "canonical_sha256": "8cc5dbddf55fc4ea9726944a8bc42c1f22cb92264ef8acf88497de272d43fd33",
+      "canonical_sha256": "f39c6e78404cfc56a54ba994b29c0bc4db9af08f5d57ee693e92f3e110f118fa",
       "copies": [
         {
           "consumer": "tcc",
           "path": "results/tcc/images/relevance_distribution.png",
-          "sha256": "8cc5dbddf55fc4ea9726944a8bc42c1f22cb92264ef8acf88497de272d43fd33"
+          "sha256": "f39c6e78404cfc56a54ba994b29c0bc4db9af08f5d57ee693e92f3e110f118fa"
         },
         {
           "consumer": "presentation",
           "path": "presentation/public/images/relevance_distribution.png",
-          "sha256": "8cc5dbddf55fc4ea9726944a8bc42c1f22cb92264ef8acf88497de272d43fd33"
+          "sha256": "f39c6e78404cfc56a54ba994b29c0bc4db9af08f5d57ee693e92f3e110f118fa"
         }
       ]
     },
     {
       "name": "selection_funnel.png",
       "canonical_path": "research/exports/visualizations/selection_funnel.png",
-      "canonical_sha256": "5465672c688b636e8b62540132ba8a0447bf8674c61d2eb0f4c10d7f4ac301a6",
+      "canonical_sha256": "1d884a626c5c525774c36ce9da02ae9a166f33ac942420ad102bfb291a9c61f4",
       "copies": [
         {
           "consumer": "tcc",
           "path": "results/tcc/images/selection_funnel.png",
-          "sha256": "5465672c688b636e8b62540132ba8a0447bf8674c61d2eb0f4c10d7f4ac301a6"
+          "sha256": "1d884a626c5c525774c36ce9da02ae9a166f33ac942420ad102bfb291a9c61f4"
         },
         {
           "consumer": "presentation",
           "path": "presentation/public/images/selection_funnel.png",
-          "sha256": "5465672c688b636e8b62540132ba8a0447bf8674c61d2eb0f4c10d7f4ac301a6"
+          "sha256": "1d884a626c5c525774c36ce9da02ae9a166f33ac942420ad102bfb291a9c61f4"
         }
       ]
     },
     {
       "name": "techniques_distribution.png",
       "canonical_path": "research/exports/visualizations/techniques_distribution.png",
-      "canonical_sha256": "19f6d2c1cfd1b1c6cf94f8bac1477b3e7db709ccbdfc22de94c5e10274f9d503",
+      "canonical_sha256": "b403fe25a333cf484b86c88636e777d1f2c96e76b0ad78e39ebaffaaf47dda1e",
       "copies": [
         {
           "consumer": "tcc",
           "path": "results/tcc/images/techniques_distribution.png",
-          "sha256": "19f6d2c1cfd1b1c6cf94f8bac1477b3e7db709ccbdfc22de94c5e10274f9d503"
+          "sha256": "b403fe25a333cf484b86c88636e777d1f2c96e76b0ad78e39ebaffaaf47dda1e"
         },
         {
           "consumer": "presentation",
           "path": "presentation/public/images/techniques_distribution.png",
-          "sha256": "19f6d2c1cfd1b1c6cf94f8bac1477b3e7db709ccbdfc22de94c5e10274f9d503"
+          "sha256": "b403fe25a333cf484b86c88636e777d1f2c96e76b0ad78e39ebaffaaf47dda1e"
         }
       ]
     }

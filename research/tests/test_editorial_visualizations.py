@@ -207,7 +207,7 @@ def test_current_funnel_rendered_values_match_the_versioned_summary(tmp_path):
         assert [bar.get_width() for bar in figure.axes[0].patches] == expected
         labels = [label.get_text() for label in figure.axes[0].get_yticklabels()]
         assert labels == [f'{name}\n(n={value:,})'.replace(',', '.') for name, value in zip(
-            ('Identificação', 'Após deduplicação', 'Priorização por relevância', 'Lista preliminar', 'Seleção original'), expected)]
+            ('Identificação', 'Após deduplicação', 'Priorização por relevância', 'Lista preliminar', 'Estudos analisados'), expected)]
     plt.close(figure)
 
 
@@ -260,12 +260,13 @@ def test_generate_all_keeps_records_without_source_in_the_flow(tmp_path):
          patch.object(visualizer, 'techniques_distribution', return_value=tmp_path/'techniques.png'), \
          patch.object(visualizer, 'relevance_score_distribution', return_value=tmp_path/'relevance.png'), \
          patch.object(visualizer, 'database_coverage', return_value=tmp_path/'sources.png'), \
+         patch.object(visualizer, 'below_cutoff_exploration', return_value=tmp_path/'below.png'), \
          patch.object(visualizer, 'selection_stages_funnel', return_value=tmp_path/'funnel.png'), \
          patch.object(plt, 'close'):
         output = visualizer.generate_all_visualizations(frame, stats)
         labels = ' '.join(text.get_text() for text in plt.gcf().axes[0].texts)
         assert 'Por fonte' not in labels
         assert 'Crossref' not in labels
-    assert len(output) == 6
+    assert len(output) == 7
     assert (tmp_path/'prisma_flow.png').is_file()
     plt.close('all')

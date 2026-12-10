@@ -88,10 +88,10 @@ def test_current_summary_preserves_full_prisma_flow_and_nonzero_identity_audit()
     assert prisma["shortlisted"] == 18
     assert prisma["abstract_screening_excluded"] == 1
     assert prisma["reports_sought"] == 17
-    assert prisma["reports_not_retrieved"] == 1
-    assert prisma["eligibility"] == 16
+    assert prisma["reports_not_retrieved"] == 2
+    assert prisma["eligibility"] == 15
     assert prisma["eligibility_excluded"] == 1
-    assert prisma["included"] == 15
+    assert prisma["included"] == 14
     retrieval = prisma["current_source_retrieval"]
     assert retrieval["reports_sought"] == 17
     assert retrieval["reports_not_retrieved"] == 2
@@ -109,12 +109,12 @@ def test_current_summary_preserves_full_prisma_flow_and_nonzero_identity_audit()
         "prioritization_excluded_of_prioritization": 99.27,
         "shortlisted_of_prioritization": 0.73,
         "abstract_screening_excluded_of_shortlist": 5.56,
-        "reports_not_retrieved_of_reports_sought": 5.88,
-        "full_text_excluded_of_assessed": 6.25,
-        "included_of_assessed": 93.75,
-        "eligibility_excluded_of_eligibility": 6.25,
-        "included_of_eligibility": 93.75,
-        "included_of_identification": 0.13,
+        "reports_not_retrieved_of_reports_sought": 11.76,
+        "full_text_excluded_of_assessed": 6.67,
+        "included_of_assessed": 93.33,
+        "eligibility_excluded_of_eligibility": 6.67,
+        "included_of_eligibility": 93.33,
+        "included_of_identification": 0.12,
     }
     assert prisma["deduplication_audit"]["doi"]["excess_rows"] == 25
     assert prisma["deduplication_audit"]["url"]["excess_rows"] == 2
@@ -200,7 +200,6 @@ def test_current_export_has_exactly_the_adjudicated_empirical_core_ids() -> None
     assert included_ids == {
         1,
         2,
-        3,
         4,
         5,
         6,
@@ -333,12 +332,19 @@ def test_manuscript_reports_current_selection_without_promising_new_reading():
             assert not re.search(pattern, text, re.I), (path, pattern)
     assert "corte de relevância 4,0" in texts[0]
     assert "15 estudos" in texts[0]
-    assert "nem valida o corte por leitura humana de uma amostra" in texts[1]
-    assert "conferiu as respostas MMAT dos 14 estudos com texto recuperado" in texts[0]
+    assert "Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis" in texts[1]
+    assert "14 estudos" in texts[0]
+    assert "conferiu as respostas MMAT dos 14 estudos" in texts[0]
     methodology = (root / "results/tcc/conteudo/metodologia.tex").read_text(encoding="utf-8")
     abstract = (root / "results/tcc/pretextuais/resumo.tex").read_text(encoding="utf-8")
-    assert "foram conduzidas pelo autor com apoio de ferramentas de inteligência artificial generativa" in methodology
+    # Committee item 3.7 (2026-12-08): the manuscript must state what AI did and what the
+    # author checked, without attributing AI-performed stages to the author.
+    assert "foram conduzidas pelo autor com apoio" not in methodology
+    assert r"\label{qua:etapas-ia}" in methodology
+    assert "Extração dos dados & Feita com IA generativa. & Não conferida." in methodology
     assert "com leitura dos textos completos" not in methodology
     assert "fase do TCC" not in methodology
-    assert "a triagem em texto completo e a extração também foram conduzidas pelo autor com apoio de IA generativa" in abstract
-    assert "Full-text screening and data extraction were conducted by the author with generative AI support" in abstract
+    assert "A triagem em texto completo e a extração de dados foram feitas com IA generativa." in abstract
+    assert "a extração não foi conferida pelo autor" in abstract
+    assert "Full-text screening and data extraction were performed with generative AI." in abstract
+    assert "data extraction was not checked by the author" in abstract

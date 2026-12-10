@@ -65,7 +65,9 @@ class EditorialFeedbackTests(unittest.TestCase):
         review = (TCC / "conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
         blocks = re.findall(r"\\begin\{(?:grafico|figure|fluxograma)\}.*?\\end\{(?:grafico|figure|fluxograma)\}", review, re.S)
         self.assertEqual(len(blocks), 2)
-        self.assertIn(r"\begin{fluxograma}[H]", review)
+        self.assertNotIn(r"\label{fig:below-cutoff}", review)
+        self.assertNotIn("below_cutoff_exploration.png", review)
+        self.assertIn(r"\begin{fluxograma}[!htb]", review)
         self.assertIn(r"\caption{Seleção dos estudos da revisão sistemática.}", review)
         self.assertNotIn(r"\label{fig:selection-funnel}", review)
         for block in blocks:
@@ -110,11 +112,11 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("95 foram mantidas", root_readme)
         self.assertNotIn("3 alteradas", root_readme)
         self.assertNotIn("98 respostas", root_readme)
-        self.assertIn("Sokkhey permanece na seleção original sem apreciação MMAT", root_readme)
+        self.assertIn("Sokkhey, sem cópia verificável do texto completo, foi retirado do conjunto analisado sem apreciação MMAT", root_readme)
         slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
         script = (ROOT / "results/tcc/presentation/ROTEIRO_FALAS_TCC.md").read_text(encoding="utf-8")
         self.assertNotIn("3 de 98", slides + script)
-        self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT", slides)
+        self.assertNotIn("Sokkhey (E10)", slides)  # E10 reassigned after Sokkhey removal
         for text in (slides, script):
             self.assertNotIn("não revalidadas", text)
         self.assertIn("respostas dos componentes qualitativo e quantitativo", slides)
@@ -168,7 +170,7 @@ class EditorialFeedbackTests(unittest.TestCase):
             r"\citeonline{Echeveria2025_6920}",
         ):
             self.assertIn(citation, limitations)
-        self.assertIn("Os 15 estudos compõem a seleção pelo corte de relevância 4,0", review)
+        self.assertIn("Os 14 estudos analisados vêm da seleção pelo corte de relevância 4,0", review)
         self.assertIn("A inclusão no corpus não comprova leitura integral dos textos, figuras e apêndices", limitations)
         self.assertNotIn("núcleo empírico", limitations)
         self.assertIn(r"O texto integral de \citeonline{Zeng2025_6923} não foi recuperado", limitations)
@@ -283,7 +285,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("não usar na defesa", slides)
         self.assertNotIn("Snapshot: 03/09/2026", slides)
         self.assertNotIn("Snapshot adjudicado: 03/09/2026", slides)
-        self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT", slides)
+        self.assertNotIn("Sokkhey (E10)", slides)  # E10 reassigned after Sokkhey removal
         self.assertNotIn("não receberam MMAT", slides)
 
     def test_presentation_governance_matches_current_article_access_counts(self):
@@ -328,7 +330,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         slides = " ".join(
             (ROOT / "presentation/slides.md").read_text(encoding="utf-8").split()
         )
-        self.assertIn("Zeng não integra os 15 estudos e não recebeu apreciação", slides)
+        self.assertIn("Sokkhey, sem cópia verificável, foi retirado após a defesa, como Zeng, que já estava fora da seleção. Nenhum dos dois recebeu apreciação MMAT.", slides)
         self.assertIn("1 excluído após resumo", slides)
         self.assertNotIn("cinco candidatos foram apreciados por resumo/metadados", slides)
         self.assertNotIn("17 estudos empíricos provisórios", slides)
@@ -337,16 +339,17 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn("o autor conferiu S1 (14 Y) e S2 (13 Y; 1 CT)", slides)
         self.assertIn("Nos três estudos de métodos mistos, respostas dos componentes qualitativo e quantitativo seguem identificadas como assistidas por IA", slides)
         self.assertNotIn("3 de 98", slides)
-        self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT, por falta de cópia verificável", slides)
+        self.assertIn("Sokkhey, sem cópia verificável, foi retirado após a defesa", slides)
         self.assertNotIn("validação humana pendente", slides)
 
         ai_appendix = (ROOT / "results/tcc/postextuais/ferramentas-ia.tex").read_text(encoding="utf-8")
-        self.assertIn("Sokkhey (2020) permanece na seleção original sem apreciação MMAT", ai_appendix)
+        self.assertNotIn("exploração abaixo do corte", ai_appendix)
+        self.assertIn("A extração dos dados não foi conferida pelo autor", ai_appendix)
         self.assertNotIn("respostas históricas de Sokkhey", ai_appendix)
         self.assertNotIn("OpenCode", ai_appendix)
         self.assertNotIn("98 respostas", ai_appendix)
         self.assertNotIn("95 respostas", ai_appendix)
-        self.assertIn("O autor conferiu as respostas dos 14 estudos com texto recuperado", ai_appendix)
+        self.assertIn("O autor leu os 14 estudos incluídos, com leitura parcial de uma tese e de um artigo, e conferiu as respostas MMAT e as evidências localizadas", ai_appendix)
         self.assertNotIn(".github/prompts", ai_appendix)
 
     def test_study_specific_quantitative_claims_have_primary_source_locators(self):
@@ -392,7 +395,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn("A nota 5 esclarece que o subconjunto inclui", results)
 
         conclusion = (TCC / "conteudo/conclusao.tex").read_text(encoding="utf-8")
-        for purpose in ("predição/classificação (oito estudos)", "personalização ou STI (três)",
+        for purpose in ("predição/classificação (sete estudos)", "personalização ou STI (três)",
                         "intervenção didática (dois)", "modelagem cognitiva (um)", "integração curricular (um)"):
             self.assertIn(purpose, conclusion)
 
@@ -432,7 +435,7 @@ class EditorialFeedbackTests(unittest.TestCase):
 
     def test_abstract_reports_operational_selection_and_limits_gap_claims(self):
         abstract = (TCC / "pretextuais/resumo.tex").read_text(encoding="utf-8")
-        self.assertIn("A seleção reúne 15 estudos, dos quais 14 têm texto completo recuperado", abstract)
+        self.assertIn("A seleção reúne 14 estudos, todos com texto completo recuperado e apreciação MMAT", abstract)
         self.assertIn("26 grupos de requisitos", abstract)
         for removed in ("priorização operacional", "mantidos provisoriamente", "adjudicação", "único pesquisador", "DOI/URL"):
             self.assertNotIn(removed, abstract)
@@ -453,20 +456,23 @@ class EditorialFeedbackTests(unittest.TestCase):
         # MMAT counts are reported once, in chapter 4; chapter 6 discusses them without repeating.
         self.assertIn(r"A Tabela~\ref{tab:mmat-contagens} conta respostas por critério", review)
         self.assertNotIn(r"As contagens MMAT da Tabela~\ref{tab:mmat-contagens}", results)
-        self.assertIn(r"A tese de \citeonline{Zeng2025_6923} não foi apreciada por falta do texto integral", review)
-        self.assertIn(r"relatório de \citeonline{Zeng2025_6923} não foi recuperado", conclusion)
+        self.assertIn(r"Os relatórios de \citeonline{Multimodels2020_002} e de \citeonline{Zeng2025_6923} não foram apreciados por falta do texto integral", review)
+        self.assertIn(r"Os relatórios de \citeonline{Zeng2025_6923} e de \citeonline{Multimodels2020_002} não foram recuperados", conclusion)
         self.assertIn("sem estimativa de frequência", review)
-        self.assertIn("tampouco equivale à elegibilidade por texto completo", review)
+        self.assertIn("não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis", review)
         self.assertIn(r"\ref{sec:limitacoes-revisao}", method)
-        self.assertIn("não permite reconstruir integralmente as consultas históricas", conclusion)
+        self.assertIn("A coleta não é reprodutível", conclusion)
+        self.assertIn("A análise é reprodutível", conclusion)
+        self.assertIn("leitura dos textos completos não são reproduzíveis", conclusion)
         self.assertIn("um único revisor, o autor", conclusion)
         self.assertNotIn("dupla avaliação independente", conclusion)
-        self.assertIn("As respostas MMAT dos 14 estudos com texto recuperado foram conferidas pelo autor", conclusion)
+        self.assertIn("conferidas pelo autor contra as evidências localizadas, exceto as dos componentes dos três estudos de métodos mistos", conclusion)
+        self.assertIn("Quatro etapas feitas com IA generativa não foram conferidas pelo autor: a extração de dados", conclusion)
         self.assertNotIn("ainda precisam de conferência humana", conclusion)
         slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
         self.assertNotIn("dupla avaliação independente", slides)
         self.assertIn("MMAT conferido", slides)
-        self.assertIn("Sokkhey (E10) permanece na seleção original sem apreciação MMAT", slides)
+        self.assertNotIn("Sokkhey (E10)", slides)  # E10 reassigned after Sokkhey removal
         self.assertNotIn("um único pesquisador", slides)
         self.assertNotIn("conferência humana pendente", slides)
 
@@ -699,9 +705,9 @@ class EditorialFeedbackTests(unittest.TestCase):
                            "11.904", "11,904", "17 relatórios", "17 reports"):
                 self.assertNotIn(credit, body)
             bodies.append(body)
-        self.assertIn("15 estudos", bodies[0])
+        self.assertIn("14 estudos", bodies[0])
         self.assertIn("26 grupos de requisitos", bodies[0])
-        self.assertIn("15 studies", bodies[1])
+        self.assertIn("14 studies", bodies[1])
         self.assertIn("26 requirement groups", bodies[1])
         self.assertIn("não demonstra eficácia educacional", bodies[0])
         self.assertIn("does not demonstrate the educational effectiveness", bodies[1])
@@ -731,39 +737,51 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("histórico público do repositório", protocol)
         self.assertNotIn("Projeto de Trabalho de Conclusão de Curso", protocol)
         self.assertIn("Em relação ao planejamento inicial", amendments)
-        self.assertIn("exploração de sensibilidade não valida a escolha exata do corte 4,0", amendments)
-        self.assertIn("nem substitui sua validação por leitura humana de uma amostra", amendments)
+        self.assertIn("esclarece que o corte 4,0 foi uma escolha prática do autor, sem calibração", amendments)
         risk_of_bias = next(line for line in appendix.splitlines() if line.startswith("18 &"))
         self.assertIn("Risco de viés — resultados", risk_of_bias)
         self.assertIn("Não apresentado", risk_of_bias)
         self.assertIn("não há resultados de avaliação formal do risco de viés para cada estudo incluído", risk_of_bias)
         self.assertNotIn("A apreciação MMAT corresponde aos itens 11 e 18", normalized)
 
-    def test_missing_abstract_and_sensitivity_limits_are_reported(self):
+    def test_missing_abstract_and_cutoff_scope_limits_are_reported(self):
         results = (TCC / "conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
         conclusion = (TCC / "conteudo/conclusao.tex").read_text(encoding="utf-8")
-        self.assertIn("4.093", results)
-        self.assertIn("Esse subconjunto de 4.093 registros corresponde a", results)
-        self.assertIn("34,47\\%", results)
-        self.assertIn("43,58\\%", results)
+        method = (TCC / "conteudo/metodologia.tex").read_text(encoding="utf-8")
+        # Committee review (2026-12): the 4,094 missing-abstract exclusions came from an
+        # enrichment placeholder, not from the protocol; percentages use 4,094.
+        self.assertIn("falha de implementação", method)
+        self.assertIn("4.093 campos vazios", method)
+        self.assertIn("Esse subconjunto de 4.094 registros corresponde a", results)
+        self.assertIn("34,48\\%", results)
+        self.assertIn("43,59\\%", results)
+        self.assertIn("3.198 vieram do Crossref", results)
         for text in (results, conclusion):
             self.assertIn("sensibilidade", text)
-            self.assertIn("fonte ou idioma", text)
-        # The conclusion states these limits qualitatively (advisor feedback, 2026-11-19).
-        for detail in ("4.093", "34,47", "43,58", "4.314"):
+        for text in (method, results, conclusion):
+            self.assertIn("117", text)
+            self.assertIn("tinham até 10 palavras", text)
+            self.assertIn("pouca informação para a triagem automatizada", text)
+            self.assertIn("regra operacional do autor, sem calibração", text)
+            self.assertNotIn("sem fundamento metodológico", text)
+        self.assertIn("dentro do prazo e dos recursos do trabalho", method)
+        self.assertIn("4.094 registros sem resumo", conclusion)
+        for detail in ("34,48", "43,59", "4.314"):
             self.assertNotIn(detail, conclusion)
-        self.assertIn("13 registros classificados como elegíveis entre os 45", results)
-        self.assertIn("29 entre os 54", results)
-        self.assertIn("cinco entre os 30", results)
+        self.assertIn("Os registros abaixo do corte não foram avaliados quanto à elegibilidade", results)
+        self.assertIn("podem conter estudos elegíveis", results)
+        self.assertIn("os resultados representam os registros de maior escore, não todo o conjunto elegível", results)
+        self.assertNotIn("exploração abaixo do corte", method)
+        self.assertNotIn("exploração abaixo do corte", conclusion)
+        ai_appendix = (TCC / "postextuais/ferramentas-ia.tex").read_text(encoding="utf-8")
+        self.assertNotIn("exploração abaixo do corte", ai_appendix)
+        self.assertNotIn("129 registros", method)
         summary = (TCC / "pretextuais/resumo.tex").read_text(encoding="utf-8")
-        self.assertIn("13 de 45", summary)
-        self.assertIn("29 de 54", summary)
-        self.assertIn("5 de 30", summary)
-        self.assertIn("13 of 45", summary)
-        self.assertIn("29 of 54", summary)
-        self.assertIn("5 of 30", summary)
-        for count in ("13 de 45", "29 de 54", "5 de 30"):
-            self.assertNotIn(count, conclusion)
+        self.assertIn("o autor escolheu na prática o corte de relevância 4,0, sem calibração", summary)
+        self.assertIn("the author chose the 4.0 relevance cutoff in practice, without calibration", summary)
+        for count in ("13 de 45", "29 de 54", "5 de 30", "13 of 45", "29 of 54", "5 of 30", "47 registros", "13 a 356", "45, 157 e 473"):
+            self.assertNotIn(count, results)
+            self.assertNotIn(count, summary)
 
     def test_new_abbreviations_are_expanded_before_first_use(self):
         abstract = (TCC / "pretextuais/resumo.tex").read_text(encoding="utf-8")

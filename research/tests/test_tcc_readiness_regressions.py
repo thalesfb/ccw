@@ -13,11 +13,11 @@ def test_selection_percentages_refer_to_records_not_a_study_population() -> None
 
     assert "dos 11.875 registros únicos triados" in review
     assert "parcela da população inicialmente identificada" not in review
-    assert "Estudos empíricos mantidos na seleção original & 15" in review
+    assert "Estudos empíricos analisados & 14" in review
     assert "Relatórios empíricos recuperados & 14" in review
     assert "Relatórios não recuperados & 2" in review
-    assert "Sokkhey permanece sem cópia verificável" in review
-    assert "Zeng não integra os 15." in review
+    assert "Sokkhey, sem cópia verificável, foi retirado após a defesa." in review
+    assert "Zeng não integrava a seleção." in review
     assert "Restaram 15 estudos empíricos." not in review
     assert "17 candidatos empíricos provisórios" not in review
     assert "A população retida compreende" not in review

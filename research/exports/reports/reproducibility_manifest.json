@@ -2,7 +2,7 @@
   "schema_version": "1.3",
   "snapshot_date": "2026-09-03",
   "scope_updated_at": "2026-10-20",
-  "generated_at": "2026-12-03T22:56:28+00:00",
+  "generated_at": "2026-12-09T13:31:05+00:00",
   "database": {
     "path": "research/systematic_review.sqlite",
     "versioned": false,
@@ -50,8 +50,8 @@
       "selection_stage_counts": {
         "abstract_screening": 1,
         "eligibility": 1,
-        "included": 15,
-        "not_retrieved": 1,
+        "included": 14,
+        "not_retrieved": 2,
         "prioritization": 2464,
         "screening": 9393
       },
@@ -65,10 +65,10 @@
         "shortlisted": 18,
         "abstract_screening_excluded": 1,
         "reports_sought": 17,
-        "reports_not_retrieved": 1,
-        "eligibility": 16,
+        "reports_not_retrieved": 2,
+        "eligibility": 15,
         "eligibility_excluded": 1,
-        "included": 15
+        "included": 14
       },
       "current_source_retrieval": {
         "date": "2026-11-06",
@@ -90,13 +90,13 @@
         "recovered_empirical_reports": 14,
         "historical_empirical_selection": 15,
         "historical_empirical_without_verifiable_copy": 1,
-        "interpretation": "This current source-retrieval overlay does not reapply selection or change the historical 15-study selection. Two reports (Sokkhey and Zeng) have no verifiable copy; 15 reports were assessed, the Imperatrice protocol was excluded, and 14 empirical reports have recovered text. Sokkhey remains in the original 15-study selection without MMAT appraisal because no verifiable full-text copy is available. Machine2019_007 remains the abstract-stage exclusion."
+        "interpretation": "This current source-retrieval overlay does not reapply selection or change the historical 15-study selection. Two reports (Sokkhey and Zeng) have no verifiable copy; 15 reports were assessed, the Imperatrice protocol was excluded, and 14 empirical reports have recovered text. Sokkhey remains in the original 15-study selection without MMAT appraisal because no verifiable full-text copy is available. Machine2019_007 remains the abstract-stage exclusion.",
+        "analysed_empirical_selection": 14
       }
     },
     "included_ids": [
       1,
       2,
-      3,
       4,
       5,
       6,
@@ -111,9 +111,9 @@
       6920
     ],
     "scope_record_status_counts": {
-      "awaiting_full_text": 1,
+      "awaiting_full_text": 2,
       "context_only": 1,
-      "included_empirical_core": 15,
+      "included_empirical_core": 14,
       "protocol_context_only": 1
     },
     "deduplication_audit": {
@@ -243,9 +243,9 @@
       "operational_candidates": 23,
       "manual_overrides_recorded": 7,
       "metadata_corrections_recorded": 1,
-      "current_included": 15,
+      "current_included": 14,
       "shortlisted_records": 18,
-      "interpretation": "The 23-record candidate universe is preserved as historical context: 16 operationally retained records plus seven manual overrides. The selection under the 4.0 cutoff remains historical; current source retrieval is reported separately as 2 reports not retrieved, 15 reports assessed, 14 empirical reports recovered, and 15 historical empirical studies. The 15-study selection retains Sokkhey without a verifiable copy. The historical selection is divided into 15 empirical studies, 1 record excluded after abstract screening, 1 historical full-text report not retrieved, and 1 protocol excluded after full-text assessment. These categories describe distinct stages; the preliminary list is not equivalent to the empirical included set or an additional PRISMA stage. The 15-study selection is historical and is not presented as the final corpus. The cutoff and the historical selection are unchanged; no new studies or selection rerun are incorporated."
+      "interpretation": "The 23-record candidate universe is preserved as historical context: 16 operationally retained records plus seven manual overrides. The selection under the 4.0 cutoff remains historical; current source retrieval is reported separately as 2 reports not retrieved, 15 reports assessed, 14 empirical reports recovered, and 15 historical empirical studies. The historical 15-study selection included Sokkhey without a verifiable copy; Sokkhey was removed after the defense (2026-12-08), leaving 14 analysed studies. The historical selection is divided into 14 empirical studies, 1 record excluded after abstract screening, 2 historical full-text reports not retrieved, and 1 protocol excluded after full-text assessment. These categories describe distinct stages; the preliminary list is not equivalent to the empirical included set or an additional PRISMA stage. The 15-study selection is historical and is not presented as the final corpus. The cutoff is unchanged; no new studies or selection rerun are incorporated."
     },
     "manual_override_adjudication": {
       "path": "research/data/manual_override_adjudication.csv",
@@ -291,7 +291,7 @@
       "results/tcc/referencias_pedagogicas.bib"
     ],
     "reference_audit": "research/data/reference_audit.csv",
-    "separation_rule": "The BibTeX inventory contains 18 records in the preliminary list; 15 remain in the historical empirical selection under the 4.0 cutoff. This version contains no new studies or selection rerun. Methodological, pedagogical, assessment and technical references are external to the pipeline study set and remain in the complete TCC bibliography."
+    "separation_rule": "The BibTeX inventory contains 18 records in the preliminary list; 14 are analysed; the original selection under the 4.0 cutoff had 15, and Sokkhey, without a verifiable copy, was removed after the defense. This version contains no new studies or selection rerun. Methodological, pedagogical, assessment and technical references are external to the pipeline study set and remain in the complete TCC bibliography."
   },
   "methodological_appraisal": {
     "current_mmat_qa": {
@@ -319,7 +319,6 @@
       "included_empirical_study_ids": [
         1,
         2,
-        3,
         4,
         5,
         6,
@@ -360,9 +359,9 @@
       "component_assessment_registry_rows": 6,
       "primary_source_rows": 18,
       "synthesis_scope_rows": 18,
-      "empirical_evidence_rows": 15,
+      "empirical_evidence_rows": 14,
       "contextual_study_rows": 1,
-      "awaiting_full_text_rows": 1,
+      "awaiting_full_text_rows": 2,
       "contextual_protocol_rows": 1,
       "historical_mmat_assessment_rows": 17,
       "current_mmat_ledger_rows": 18,
@@ -387,8 +386,8 @@
         "abstract_only": 0,
         "metadata_only": 0,
         "protocol_or_proposal_not_applicable": 1,
-        "source_unavailable_not_appraised": 1,
-        "pending_full_text_not_appraised": 1
+        "source_unavailable_not_appraised": 0,
+        "pending_full_text_not_appraised": 2
       },
       "primary_text_reviewed_rows": 14,
       "source_or_period_hold_rows": 0,
@@ -397,14 +396,14 @@
       "all_preliminary": true,
       "final_ready": false,
       "blocking_reasons": [
-        "The historical empirical selection contains 15 studies; 14 with recovered text have current MMAT responses. Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available.",
-        "Studies E14 and E15 use an operational category-3 route, study E05 an adapted category-4 route, and study E07 a category-3 route with conflicting allocation reports.",
+        "The analysed selection contains 14 studies, all with recovered text and current MMAT responses. Sokkhey, without a verifiable full-text copy, was part of the historical 15-study selection and was removed after the defense (2026-12-08).",
+        "Studies E13 and E14 use an operational category-3 route, study E05 an adapted category-4 route, and study E07 a category-3 route with conflicting allocation reports.",
         "MMAT responses are reported by criterion and must not be interpreted as a quality score or ranking.",
         "Study E05 is one thesis/report with mathematical components; fractions reused across chapters must not be counted twice and seven-domain results are not mathematics-only estimates.",
-        "The shortlisted report 6923 remains unretrieved and outside the historical 15-study MMAT denominator."
+        "The shortlisted reports 3 (Sokkhey) and 6923 (Zeng) remain unretrieved and outside the 14 analysed studies."
       ]
     },
-    "interpretation": "The MMAT ledger describes the historical selection under the 4.0 cutoff: S1/S2 screening for 14 studies and category-specific appraisal for 14; 15 records remain in the historical empirical selection. Studies E14 and E15 use an operational category-3 route, study E05 an adapted category-4 route, and study E07 a category-3 route with conflicting allocation reports. Distinct datasets within study E05 must not be combined or counted twice. Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available. Zeng is outside the 15-study selection and has no MMAT appraisal. The appraisals are criterion-level records and do not constitute an aggregate study-quality score."
+    "interpretation": "The MMAT ledger describes the historical selection under the 4.0 cutoff: S1/S2 screening for 14 studies and category-specific appraisal for 14; 14 records are analysed. Studies E13 and E14 use an operational category-3 route, study E05 an adapted category-4 route, and study E07 a category-3 route with conflicting allocation reports. Distinct datasets within study E05 must not be combined or counted twice. Sokkhey, without a verifiable full-text copy, was removed from the analysed selection after the defense (2026-12-08) and has no MMAT appraisal. Zeng is outside the selection and has no MMAT appraisal. The appraisals are criterion-level records and do not constitute an aggregate study-quality score."
   },
   "artifact_scope": "research_snapshot",
   "artifacts": [
@@ -421,7 +420,7 @@
     {
       "path": "research/data/mmat_followup_questions_current.csv",
       "role": "prepared unsent questions covering indeterminate criteria and structural appraisal holds",
-      "sha256": "479258f1e8a2e4fc4debe7282bc00a95731c0919e7d8e956d0c4773cfb4bb501"
+      "sha256": "19961007f2f77e5ea492a8ee101bbd6a902b5a965d26b756bd6a99d5cf28c839"
     },
     {
       "path": "research/data/mmat_completion_review_2026-10-28.json",
@@ -431,12 +430,12 @@
     {
       "path": "research/exports/analysis/papers.csv",
       "role": "row-level versioned representation of the current snapshot",
-      "sha256": "ed21d607b9b3ee32a820a94fdd1f3f5450e65f4f9539bae5b13ee8a3392a4f07"
+      "sha256": "b7b76053c356efe621ba35e5802186d49e67708c8bc2d0b0dc399b7eee0ed30a"
     },
     {
       "path": "research/exports/analysis/papers.json",
       "role": "JSON representation of the current snapshot",
-      "sha256": "14622b6d6e2da4a3ea8df050a1914095fa734c8e2c2798968195a347a1463899"
+      "sha256": "76b7290f66cd5e0def4e6345e445ff64fd901077d29d1b9e7cb0fa18a4fdf1bf"
     },
     {
       "path": "research/exports/analysis/deduplication_identity_audit.csv",
@@ -456,7 +455,7 @@
     {
       "path": "research/exports/reports/summary.json",
       "role": "PRISMA and derived summary statistics",
-      "sha256": "559c5eee5ba9876f9a8e5d02a7237ff8310857f5818bb3fa6826bd73f8498e9e"
+      "sha256": "a76ca3fe58c741ae469f0275d79e63f0fe9e7f346b3773fc063c2a4cd55831ab"
     },
     {
       "path": "research/exports/references/included_papers.bib",
@@ -481,17 +480,17 @@
     {
       "path": "research/data/mmat_reassessment_current.csv",
       "role": "current MMAT ledger with criterion responses for appraised records and explicit no-response holds",
-      "sha256": "84d8d6574a455c5f2ef6d46171f70fae3da77d5510f594bf38c4f1d91dceaed2"
+      "sha256": "83da119db15a2837da467f58cf8840c83804cd41a672c2191aac6410943ead0d"
     },
     {
       "path": "research/data/current_synthesis_scope.csv",
       "role": "explicit empirical/contextual role for each current retained record",
-      "sha256": "0c0f5d8d627cf0037b4ceb8e82370526bb461955304852b10504b335f26b42bf"
+      "sha256": "c7a909e97510cbd43c9fdd0235c361b252868776a369898bede7d29df7fc877c"
     },
     {
       "path": "research/data/study_contribution_current.json",
       "role": "source-bound reading coverage and bounded contributions for all candidate records; human verification pending",
-      "sha256": "988b1bed10f9236c03ad6fb73b0d859fc70bbe2d21ef13e62227d69a2536ff6b"
+      "sha256": "ee27dee0ae91141bd7d609441c72f570d10e38f540d9a0062c4b4f3941841d88"
     },
     {
       "path": "research/data/adjudicated_population_decisions.csv",
@@ -546,12 +545,12 @@
     {
       "path": "research/src/analysis/reports.py",
       "role": "versioned report and summary generation implementation",
-      "sha256": "6bb905ed890d7a94c92eb1f148cab34812cd8c1f92bd1cf600fdc98b43760942"
+      "sha256": "4251d3af0d3efee781bcc9e9f22ee60def64b8667b7be4bc0ea48f432bdfb3a3"
     },
     {
       "path": "research/src/analysis/visualizations.py",
       "role": "versioned visualization generation implementation",
-      "sha256": "f226b4c40e726d000251f706937f5daa64148284ef6a7f109569d5b26ebc0442"
+      "sha256": "a44b1c8a7d5914dc1f03beda4d4f655d39d6f000eb30e6ae125ad0d0cc5199b2"
     },
     {
       "path": "research/src/analysis/deep_review_analysis.py",
@@ -576,17 +575,17 @@
     {
       "path": "research/src/validation/reproducibility.py",
       "role": "versioned generator for this reproducibility manifest",
-      "sha256": "fbe76a653ea8638676a83d284296884cca8c354d56a98d7f13560d482ba569a3"
+      "sha256": "039100315375bed80220815201140875c4f40c33c5845969adeac73437487bc7"
     },
     {
       "path": "research/src/processing/adjudicated_snapshot.py",
       "role": "SQLite-independent transformation from the versioned row export and adjudication ledger",
-      "sha256": "b8a7eae83974f15678916489e5db1aa3441aae02df2f0533a1e68e2874c279e1"
+      "sha256": "818840f7ecad5ebe0464ee20a37b22f930cc488c32eedd81621a823969f68ed9"
     },
     {
       "path": "research/src/analysis/mmat_current.py",
       "role": "validator separating provisional retention, screening responses and category-specific MMAT coverage",
-      "sha256": "865f077aa05b583df98984f58994b1aeec55ed6c6504ea361e4aaba3074adb17"
+      "sha256": "7af0ce6c76d583f1897d3e2afe89d80fc147e99f20468e360e715a879f47285a"
     },
     {
       "path": "research/src/analysis/study_scope.py",
@@ -596,12 +595,12 @@
     {
       "path": "research/src/analysis/mmat_current_tcc_table.py",
       "role": "versioned renderer for the current criterion-level MMAT table",
-      "sha256": "6fbfbac37fad84339a9efae60a89809e75653c951eb35d1366d6a564045c5803"
+      "sha256": "abd6e9d6c118850973a5ed03ceedefb2a00dff4b60d277cb956c85ed610cae2a"
     },
     {
       "path": "research/exports/references/mmat_current_tcc_table.tex",
       "role": "current MMAT records with separate screening, category responses and unassessed cells",
-      "sha256": "c7d4d27f2a94bef46bf2a49ffdf88ddd4efb2d1de86a8aac52d5c7bc14a0b77e"
+      "sha256": "fb3b93e2072b12c894f896d111e03ffcf7f4e2da062232a56cd497234ca037ca"
     },
     {
       "path": "research/exports/references/mmat_component_details_tcc.tex",
@@ -611,7 +610,7 @@
     {
       "path": "scripts/tcc_quadros.json",
       "role": "active fifteen-quadro inventory and authorized editorial typography policy",
-      "sha256": "b01c185e1b70d3aecd6f7a576d06ac5abeacdda10a7140f8a1ef7bb9faec1dbe"
+      "sha256": "5f61cd8d7b06f7b6712aab30e3fc87fcfad55c75470570797de34cb8274dc641"
     },
     {
       "path": "scripts/validate_tcc_quadros.py",
@@ -682,7 +681,7 @@
       "External API responses, metadata and cache state can change on a fresh collection.",
       "Title-based duplicate candidates are not semantic adjudications and do not change counts by themselves; the separately documented same-report decisions are included in the current PRISMA duplicate total.",
       "The seven original manual overrides retain separate evidence ledgers; their approved scope consequences are recorded in the adjudicated population ledger.",
-      "The current empirical MMAT screening denominator is 14; 14 have category-specific responses, including explicit operational routes. 15 records remain in the historical empirical selection. Study E05 is one thesis/report with mathematical components; its distinct datasets must not be combined or counted twice. The current retrieval overlay records 2 reports without a verifiable copy, 15 reports assessed at full text, 1 protocol excluded, and 14 empirical reports recovered. Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available; Zeng is outside the historical selection. One record was excluded after abstract screening. Responses are reported by criterion without an aggregate score."
+      "The current empirical MMAT screening denominator is 14; 14 have category-specific responses, including explicit operational routes. 14 records are analysed. Study E05 is one thesis/report with mathematical components; its distinct datasets must not be combined or counted twice. The current retrieval overlay records 2 reports without a verifiable copy, 15 reports assessed at full text, 1 protocol excluded, and 14 empirical reports recovered. Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available; Zeng is outside the historical selection. One record was excluded after abstract screening. Responses are reported by criterion without an aggregate score."
     ]
   }
 }

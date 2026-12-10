@@ -786,8 +786,8 @@ def main() -> None:
         "stage_counts": {
             "abstract_screening": 1,
             "eligibility": 1,
-            "included": 15,
-            "not_retrieved": 1,
+            "included": 14,
+            "not_retrieved": 2,
             "prioritization": 2464,
             "screening": 9393,
         },

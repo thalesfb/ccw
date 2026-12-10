@@ -35,11 +35,12 @@ const requiredStatements = [
   '2015–2026',
   '72',
   '/images/prisma_flow.png',
-  // OE1 typology (Tabela 2 do TCC) and sensitivity strata below the 4,0 cut.
+  // OE1 typology (Tabela 2 do TCC) and the practical 4,0 cutoff statement.
   'Predição/classificação',
-  '13 de 45',
-  '29 de 54',
-  '5 de 30',
+  'Corte 4,0: escolha prática, sem calibração',
+  'Os registros abaixo do corte não foram avaliados quanto à elegibilidade',
+  'podem conter estudos elegíveis',
+  'os resultados representam os registros de maior escore',
   '0,30–0,90',
   'Como estruturar uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática a partir das evidências e técnicas computacionais identificadas na literatura?',
   'Q1–Q5 variam por categoria',
@@ -81,6 +82,16 @@ const forbiddenClaims = [
   'O destino dos 18 registros',
   'Fluxo da seleção original sob corte 4,0',
   'tcc-funnel-layout',
+  '13 de 45',
+  '29 de 54',
+  '5 de 30',
+  '13/45',
+  '29/54',
+  '5/30',
+  '13 of 45',
+  '29 of 54',
+  '5 of 30',
+  'below_cutoff_exploration.png',
 ]
 
 const missing = requiredStatements.filter((statement) => !slides.includes(statement))

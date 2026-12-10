@@ -43,13 +43,13 @@ assert.match(homepage, /<ol class="result-ledger">[\s\S]*class="result-entry"/, 
 assert.match(homepage, /class="section home-scope"[\s\S]*class="home-scope-main"[\s\S]*class="home-scope-pending"/, 'scope and pending work must use distinct editorial surfaces');
 assert.doesNotMatch(homepage, /class="feature-card"|class="surface-card"/, 'the overview must avoid repeating the same feature-card pattern');
 assert.doesNotMatch(homepage, /MMAT histórico \(referência\)/i, 'the homepage must not present the historical page as current');
-assert.match(homepage, /15 estudos empíricos integram a seleção original/i, 'the homepage must identify the 15-study selection as historical');
-assert.match(homepage, /com 14 relatórios recuperados/i, 'the homepage must distinguish recovered reports from the historical selection');
+assert.match(homepage, /14 estudos empíricos, todos com relatório recuperado, compõem o conjunto analisado; Sokkhey, sem cópia verificável, integrava a seleção original e foi retirado após a defesa/i, 'the homepage must identify the 14 analysed studies and the post-defense removal of Sokkhey');
+assert.match(homepage, /<strong class="hero-number">14<\/strong>/, 'the homepage hero must count the 14 analysed studies');
 assert.match(homepage, /dois não foram recuperados \(Sokkhey e Zeng\)/i, 'the homepage must disclose both reports without a verifiable copy');
 assert.match(homepage, /15 foram avaliados em texto completo/i, 'the homepage must report the current full-text denominator');
-assert.match(homepage, /MMAT: 14 estudos com texto recuperado conferidos pelo autor; Sokkhey permanece na seleção original sem apreciação MMAT; componentes mistos preliminares; sem nota global/i, 'the homepage must state the reviewed MMAT scope and its limits');
+assert.match(homepage, /MMAT: 14 estudos com texto recuperado conferidos pelo autor; Sokkhey foi retirado sem apreciação MMAT; componentes mistos preliminares; sem nota global/i, 'the homepage must state the reviewed MMAT scope and its limits');
 assert.doesNotMatch(homepage, /Sokkhey[^<]*respostas MMAT históricas|Sokkhey[^<]*não foram revalidadas/i, 'the homepage must not imply MMAT responses for Sokkhey');
-assert.match(homepage, /O corte 4,0 e a seleção permanecem inalterados/i, 'the homepage must describe the unchanged selection');
+assert.match(homepage, /O corte 4,0 permanece inalterado/i, 'the homepage must state that the 4.0 cutoff is unchanged');
 assert.doesNotMatch(homepage, /população vigente|snapshot vigente/i, 'the homepage must not present the pre-amendment snapshot as current');
 assert.match(homepage, /um registro foi excluído após resumo/i, 'the homepage must disclose the abstract-stage exclusion');
 assert.match(homepage, /um protocolo foi excluído após essa avaliação/i, 'the homepage must disclose the full-text protocol exclusion');
@@ -130,9 +130,9 @@ for (const absolutePage of collectHtmlFiles(root)) {
 }
 
 const researchLanding = read('research/index.html');
-assert.match(researchLanding, /A seleção original sob o corte 4,0 reúne 15 estudos empíricos, com 14 relatórios recuperados/i, 'the research landing page must distinguish the historical selection from retrieved reports');
-assert.match(researchLanding, /O registro de apreciação descreve a seleção original sob o corte 4,0: 15 estudos empíricos/i, 'the research landing page must identify the MMAT denominator as historical');
-assert.match(researchLanding, /Sokkhey permanece na seleção original sem apreciação MMAT/i, 'the research landing page must state that Sokkhey has no MMAT appraisal');
+assert.match(researchLanding, /A seleção original sob o corte 4,0 reunia 15 estudos empíricos; os 14 com relatório recuperado compõem o conjunto analisado/i, 'the research landing page must distinguish the historical selection from retrieved reports');
+assert.match(researchLanding, /O registro de apreciação descreve os 14 estudos empíricos analisados, todos com relatório recuperado/i, 'the research landing page must identify the MMAT denominator as historical');
+assert.match(researchLanding, /Sokkhey, sem cópia verificável do texto completo, integrava a seleção original e foi retirado após a defesa, sem apreciação MMAT/i, 'the research landing page must state that Sokkhey has no MMAT appraisal');
 assert.doesNotMatch(researchLanding, /Sokkhey[^.]*respostas históricas não revalidadas/i, 'the research landing page must not imply prior MMAT responses for Sokkhey');
 assert.match(researchLanding, /dois dos 17 relatórios procurados não foram recuperados \(Sokkhey e Zeng\)/i, 'the research landing page must disclose both reports without a verifiable copy');
 assert.match(researchLanding, /O corte 4,0 permanece inalterado/i, 'the research landing page must describe the applied cutoff');
@@ -143,8 +143,8 @@ assert.match(researchLanding, /um protocolo foi excluído após essa avaliação
 assert.doesNotMatch(researchLanding, /17 candidatos empíricos provisórios/i, 'the research landing page must not overstate the empirical candidate count');
 
 const tccLanding = read('results/tcc/index.html');
-assert.match(tccLanding, /Sokkhey permanece entre os 15 da seleção original sem apreciação MMAT/i, 'the TCC landing page must state Sokkhey’s no-appraisal status');
-assert.match(tccLanding, /com rota operacional de categoria 3 nos estudos E07, E14 e E15, e de categoria 4 no estudo E05/i, 'the TCC landing page must identify MMAT routes with reader-facing study codes');
+assert.match(tccLanding, /Sokkhey, sem cópia verificável do texto completo, foi retirado após a defesa, sem apreciação MMAT/i, 'the TCC landing page must state Sokkhey’s no-appraisal status');
+assert.match(tccLanding, /com rota operacional de categoria 3 nos estudos E07, E13 e E14, e de categoria 4 no estudo E05/i, 'the TCC landing page must identify MMAT routes with reader-facing study codes');
 assert.match(tccLanding, /conferência suplementar do artigo de Uskov et al\. \(2019\)/i, 'the TCC landing page must identify the excluded context study by author and year');
 assert.doesNotMatch(tccLanding, /estudos 5, 7, 8 e 14|registro 9/i, 'the TCC landing page must not expose internal study IDs');
 assert.doesNotMatch(tccLanding, /Sokkhey[^.]*respostas MMAT históricas[^<]*não foram revalidadas/i, 'the TCC landing page must not imply prior MMAT responses for Sokkhey');
@@ -181,11 +181,11 @@ assert.match(mmat, /não é uma nota global/i, 'the MMAT page must reject aggreg
 assert.match(mmat, /arquivo histórico/i, 'the current page must preserve historical provenance');
 assert.match(mmat, /<title>MMAT · critérios Q1–Q5 por categoria · escopo histórico 20\/10\/2026 · CCW<\/title>/, 'the MMAT browser title must identify the criteria and historical scope');
 assert.match(mmat, /<h1 id="page-title">Apreciação MMAT do recorte histórico: triagem S1\/S2 e critérios Q1–Q5<\/h1>/, 'the MMAT page heading must identify screening and category-specific criteria');
-assert.match(mmat, /O corte 4,0 e os 15 estudos permanecem inalterados/i, 'the MMAT page must describe the actual selection without a promised new review');
+assert.match(mmat, /O corte 4,0 permanece inalterado\. A seleção original reunia 15 estudos; após a defesa, Sokkhey, sem cópia verificável, foi retirado, e o conjunto analisado tem 14 estudos/i, 'the MMAT page must describe the actual selection without a promised new review');
 assert.match(mmat, /data de corte 31\/08\/2026/i, 'the MMAT page must identify the review cutoff date');
 assert.match(mmat, /recorte histórico reconciliado em 20\/10\/2026/i, 'the MMAT page must distinguish the historical reconciled scope date');
 assert.match(mmat, /<span class="metric-value">18<\/span><span class="metric-label">itens no registro de apreciação<\/span>/, 'the MMAT page must explain its current 18-record population');
-assert.match(mmat, /arquivo legado preserva 17 registros MMAT.*registro histórico contém 18 itens.*15 estudos empíricos na seleção original sob o corte 4,0/i, 'the MMAT page must distinguish the legacy artifact from the historical 18-item appraisal register');
+assert.match(mmat, /arquivo legado preserva 17 registros MMAT.*registro histórico contém 18 itens: 14 estudos empíricos analisados, 1 registro excluído após a triagem do resumo, 1 protocolo excluído após texto completo e 2 relatórios não recuperados/i, 'the MMAT page must distinguish the legacy artifact from the historical 18-item appraisal register');
 assert.match(mmat, /current_synthesis_scope\.csv/i, 'the MMAT page must identify the source of its reconciled population');
 assert.match(mmat, /reproducibility_manifest\.json/i, 'the MMAT page must identify the source of its cutoff date');
 assert.match(historicalMmat, /17 registros[\s\S]*15 estudos empíricos com 15 triagens S1\/S2/i, 'the historical MMAT page must identify the linked appraisal set as historical');
@@ -199,13 +199,13 @@ assert.equal((mmat.match(/class="study-title"/g) || []).length, 18, 'the current
 assert.match(mmat, /<span class="metric-value">14<\/span><span class="metric-label">fichas com consulta histórica declarada<\/span>/, 'historical consultation labels must not certify completed human reading');
 assert.match(mmat, /<span class="metric-value">14<\/span><span class="metric-label">registros com triagem MMAT \(S1\/S2\)<\/span>/, 'the current page must distinguish screening records from empirical inclusion');
 assert.match(mmat, /<span class="metric-value">2<\/span><span class="metric-label">relatórios sem cópia verificável na recuperação atual<\/span>/, 'the current page must show both reports without verifiable copies');
-assert.match(mmat, /Dois relatórios não têm cópia verificável: Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo\. Zeng não recebeu MMAT e não integra os 15 estudos históricos\./, 'the current page must state that Sokkhey has no MMAT appraisal');
-assert.match(mmat, /E10 — Sokkhey et al\. \(2020\) permanece na seleção original sem apreciação MMAT/i, 'the current page must pair the reader-facing code with Sokkhey author-date and no-appraisal status');
+assert.match(mmat, /Dois relatórios não têm cópia verificável: Sokkhey e Zeng\. Nenhum recebeu MMAT, e nenhum integra os 14 estudos analisados; Sokkhey integrava a seleção original e foi retirado após a defesa\./, 'the current page must state that Sokkhey has no MMAT appraisal');
+assert.match(mmat, /Sokkhey \(2020\) integrava a seleção original e foi retirado após a defesa, em 08\/12\/2026/i, 'the current page must date the post-defense removal of Sokkhey');
 assert.doesNotMatch(mmat, /Sokkhey[^.]*respostas MMAT históricas|Sokkhey[^.]*não foram revalidadas/i, 'the current page must not imply that MMAT responses exist for Sokkhey');
-assert.match(mmat, /Zeng \(1 registro\) aguarda texto integral e não recebe MMAT\./, 'the no-MMAT statement must refer to Zeng rather than Sokkhey');
-assert.match(mmat, /o acervo local contém 16 PDFs dos 18 registros, identificados por hash\. Não foram recuperados os textos de E10 — Sokkhey et al\. \(2020\) e Zeng \(2025\)/, 'the current page must identify unavailable primary texts with reader-facing labels');
+assert.match(mmat, /2 registros aguardam texto integral e também não recebem MMAT\./, 'the no-MMAT statement must cover both unretrieved reports (Sokkhey and Zeng)');
+assert.match(mmat, /o acervo local contém 16 PDFs dos 18 registros, identificados por hash\. Não foram recuperados os textos de Sokkhey et al\. \(2020\) e Zeng \(2025\)/, 'the current page must identify unavailable primary texts with reader-facing labels');
 assert.match(mmat, /A reprodução congelada do índice textual abrange 12 fontes/, 'current PDF availability must not imply a larger retrieval replay');
-const historicalUnverifiedRow = mmat.match(/<tr>\s*<td>E10<\/td>[\s\S]*?<\/tr>/)?.[0];
+const historicalUnverifiedRow = mmat.match(/<tr>\s*<td>Sokkhey et al\. \(2020\)<\/td>[\s\S]*?<\/tr>/)?.[0];
 assert.match(historicalUnverifiedRow, /sem apreciação MMAT; texto integral não recuperado/, 'Sokkhey row must state that no MMAT appraisal was performed');
 assert.doesNotMatch(mmat, /abstracts?\/metadados/i, 'the current page should use Portuguese for source-availability labels');
 const zengRow = mmat.match(/<tr>\s*<td>Zeng \(2025\)<\/td>[\s\S]*?<\/tr>/)?.[0];
@@ -227,8 +227,8 @@ assert.ok(echeveriaRow, 'Echeveria study E01 must be present in the current MMAT
 const echeveriaRatings = [...echeveriaRow.matchAll(/aria-label="Resposta: ([^"]+)"/g)].map((match) => match[1]);
 assert.equal(echeveriaRatings[4], 'Não', 'mixed-methods Q3 must reflect the unmeasured performance claim in the integrated interpretation');
 assert.equal(echeveriaRatings[5], 'Sim', 'mixed-methods Q4 must apply the manual rule when no quantitative/qualitative divergence is reported');
-const universityRow = mmat.match(/<tr>\s*<td>E13<\/td>[\s\S]*?<\/tr>/)?.[0];
-assert.ok(universityRow, 'Xia study E13 must be present in the current MMAT table');
+const universityRow = mmat.match(/<tr>\s*<td>E12<\/td>[\s\S]*?<\/tr>/)?.[0];
+assert.ok(universityRow, 'Xia study E12 must be present in the current MMAT table');
 const universityRatings = [...universityRow.matchAll(/aria-label="Resposta: ([^"]+)"/g)].map((match) => match[1]);
 assert.equal(universityRatings[4], 'Não', 'study 6919 must retain its negative appraisal of integrated interpretation');
 assert.equal(universityRatings[5], 'Sim', 'study 6919 interviews corroborate the negative result and do not report quantitative/qualitative divergence');
@@ -237,22 +237,22 @@ assert.ok(protocolRow, 'the contextual protocol must be present in the current M
 assert.doesNotMatch(protocolRow, />CT</, 'a protocol must not be presented as an indeterminate empirical MMAT appraisal');
 assert.doesNotMatch(protocolRow, /aria-label="Resposta:/, 'a non-empirical protocol must not receive empirical criterion answers');
 assert.equal([...protocolRow.matchAll(/aria-label="Não avaliado"/g)].length, 7, 'protocol cells must state that no empirical appraisal was undertaken');
-for (const studyCode of ['E12', 'E13', 'E01']) {
+for (const studyCode of ['E11', 'E12', 'E01']) {
   const mixedRow = mmat.match(new RegExp(`<tr>\\s*<td>${studyCode}<\\/td>[\\s\\S]*?<\\/tr>[\\s\\S]*?<tr class="mmat-evidence-row">[\\s\\S]*?<\\/tr>`))?.[0];
   assert.ok(mixedRow, `mixed-methods study ${studyCode} must expose its evidence row`);
   assert.match(mixedRow, /Avaliação dos componentes/, `mixed-methods study ${studyCode} must disclose component appraisals`);
   assert.match(mixedRow, /qualitativo|quantitativo/i, `mixed-methods study ${studyCode} must identify component types`);
 }
-assert.match(universityRow, /<span class="study-meta">Xia et al\. \(2026\) · Métodos mistos/, 'E13 must pair the code with author-date metadata');
+assert.match(universityRow, /<span class="study-meta">Xia et al\. \(2026\) · Métodos mistos/, 'E12 must pair the code with author-date metadata');
 assert.match(mmat, /<td>E02<\/td>[\s\S]{0,500}He et al\. \(2025\) · Quantitativo não randomizado · componente escolar/, 'E02 must identify its study by code, author-date and design in Portuguese');
 for (const metadata of mmat.matchAll(/class="study-meta">([^<]+)</g)) {
   assert.doesNotMatch(metadata[1], /quantitative_|design_pending|mixed_methods|metadata_hold|not_applicable/, 'reader-facing classifications must not expose internal design codes');
 }
 assert.match(mmat, /Zhang et al\. \(2025\) · Categoria 3 operacional · alocação desconhecida/, 'a pending category must remain explicit rather than being inferred');
-const designStudyRow = mmat.match(/<tr>\s*<td>E14<\/td>[\s\S]*?<\/tr>/)?.[0];
-assert.ok(designStudyRow, 'Design2025_004 must remain in the current MMAT table under E14');
+const designStudyRow = mmat.match(/<tr>\s*<td>E13<\/td>[\s\S]*?<\/tr>/)?.[0];
+assert.ok(designStudyRow, 'Design2025_004 must remain in the current MMAT table under E13');
 const designScreeningAnswers = [...designStudyRow.matchAll(/class="criterion criterion-(?:y|ct|n)"[^>]*>(Y|CT|N)<\/span>/g)].map(match => match[1]);
-assert.deepEqual(designScreeningAnswers.slice(0, 2), ['Y', 'CT'], 'E14 must retain S1=Y and report S2=CT');
+assert.deepEqual(designScreeningAnswers.slice(0, 2), ['Y', 'CT'], 'E13 must retain S1=Y and report S2=CT');
 const readerMmatTable = mmat.match(/<section class="section" aria-labelledby="table-title">[\s\S]*?<\/section>/)?.[0] ?? '';
 assert.doesNotMatch(readerMmatTable, /<td>\d{1,4}<\/td>/, 'reader-facing MMAT table cells must not expose internal numeric study IDs');
 assert.match(mmat, /Perguntas de triagem do MMAT 2018/i, 'the current page must expose the MMAT screening questions');

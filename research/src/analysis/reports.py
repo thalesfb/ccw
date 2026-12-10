@@ -232,7 +232,7 @@ class ReportGenerator:
         # Create report content
         report_data = {
             'title': 'Resumo operacional da revisão sistemática',
-            'subtitle': 'Ensino Personalizado de Matemática: revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente',
+            'subtitle': 'Técnicas computacionais no ensino de matemática: revisão sistemática e especificação de um protótipo de apoio à interpretação docente',
             'generated_at': datetime.now().strftime('%d/%m/%Y %H:%M'),
             'data_scope': {
                 'interpretation': (

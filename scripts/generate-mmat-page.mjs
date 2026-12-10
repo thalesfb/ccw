@@ -97,7 +97,7 @@ function sourceAndAppraisalStatus(row, scope) {
     return 'Texto integral conferido após a exclusão originalmente registrada na triagem do resumo. Confirmado fora do escopo matemático; MMAT não aplicado. A recuperação suplementar não altera as contagens históricas.';
   }
   if (coverageById.get(row.study_id)?.current_appraisal_verification === 'not_appraised' && row.study_id === '3') {
-    return 'Sokkhey (2020) permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. A indisponibilidade de acesso não demonstra baixa qualidade nem confirma inelegibilidade.';
+    return 'Sokkhey (2020) integrava a seleção original e foi retirado após a defesa, em 08/12/2026, por falta de cópia verificável do texto completo. A indisponibilidade de acesso não demonstra baixa qualidade nem confirma inelegibilidade.';
   }
   if (scope?.empirical_mmat_applicability === 'pending_unit_adjudication') {
     return 'Texto integral consultado; MMAT suspenso. Elegibilidade e unidade de apreciação aguardam adjudicação humana; nenhum critério recebeu resposta.';
@@ -242,13 +242,13 @@ const registryById = new Map(registry.map((row) => [row.study_id, row]));
 const papersById = new Map(papers.map((row) => [row.id, row]));
 const studyCodeByKey = new Map(studyCodeRows.map((row) => [row.study_key, row.code]));
 const studyCodeById = new Map(studyCodeRows.map((row) => [row.study_id, row.code]));
-if (studyCodeRows.length !== 15
+if (studyCodeRows.length !== 14
     || studyCodeRows.some((row, index) => row.code !== `E${String(index + 1).padStart(2, '0')}`)
     || new Set(studyCodeRows.map((row) => row.study_id)).size !== studyCodeRows.length
     || JSON.stringify(studyCodeRows.map((row) => [row.study_key, row.study_id]).sort())
       !== JSON.stringify(currentScope.filter((row) => row.synthesis_role === 'empirical_evidence')
         .map((row) => [row.study_key, row.study_id]).sort())) {
-  throw new Error('The current study-code registry must contain E01–E15 in reference order.');
+  throw new Error('The current study-code registry must contain E01–E14 in reference order.');
 }
 
 function authorDateLabel(studyId) {
@@ -307,7 +307,7 @@ const notRetrievedLabel = notRetrievedReports === 1
   ? 'relatório sem cópia verificável na recuperação atual'
   : 'relatórios sem cópia verificável na recuperação atual';
 const notRetrievedSummary = notRetrievedReports === 2
-  ? 'Dois relatórios não têm cópia verificável: Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. Zeng não recebeu MMAT e não integra os 15 estudos históricos.'
+  ? 'Dois relatórios não têm cópia verificável: Sokkhey e Zeng. Nenhum recebeu MMAT, e nenhum integra os 14 estudos analisados; Sokkhey integrava a seleção original e foi retirado após a defesa.'
   : `${notRetrievedReports} relatórios não têm cópia verificável na recuperação atual.`;
 const pendingFullTextQuestionSummary = pendingFullText.length === 1
   ? 'Zeng (1 registro) aguarda texto integral e não recebe MMAT.'
@@ -483,13 +483,13 @@ const page = `<!doctype html>
       <section class="page-hero" aria-labelledby="page-title">
         <span class="eyebrow">MMAT 2018 · recorte histórico reconciliado em ${scopeSnapshotLabel}</span>
         <h1 id="page-title">Apreciação MMAT do recorte histórico: triagem S1/S2 e critérios Q1–Q5</h1>
-        <p class="lede">Esta página registra as apreciações MMAT do conjunto histórico selecionado sob o corte 4,0, propostas com apoio de IA e conferidas pelo autor em 13/11/2026 nos 14 estudos com texto recuperado. A busca teve data de corte em ${cutoffDateLabel} e a população foi reconciliada em ${scopeSnapshotLabel}. O corte 4,0 e os 15 estudos permanecem inalterados; este conjunto não é apresentado como corpus final. Esta apreciação não é uma nota global, percentual ou ranking de qualidade.</p>
+        <p class="lede">Esta página registra as apreciações MMAT do conjunto histórico selecionado sob o corte 4,0, propostas com apoio de IA e conferidas pelo autor em 13/11/2026 nos 14 estudos com texto recuperado. A busca teve data de corte em ${cutoffDateLabel} e a população foi reconciliada em ${scopeSnapshotLabel}. O corte 4,0 permanece inalterado. A seleção original reunia 15 estudos; após a defesa, Sokkhey, sem cópia verificável, foi retirado, e o conjunto analisado tem 14 estudos. Esta apreciação não é uma nota global, percentual ou ranking de qualidade.</p>
         <p class="source-note">Data de corte da busca: ${searchCutoffLabel}. Recorte consolidado em ${adjudicatedSnapshotLabel}. Registro MMAT da seleção original sob o corte 4,0, reconciliado em ${latestScopeReconciliationLabel}; apreciações registradas até ${latestReviewDateLabel}.</p>
         <div class="action-row">
           <a class="btn btn-primary" href="../../index.html">Voltar à revisão</a>
           <a class="btn btn-secondary" href="mmat_visualization.html">Arquivo histórico — 17 registros</a>
         </div>
-        <p class="source-note">O arquivo legado preserva 17 registros MMAT. Este registro histórico contém ${current.length} itens: ${empiricalCore.length} estudos empíricos na seleção original sob o corte 4,0, ${abstractOnly.length} registro excluído após a triagem do resumo e 1 protocolo excluído após texto completo. Na recuperação atual, ${notRetrievedReports} dos ${currentSourceRetrieval.reports_sought} relatórios procurados não têm cópia verificável; ${currentSourceRetrieval.reports_assessed_at_full_text} foram avaliados em texto completo e ${currentSourceRetrieval.recovered_empirical_reports} relatórios empíricos foram recuperados. Sokkhey permanece entre os 15 da seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. As apreciações conferidas pelo autor abrangem os 14 estudos com texto recuperado, e os limites de recuperação permanecem explícitos.</p>
+        <p class="source-note">O arquivo legado preserva 17 registros MMAT. Este registro histórico contém ${current.length} itens: ${empiricalCore.length} estudos empíricos analisados, ${abstractOnly.length} registro excluído após a triagem do resumo, 1 protocolo excluído após texto completo e ${pendingFullText.length} relatórios não recuperados. Na recuperação atual, ${notRetrievedReports} dos ${currentSourceRetrieval.reports_sought} relatórios procurados não têm cópia verificável; ${currentSourceRetrieval.reports_assessed_at_full_text} foram avaliados em texto completo e ${currentSourceRetrieval.recovered_empirical_reports} relatórios empíricos foram recuperados. Sokkhey, sem cópia verificável, foi retirado após a defesa. As apreciações conferidas pelo autor abrangem os 14 estudos analisados, e os limites de recuperação permanecem explícitos.</p>
       </section>
 
       <section class="section" aria-labelledby="summary-title">
@@ -499,7 +499,7 @@ const page = `<!doctype html>
         </div>
         <div class="data-strip">
           <div class="metric-card"><span class="metric-value">${current.length}</span><span class="metric-label">itens no registro de apreciação</span></div>
-          <div class="metric-card"><span class="metric-value">${empiricalCore.length}</span><span class="metric-label">estudos empíricos na seleção original</span></div>
+          <div class="metric-card"><span class="metric-value">${empiricalCore.length}</span><span class="metric-label">estudos empíricos analisados</span></div>
           <div class="metric-card"><span class="metric-value">1</span><span class="metric-label">protocolo contextual</span></div>
           <div class="metric-card"><span class="metric-value">${historicalConsultation.length}</span><span class="metric-label">fichas com consulta histórica declarada</span></div>
           <div class="metric-card"><span class="metric-value">${mmatAppraised.length}</span><span class="metric-label">registros com triagem MMAT (S1/S2)</span></div>
@@ -517,10 +517,10 @@ const page = `<!doctype html>
         <article class="surface-card">
           <span class="eyebrow">Status da evidência</span>
           <h3>${availableEmpiricalSources} fontes disponíveis nos ${empiricalCore.length} estudos</h3>
-          <p>As fichas conservam declarações de consulta, com diferentes extensões de leitura. ${studyReaderLabel('3')} permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. A disponibilidade de uma fonte também não certifica leitura integral de texto, figuras e apêndices.</p>
+          <p>As fichas conservam declarações de consulta, com diferentes extensões de leitura. ${studyReaderLabel('3')}, sem cópia verificável do texto completo, foi retirado após a defesa e não tem apreciação MMAT. A disponibilidade de uma fonte também não certifica leitura integral de texto, figuras e apêndices.</p>
           <p>A reprodução congelada do índice textual abrange 12 fontes. As consultas suplementares e o OCR não ampliam automaticamente esse conjunto reproduzido; ele não deve ser confundido com a disponibilidade atual dos PDFs.</p>
-          <p>Na conferência de ${sourceCoverage.availability_check_date.split('-').reverse().join('/')}, o acervo local contém ${localPrimaryCount} PDFs dos 18 registros, identificados por hash. Não foram recuperados os textos de ${studyReaderLabel('3')} e ${authorDateLabel('6923')}. Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. O texto de Zeng também não foi recuperado e não recebeu MMAT. Disponibilidade local não é elegibilidade; a inclusão na seleção original, por sua vez, não comprova leitura integral de textos, figuras e apêndices. ${fullTextScopeChecks.length ? `A conferência suplementar do texto integral de ${authorDateLabel('9')} confirmou a exclusão por escopo matemático registrada após o resumo.` : ''}</p>
-          <p>Dos ${empiricalCore.length} estudos empíricos da seleção original, ${mmatAppraised.length} têm respostas S1/S2 e ${categoryAppraised.length} têm apreciações por categoria conferidas pelo autor nos estudos com texto recuperado. Sokkhey permanece sem apreciação MMAT por falta de cópia verificável do texto completo. As rotas de ${studyReaderLabel('5')} e ${studyReaderLabel('7')} usam a categoria 3 operacionalmente, com alocação desconhecida; ${studyReaderLabel('14')} usa a categoria 3 porque o artigo se declara quase-experimental sem atribuição aleatória, apesar de mencionar sorteio das escolas; ${studyReaderLabel('8')} usa a categoria 4 adaptada às análises computacionais de matemática. Essas rotas não certificam delineamentos. Frações reutilizadas entre capítulos da tese não são contadas duas vezes. ${notRetrievedSummary} ${abstractExclusionSummary} O protocolo de ${authorDateLabel('6921')} não integrou a seleção empírica original.</p>
+          <p>Na conferência de ${sourceCoverage.availability_check_date.split('-').reverse().join('/')}, o acervo local contém ${localPrimaryCount} PDFs dos 18 registros, identificados por hash. Não foram recuperados os textos de ${studyReaderLabel('3')} e ${authorDateLabel('6923')}. Nenhum dos dois recebeu MMAT nem integra o conjunto analisado; Sokkhey integrava a seleção original e foi retirado após a defesa. Disponibilidade local não é elegibilidade; a inclusão na seleção original, por sua vez, não comprova leitura integral de textos, figuras e apêndices. ${fullTextScopeChecks.length ? `A conferência suplementar do texto integral de ${authorDateLabel('9')} confirmou a exclusão por escopo matemático registrada após o resumo.` : ''}</p>
+          <p>Dos ${empiricalCore.length} estudos empíricos analisados, ${mmatAppraised.length} têm respostas S1/S2 e ${categoryAppraised.length} têm apreciações por categoria conferidas pelo autor nos estudos com texto recuperado. As rotas de ${studyReaderLabel('5')} e ${studyReaderLabel('7')} usam a categoria 3 operacionalmente, com alocação desconhecida; ${studyReaderLabel('14')} usa a categoria 3 porque o artigo se declara quase-experimental sem atribuição aleatória, apesar de mencionar sorteio das escolas; ${studyReaderLabel('8')} usa a categoria 4 adaptada às análises computacionais de matemática. Essas rotas não certificam delineamentos. Frações reutilizadas entre capítulos da tese não são contadas duas vezes. ${notRetrievedSummary} ${abstractExclusionSummary} O protocolo de ${authorDateLabel('6921')} não integrou a seleção empírica original.</p>
         </article>
       </section>
 
@@ -552,7 +552,7 @@ const page = `<!doctype html>
         </div>
         <div class="table-wrap">
           <table class="mmat-table">
-            <caption>Legenda: Y = sim · N = não · CT = não é possível concluir com a evidência disponível · — = não avaliado. Os 14 estudos com texto recuperado têm triagem e critérios da categoria conferidos, incluindo rotas operacionais explicitamente limitadas em ${['5', '7', '8', '14'].map(studyReaderLabel).join(', ')}. Sokkhey permanece sem apreciação MMAT por falta de cópia verificável do texto completo. ${authorDateLabel('6923')} não recebeu respostas MMAT. ${authorDateLabel('9')} está fora do escopo matemático e o protocolo de ${authorDateLabel('6921')} não relata resultados concluídos; ambos permanecem sem respostas aos critérios.</caption>
+            <caption>Legenda: Y = sim · N = não · CT = não é possível concluir com a evidência disponível · — = não avaliado. Os 14 estudos com texto recuperado têm triagem e critérios da categoria conferidos, incluindo rotas operacionais explicitamente limitadas em ${['5', '7', '8', '14'].map(studyReaderLabel).join(', ')}. ${authorDateLabel('3')} e ${authorDateLabel('6923')} não foram recuperados e não receberam respostas MMAT. ${authorDateLabel('9')} está fora do escopo matemático e o protocolo de ${authorDateLabel('6921')} não relata resultados concluídos; ambos permanecem sem respostas aos critérios.</caption>
             <thead><tr><th scope="col">Código / autor-data</th><th scope="col">Estudo</th><th scope="col">Fonte disponível</th><th scope="col" title="Pergunta de triagem S1">S1</th><th scope="col" title="Pergunta de triagem S2">S2</th><th scope="col" title="Critério específico do delineamento">Q1</th><th scope="col" title="Critério específico do delineamento">Q2</th><th scope="col" title="Critério específico do delineamento">Q3</th><th scope="col" title="Critério específico do delineamento">Q4</th><th scope="col" title="Critério específico do delineamento">Q5</th></tr></thead>
             <tbody>${rows}</tbody>
           </table>
@@ -570,7 +570,7 @@ const page = `<!doctype html>
         <h3>Tarefas de consolidação</h3>
         <p>Registro documental de ${escapeHtml(consolidation.review_date.split('-').reverse().join('/'))}. As tarefas abaixo distinguem ajustes documentais, limites de acesso às fontes e informações que permanecem sem confirmação.</p>
         <div class="table-wrap"><table><caption>Estado das ações documentais e científicas</caption><thead><tr><th scope="col">Ação</th><th scope="col">Estado e responsável</th><th scope="col">Evidência</th><th scope="col">Próximo passo</th></tr></thead><tbody>${consolidation.actions.map((a) => `<tr><th scope="row">${escapeHtml(a.subject)}</th><td>${escapeHtml(({completed_documentary:'Correção documental concluída',blocked_source_access:'Acesso ao original pendente',blocked_embargo:'Embargo confirmado',pending_human_review:'Revisão humana pendente',completed_author_review:'Conferência do autor concluída'})[a.status])}<br>${escapeHtml(a.owner)}</td><td>${escapeHtml(a.evidence)}</td><td>${escapeHtml(a.next_step)}</td></tr>`).join('')}</tbody></table></div>
-        <p>${followups.length} perguntas preparadas: limites da evidência disponível por fonte e critério e duas pendências de acesso ao texto. ${studyReaderLabel('3')} permanece sem cópia verificável e sem apreciação MMAT; ${authorDateLabel('6923')} não recebeu MMAT. Informação insuficiente no material examinado, exame incompleto e cópia indisponível são situações distintas. Se o registro público não permite distinguir a origem de um CT, essa incerteza é preservada. Não são envios obrigatórios. Nenhum contato externo ou resposta de autor foi registrado nesta revisão.</p>
+        <p>${followups.length} perguntas preparadas: limites da evidência disponível por fonte e critério e duas pendências de acesso ao texto. ${authorDateLabel('3')}, sem cópia verificável, foi retirado após a defesa; nem ele nem ${authorDateLabel('6923')} receberam MMAT. Informação insuficiente no material examinado, exame incompleto e cópia indisponível são situações distintas. Se o registro público não permite distinguir a origem de um CT, essa incerteza é preservada. Não são envios obrigatórios. Nenhum contato externo ou resposta de autor foi registrado nesta revisão.</p>
         <p><a href="../../../docs/tcc/MMAT-PERGUNTAS-PENDENTES.md">Lista de perguntas por estudo</a> · <a href="../../../research/data/mmat_followup_questions_current.csv">CSV das perguntas</a> · <a href="../../../research/data/mmat_consolidation_actions_current.json">Ações de consolidação e evidências</a></p>
         ${[...new Set(followups.map((q) => q.study_id))].map((id) => `<details class="surface-card"><summary>${escapeHtml(studyReaderLabel(id))} · perguntas pendentes</summary><ul>${followups.filter((q) => q.study_id === id).map((q) => `<li><strong>${escapeHtml(({study:'critérios principais',record:'pendência do registro',qualitative:'componente qualitativo',quantitative:'componente quantitativo'})[q.component])} · ${escapeHtml(({unit:'unidade de apreciação',design:'delineamento',access:'acesso ao texto'})[q.mmat_criterion] ?? q.mmat_criterion)}</strong>: ${escapeHtml(q.question_pt)} <small>Fonte: ${escapeHtml(q.source_id)}; ${escapeHtml(q.evidence_locator)}. Pergunta preparada, não enviada.</small><small><strong>${escapeHtml(coverageLabels[q.coverage_status])}.</strong> ${escapeHtml(q.coverage_notes)} <a href="../../../${escapeHtml(q.coverage_reference)}">Registro público de cobertura</a>.</small></li>`).join('')}</ul></details>`).join('')}
       </section>

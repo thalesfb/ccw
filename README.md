@@ -1,11 +1,11 @@
-# Ensino Personalizado de Matemática: revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente
+# Técnicas computacionais no ensino de matemática: revisão sistemática e especificação de um protótipo de apoio à interpretação docente
 
 **Trabalho de Conclusão de Curso - Ciência da Computação - IFC Videira**
 
 <!-- ccw-sync:start snapshot -->
 Corte da busca: 31/08/2026; adjudicação inicial: 03/09/2026; reconciliação do escopo: 20/10/2026; reconciliação de identidade e ano: 31/10/2026; cobertura documental registrada: 20/10/2026; PDFs locais conferidos por hash: 29/10/2026.
 
-O snapshot registra 11.904 registros identificados e 29 duplicatas removidas: 27 por identidade DOI/URL e 2 relatórios confirmados manualmente como repetidos. Foram 11.875 registros únicos na triagem, dos quais 9.393 foram excluídos (79,10%). 2.482 avançaram à priorização histórica (20,90% da triagem); 2.464 não avançaram sob a regra histórica (99,27%). O corte 4,0 permanece inalterado e o relato descreve o conjunto adotado nesta versão. A priorização histórica encaminhou 18 registros à lista preliminar (0,73%), não a inclusões finais: 15 estudos empíricos mantidos na seleção original, dos quais 14 têm relatório recuperado; Sokkhey permanece sem cópia verificável, como inclusão da seleção original. Houve 1 exclusão após resumo. Dos 17 relatórios procurados, 2 não foram recuperados (Sokkhey (2020) e Zeng (2025)); 15 foram avaliados em texto completo, incluindo 1 protocolo excluído. Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT; o autor conferiu essas respostas. Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas dos componentes qualitativo e quantitativo; elas permanecem identificadas como assistidas por IA. Não há escore agregado.
+O snapshot registra 11.904 registros identificados e 29 duplicatas removidas: 27 por identidade DOI/URL e 2 relatórios confirmados manualmente como repetidos. Foram 11.875 registros únicos na triagem, dos quais 9.393 foram excluídos (79,10%). 2.482 avançaram à priorização histórica (20,90% da triagem); 2.464 não avançaram sob a regra histórica (99,27%). O corte 4,0 permanece inalterado e o relato descreve o conjunto adotado nesta versão. A priorização histórica encaminhou 18 registros à lista preliminar (0,73%), não a inclusões finais: 14 estudos empíricos analisados, todos com relatório recuperado (14 relatórios); Sokkhey, sem cópia verificável, integrava a seleção original e foi retirado após a defesa. Houve 1 exclusão após resumo. Dos 17 relatórios procurados, 2 não foram recuperados (Sokkhey (2020) e Zeng (2025)); 15 foram avaliados em texto completo, incluindo 1 protocolo excluído. Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT; o autor conferiu essas respostas. Sokkhey, sem cópia verificável do texto completo, foi retirado do conjunto analisado sem apreciação MMAT. Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas dos componentes qualitativo e quantitativo; elas permanecem identificadas como assistidas por IA. Não há escore agregado.
 <!-- ccw-sync:end snapshot -->
 
 Período coberto pela busca: publicações de 2015 a 2026, com 2026 parcial até a data de corte (31/08/2026).
@@ -51,7 +51,7 @@ adicionais nem certificações automáticas de validade científica.
 <!-- ccw-sync:start goals -->
 ### Objetivo geral
 
-Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica. Neste trabalho, o apoio à interpretação docente delimita-se à apresentação, ao professor, de indicadores pontuais de evidência e de incerteza produzidos pelo protótipo a partir de tarefas específicas, incluindo a média das probabilidades previstas, sem intervalo próprio, e a taxa de acertos observada com intervalo de Wilson, por estudante e habilidade. Esse apoio não abrange o acompanhamento longitudinal de trajetórias de aprendizagem nem dispensa o julgamento pedagógico do professor.
+Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.
 
 ### Objetivos específicos
 
@@ -233,7 +233,7 @@ python -m pytest research/tests/test_defense_consistency.py -q
 | Relatórios procurados | 17 | 2 não recuperados: Sokkhey e Zeng |
 | Relatórios avaliados em texto completo | 15 | 1 protocolo excluído; 14 relatórios empíricos recuperados |
 | Relatórios empíricos recuperados | 14 | Os 14 relatórios com texto recuperado; protocolo excluído não incluído |
-| Seleção original de estudos empíricos | 15 | Inclui Sokkhey sem cópia verificável; seleção e corte 4,0 preservados |
+| Estudos empíricos analisados | 14 | Os 14 relatórios recuperados; Sokkhey, sem cópia verificável, foi retirado após a defesa; corte 4,0 preservado |
 <!-- ccw-sync:end flow -->
 
 Os sete overrides manuais e a correção temporal do ID 6918 estão registrados

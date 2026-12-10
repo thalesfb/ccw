@@ -41,5 +41,5 @@ def test_non_doi_online_references_record_access_dates() -> None:
 def test_pdf_metadata_is_declared_after_document_metadata_is_known() -> None:
     cover = (TCC_ROOT / "pretextuais" / "capa.tex").read_text(encoding="utf-8")
 
-    assert "pdftitle={Ensino Personalizado de Matemática" in cover
+    assert "pdftitle={Técnicas computacionais no ensino de matemática" in cover
     assert "pdfauthor={Thales Ferreira Batista}" in cover

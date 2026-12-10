@@ -56,7 +56,7 @@
       "master's dissertations"
     ]
   },
-  "current_snapshot_note": "This version reports the historical 15-study selection under the 4.0 cutoff. No new studies, selection rerun, altered MMAT judgments or changed eligibility rules are incorporated. The cutoff was not validated against eligibility and the appraisal remains preliminary.",
+  "current_snapshot_note": "The historical selection under the 4.0 cutoff had 15 studies. After the defense (2026-12-08), Sokkhey, without a verifiable copy, was removed; the analysed selection has 14 studies, all with recovered full text and MMAT appraisal. No new studies, selection rerun or changed eligibility rules are incorporated.",
   "prisma_reporting": "The historical selection retains 15 empirical studies under the unchanged 4.0 cutoff. The current source-retrieval overlay records 17 reports sought, two without a verifiable copy (Sokkhey and Zeng), 15 assessed at full text, one protocol excluded, and 14 recovered empirical reports. Sokkhey remains a historical inclusion without a verifiable copy. Machine2019_007 remains excluded after abstract screening. No search, selection, corpus, or MMAT judgment was reprocessed.",
   "current_relevance_threshold": 4,
   "data_reconciliation": {
@@ -94,7 +94,7 @@
       "prioritization": 2482,
       "prioritization_excluded": 2464,
       "shortlisted": 18,
-      "included": 15
+      "included": 14
     },
     "interpretation": "The original sensitivity-review denominators and findings remain recorded. Confirmed duplicate reports are removed before screening and the two corrected years move records to temporal screening exclusions. These corrections do not change the 15-study historical selection or the 4.0 cutoff. No new studies or selection rerun are incorporated.",
     "selection_reapplied": false
@@ -119,7 +119,8 @@
     "recovered_empirical_reports": 14,
     "historical_empirical_selection": 15,
     "historical_empirical_without_verifiable_copy": 1,
-    "interpretation": "This current source-retrieval overlay does not reapply selection or change the historical 15-study selection. Two reports (Sokkhey and Zeng) have no verifiable copy; 15 reports were assessed, the Imperatrice protocol was excluded, and 14 empirical reports have recovered text. Sokkhey remains in the original 15-study selection without MMAT appraisal because no verifiable full-text copy is available. Machine2019_007 remains the abstract-stage exclusion."
+    "interpretation": "This current source-retrieval overlay does not reapply selection or change the historical 15-study selection. Two reports (Sokkhey and Zeng) have no verifiable copy; 15 reports were assessed, the Imperatrice protocol was excluded, and 14 empirical reports have recovered text. Sokkhey remains in the original 15-study selection without MMAT appraisal because no verifiable full-text copy is available. Machine2019_007 remains the abstract-stage exclusion.",
+    "analysed_empirical_selection": 14
   },
   "record_id": "SELECTION-STATUS-2026-11-03",
   "review_date": "2026-11-03",
@@ -134,5 +135,14 @@
     0,
     4.5
   ],
-  "threshold_calibration": "No empirical calibration or comparison of cutoffs documenting why exactly 4.0 was originally selected was found in the protocol, scoring code and preserved records."
+  "threshold_calibration": "No empirical calibration or comparison of cutoffs documenting why exactly 4.0 was originally selected was found in the protocol, scoring code and preserved records.",
+  "post_defense_revision": {
+    "date": "2026-12-08",
+    "change": "Sokkhey (Multimodels2020_002) removed from the analysed selection",
+    "reason": "Committee review: a study without a verifiable full text was kept in the corpus. Zeng and Sokkhey were both not retrieved but were treated differently; both now stay outside the analysed set.",
+    "historical_selection": 15,
+    "analysed_selection": 14,
+    "selection_reapplied": false,
+    "study_codes_renumbered": "E01-E14 (former E11-E15 become E10-E14)"
+  }
 }

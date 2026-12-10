@@ -79,7 +79,7 @@ def test_followup_questions_cover_every_indeterminate_criterion_and_structural_h
         assert question["coverage_notes"]
     for question in questions:
         if question["study_id"] == "3":
-            assert question["coverage_status"] == "historical_copy_unavailable"
+            assert question["coverage_status"] == "document_not_recovered"  # post-defense 2026-12-08
         elif question["study_id"] == "6923":
             assert question["coverage_status"] == "document_not_recovered"
         elif question["study_id"] == "8":
@@ -172,8 +172,8 @@ def test_current_mmat_artifacts_use_exact_current_denominator() -> None:
         if row["study_id"] not in {"3", "9", "6921", "6923"}
     )
     historical_sokkhey = next(row for row in reassessment if row["study_id"] == "3")
-    assert historical_sokkhey["assessment_basis"] == "source_unavailable_not_appraised"
-    assert historical_sokkhey["assessment_status"] == "not_appraised_source_unavailable"
+    assert historical_sokkhey["assessment_basis"] == "pending_full_text_not_appraised"  # post-defense 2026-12-08
+    assert historical_sokkhey["assessment_status"] == "hold_source_verification"
     assert [historical_sokkhey[k] for k in ("s1", "s2", "q1", "q2", "q3", "q4", "q5")] == [""] * 7
     assert historical_sokkhey["criterion_evidence"] == ""
     assert historical_sokkhey["adjudication_status"] == "author_decision_2026-11-14"
@@ -223,23 +223,23 @@ def test_current_mmat_qa_explicitly_blocks_final_claim() -> None:
     assert report["historical_mmat_assessment_rows"] == 17
     assert report["primary_source_rows"] == 18
     assert report["synthesis_scope_rows"] == 18
-    assert report["empirical_evidence_rows"] == 15
+    assert report["empirical_evidence_rows"] == 14
     assert report["included_empirical_study_ids"] == list(CURRENT_EMPIRICAL_STUDY_IDS)
     assert report["mmat_unit_hold_ids"] == []
     assert report["mmat_unit_hold_rows"] == 0
     assert report["contextual_study_rows"] == 1
-    assert report["awaiting_full_text_rows"] == 1
+    assert report["awaiting_full_text_rows"] == 2
     assert report["contextual_protocol_rows"] == 1
     assert report["primary_text_reviewed_rows"] == 14
     assert report["source_or_period_hold_rows"] == 0
     assert report["source_or_period_hold_ids"] == []
     assert report["evidence_levels"]["primary_full_text_reviewed_externally"] == 14
     assert report["evidence_levels"]["historical_appraisal_source_unavailable"] == 0
-    assert report["record_evidence_levels"]["source_unavailable_not_appraised"] == 1
+    assert report["record_evidence_levels"]["source_unavailable_not_appraised"] == 0  # Sokkhey removed 2026-12-08
     assert report["evidence_levels"]["abstract_and_metadata_only"] == 0
     assert report["evidence_levels"]["metadata_only"] == 0
     assert report["evidence_levels"]["protocol_or_proposal_not_applicable"] == 1
-    assert report["record_evidence_levels"]["pending_full_text_not_appraised"] == 1
+    assert report["record_evidence_levels"]["pending_full_text_not_appraised"] == 2  # Sokkhey and Zeng
     assert report["record_evidence_levels"]["primary_full_text_reviewed_externally"] == 14
     assert report["record_evidence_levels"]["historical_appraisal_source_unavailable"] == 0
     assert report["record_evidence_levels"]["abstract_and_metadata_only"] == 0
@@ -249,7 +249,7 @@ def test_current_mmat_qa_explicitly_blocks_final_claim() -> None:
     assert report["blocking_reasons"]
     assert not any("source/year eligibility hold" in reason for reason in report["blocking_reasons"])
     joined_reasons = " ".join(report["blocking_reasons"])
-    assert "Studies E14 and E15" in joined_reasons
+    assert "Studies E13 and E14" in joined_reasons  # renumbered after Sokkhey removal
     assert "study E05 an adapted category-4 route" in joined_reasons
     assert "study E07 a category-3 route" in joined_reasons
     assert "Study E05 is one thesis/report" in joined_reasons
@@ -433,7 +433,7 @@ def test_current_mmat_html_cells_match_the_versioned_ledger() -> None:
     root = Path(__file__).resolve().parents[2]
     with (root / "research/data/study_codes_current.csv").open(encoding="utf-8-sig", newline="") as handle:
         code_by_id = {row["study_id"]: row["code"] for row in csv.DictReader(handle)}
-    uncoded_labels = {"9": "Uskov et al. (2019)", "6921": "Imperatrice et al. (2025)", "6923": "Zeng (2025)"}
+    uncoded_labels = {"3": "Sokkhey et al. (2020)", "9": "Uskov et al. (2019)", "6921": "Imperatrice et al. (2025)", "6923": "Zeng (2025)"}
 
     for study_id in rows:
         reader_id = code_by_id.get(study_id, uncoded_labels.get(study_id))
@@ -458,23 +458,23 @@ def test_current_mmat_html_cells_match_the_versioned_ledger() -> None:
         assert rows[study_id]["study_key"] not in meta.group(1)
 
     assert "uma apreciação preliminar separada dos componentes" in html.lower()
-    assert "14 fontes disponíveis nos 15 estudos" in html.lower()
+    assert "14 fontes disponíveis nos 14 estudos" in html.lower()
     assert "fichas com consulta histórica declarada" in html.lower()
     assert "não comprova leitura integral" in html.lower()
-    assert "não recebeu respostas MMAT" in html
+    assert "Sokkhey et al. (2020) e Zeng (2025) não foram recuperados e não receberam respostas MMAT" in html
     assert "perguntas de triagem do mmat 2018" in html.lower()
     assert "há perguntas de pesquisa claras?" in html.lower()
     assert "17 candidatos empíricos submetidos ao mmat" not in html.lower()
-    assert "15 estudos empíricos da seleção original" in html.lower()
+    assert "dos 14 estudos empíricos analisados, 14 têm respostas s1/s2" in html.lower()
     assert "14 têm respostas s1/s2" in html.lower()
     assert "14 têm apreciações por categoria conferidas pelo autor" in html.lower()
-    assert "sokkhey permanece sem apreciação mmat por falta de cópia verificável do texto completo" in html.lower()
+    assert "sokkhey (2020) integrava a seleção original e foi retirado após a defesa, em 08/12/2026, por falta de cópia verificável do texto completo" in html.lower()
     assert "98 respostas" not in html.lower()
     assert "95 mantidas" not in html.lower()
     assert "3 alteradas" not in html.lower()
 
     for reader_label, expected_text in {
-        "E15": ("120 participantes", "50/52", "não prova completude"),
+        "E14": ("120 participantes", "50/52", "não prova completude"),
         "E05": ("uma tese", "Frações são reutilizadas", "empírico computacional"),
     }.items():
         row = re.search(
@@ -550,7 +550,7 @@ def test_defense_material_summarizes_current_mmat_scope_and_counts() -> None:
     assert "s1 (14 y) e s2 (13 y; 1 ct)" in slides
     assert "nos três estudos de métodos mistos, respostas dos componentes qualitativo e quantitativo seguem identificadas como assistidas por ia." in slides
     assert "sem escore agregado" in slides
-    assert "sokkhey (e10) permanece na seleção original sem apreciação mmat" in slides
+    assert "sokkhey, sem cópia verificável, foi retirado após a defesa" in slides
 
 
 def test_newly_reviewed_primary_sources_have_traceable_provisional_appraisal() -> None:
@@ -712,12 +712,12 @@ def test_all_18_records_have_explicit_empirical_scope_and_text_status() -> None:
     by_id = {row["study_id"]: row for row in scope}
     assert len(by_id) == 18
     assert sum(row["empirical_mmat_applicability"] == "applicable" for row in scope) == 14
-    assert {study_id for study_id, row in by_id.items() if row["empirical_mmat_applicability"] == "not_applied_source_unavailable"} == {"3"}
+    assert {study_id for study_id, row in by_id.items() if row["empirical_mmat_applicability"] == "not_applied_source_unavailable"} == set()
     assert sum(row["empirical_mmat_applicability"] == "pending_unit_adjudication" for row in scope) == 0
     assert sum(row["empirical_mmat_applicability"] == "context_only" for row in scope) == 1
-    assert sum(row["empirical_mmat_applicability"] == "pending_full_text" for row in scope) == 1
+    assert sum(row["empirical_mmat_applicability"] == "pending_full_text" for row in scope) == 2
     assert sum(row["empirical_mmat_applicability"] == "not_applicable" for row in scope) == 1
-    assert {study_id for study_id, row in by_id.items() if row["empirical_mmat_applicability"] == "pending_full_text"} == {"6923"}
+    assert {study_id for study_id, row in by_id.items() if row["empirical_mmat_applicability"] == "pending_full_text"} == {"3", "6923"}
     assert {study_id for study_id, row in by_id.items() if row["empirical_mmat_applicability"] == "context_only"} == {
         "9"
     }
@@ -752,7 +752,7 @@ def test_current_mmat_table_contains_only_records_with_screening_responses() -> 
 
 def test_public_mmat_page_marks_operational_routes_without_certifying_designs():
     html = CURRENT_HTML.read_text(encoding='utf-8')
-    assert '15 estudos empíricos' in html
+    assert '14 estudos empíricos' in html
     assert 'Categoria 4 adaptada · modelagem computacional' in html
     assert 'Categoria 3 operacional · alocação desconhecida' in html
     assert 'Categoria 3 · quase-experimento com sorteio contraditório' in html

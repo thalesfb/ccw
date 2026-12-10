@@ -189,7 +189,7 @@ def render_blocks(root):
                      if record["record_status"] == "context_only" and record["full_text_available_locally"]]
     protocol_local = [record for record in records
                       if record["record_status"] == "protocol_context_only" and record["full_text_available_locally"]]
-    if (len(empirical_records) != retrieval["historical_empirical_selection"]
+    if (len(empirical_records) != retrieval["analysed_empirical_selection"]
             or len(empirical_local) != retrieval["recovered_empirical_reports"]
             or local != len(empirical_local) + len(context_local) + len(protocol_local)):
         raise ValueError("local PDFs do not reconcile with the current empirical, contextual and protocol records")
@@ -213,9 +213,9 @@ def render_blocks(root):
         f"O corte 4,0 permanece inalterado e o relato descreve o conjunto adotado nesta versão. A priorização histórica "
         f"encaminhou {counts['shortlisted']} registros à lista preliminar "
         f"({percentage(counts['shortlisted'], counts['prioritization'])}%), não a inclusões finais: "
-        f"{counts['included']} estudos empíricos mantidos na seleção original, dos quais "
-        f"{retrieval['recovered_empirical_reports']} têm relatório recuperado; Sokkhey permanece "
-        f"sem cópia verificável, como inclusão da seleção original. Houve "
+        f"{counts['included']} estudos empíricos analisados, todos com relatório recuperado "
+        f"({retrieval['recovered_empirical_reports']} relatórios); Sokkhey, sem cópia verificável, "
+        f"integrava a seleção original e foi retirado após a defesa. Houve "
         f"{counts['abstract_screening_excluded']} exclusão após resumo. Dos "
         f"{retrieval['reports_sought']} relatórios procurados, {retrieval['reports_not_retrieved']} não foram recuperados "
         f"({' e '.join(retrieval['not_retrieved_labels'])}); "
@@ -224,7 +224,7 @@ def render_blocks(root):
         f"Nas {qa['screening_rows']} avaliações MMAT dos estudos com texto recuperado, "
         f"S1 recebeu {screening_counts['s1']['Y']} Y e S2 recebeu {screening_counts['s2']['Y']} Y e "
         f"{screening_counts['s2']['CT']} CT; o autor conferiu essas respostas. "
-        f"Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. "
+        f"Sokkhey, sem cópia verificável do texto completo, foi retirado do conjunto analisado sem apreciação MMAT. "
         f"Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas "
         f"dos componentes qualitativo e quantitativo; elas permanecem identificadas como assistidas por IA. "
         f"Não há escore agregado."
@@ -238,7 +238,7 @@ def render_blocks(root):
         ("Relatórios procurados", retrieval["reports_sought"], f"{retrieval['reports_not_retrieved']} não recuperados: Sokkhey e Zeng"),
         ("Relatórios avaliados em texto completo", retrieval["reports_assessed_at_full_text"], f"{retrieval['full_text_exclusions']} protocolo excluído; 14 relatórios empíricos recuperados"),
         ("Relatórios empíricos recuperados", retrieval["recovered_empirical_reports"], "Os 14 relatórios com texto recuperado; protocolo excluído não incluído"),
-        ("Seleção original de estudos empíricos", retrieval["historical_empirical_selection"], "Inclui Sokkhey sem cópia verificável; seleção e corte 4,0 preservados"),
+        ("Estudos empíricos analisados", retrieval["analysed_empirical_selection"], "Os 14 relatórios recuperados; Sokkhey, sem cópia verificável, foi retirado após a defesa; corte 4,0 preservado"),
     ]
     flow = "| Etapa | Quantidade | Interpretação |\n| --- | --- | --- |\n" + "\n".join(
         f"| {label} | {number(value)} | {meaning} |" for label, value, meaning in flow_rows
@@ -247,9 +247,9 @@ def render_blocks(root):
     availability_date = day(matrix.get("availability_check_date", matrix["review_date"]))
     coverage_text = (
         f"Na conferência de {availability_date}, havia **{local} PDFs locais para {len(records)} registros candidatos**, identificados por hash. "
-        f"Esse total inclui os {len(empirical_local)} textos empíricos recuperados entre os {len(empirical_records)} estudos da seleção original, "
+        f"Esse total inclui os {len(empirical_local)} textos empíricos recuperados dos {len(empirical_records)} estudos analisados, "
         f"{len(context_local)} registro mantido apenas para contexto após a triagem do resumo e {len(protocol_local)} protocolo excluído na avaliação de texto integral. "
-        f"Sokkhey (2020), registro 3, permanece na seleção original sem cópia verificável; Zeng (2025), registro 6923, também não foi recuperado e está fora da seleção. "
+        f"Sokkhey (2020), registro 3, e Zeng (2025), registro 6923, não foram recuperados e estão fora do conjunto analisado; Sokkhey integrava a seleção original e foi retirado após a defesa. "
         f"Assim, os {local} PDFs locais não correspondem a {local} estudos incluídos nem alteram o fluxo PRISMA. "
         f"A disponibilidade não comprova que todos os elementos visuais e apêndices foram examinados integralmente. "
         f"O replay textual congelado de {day(replay['validation_date'])} abrange "

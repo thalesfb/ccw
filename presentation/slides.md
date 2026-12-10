@@ -183,7 +183,7 @@ class: content-slide tcc-objectives-slide
 # Quatro objetivos, quatro produtos
 
 <div class="tcc-objective-roadmap">
-  <div class="tcc-objective-step"><span>01</span><strong>Categorizar</strong><p>Técnicas e finalidades pedagógicas na literatura mapeada.</p><em>→ tipologia de finalidades dos 15 estudos</em></div>
+  <div class="tcc-objective-step"><span>01</span><strong>Categorizar</strong><p>Técnicas e finalidades pedagógicas na literatura mapeada.</p><em>→ tipologia de finalidades dos 14 estudos</em></div>
   <div class="tcc-objective-step"><span>02</span><strong>Identificar limites</strong><p>Codificação sistemática de limitações metodológicas e de relato; discussão dos eixos técnico, pedagógico e ético.</p><em>→ lacunas de relato pelo MMAT</em></div>
   <div class="tcc-objective-step"><span>03</span><strong>Formular a especificação</strong><p>Requisitos, critérios de dados e modelos e arquitetura de referência.</p><em>→ 26 grupos de requisitos e regra de modelo</em></div>
   <div class="tcc-objective-step"><span>04</span><strong>Propor o protocolo</strong><p>Avaliar viabilidade e coerência da especificação, com fundamentos, requisitos e condições de execução.</p><em>→ regra docente e conferência técnica</em></div>
@@ -194,7 +194,7 @@ class: content-slide tcc-objectives-slide
 <!--
 [0:40] MOSTRAR: Percorrer os quatro objetivos e associar cada um ao respectivo produto.
 
-FALA: O primeiro objetivo categorizou técnicas e finalidades nos 15 estudos. O segundo registrou limitações metodológicas e de relato, nas dimensões técnica, pedagógica e ética. O terceiro levou os achados à especificação: 26 grupos de requisitos, critérios para dados e modelos e uma arquitetura de referência. O quarto definiu como avaliar essa especificação. A aplicação dessa avaliação é futura.
+FALA: O primeiro objetivo categorizou técnicas e finalidades nos 14 estudos. O segundo registrou limitações metodológicas e de relato, nas dimensões técnica, pedagógica e ética. O terceiro levou os achados à especificação: 26 grupos de requisitos, critérios para dados e modelos e uma arquitetura de referência. O quarto definiu como avaliar essa especificação. A aplicação dessa avaliação é futura.
 -->
 
 ---
@@ -228,7 +228,7 @@ class: content-slide tcc-sources-slide
 
 <div class="slide-kicker">08 / FONTES</div>
 
-# Quatro bases de indexação complementares
+# Quatro bases gratuitas com API
 
 <div class="tcc-source-grid">
   <div><span class="tcc-source-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="8" cy="16" r="3"/><circle cx="24" cy="9" r="3"/><circle cx="24" cy="23" r="3"/><path d="m10.8 14.8 10.4-4.6m-10.4 7 10.4 4.6"/></svg></span><p><strong>Semantic Scholar</strong><br>Computação e métricas de influência.<small>1.931 registros</small></p></div>
@@ -253,7 +253,7 @@ class: image-slide tcc-prisma-slide
 <div class="slide-kicker">09 / FLUXO PRISMA</div>
 
 <h1>Fluxo PRISMA da seleção</h1>
-<p class="sr-only" id="prisma-flow-description">Fluxo: 11.904 registros identificados; 29 duplicatas removidas; 11.875 triados; 9.393 excluídos na triagem; 2.482 priorizados; 2.464 excluídos na priorização; 18 relatórios na lista; 1 excluído após resumo; 17 relatórios procurados; 2 não recuperados; 15 avaliados em texto completo; 1 protocolo excluído; 14 textos recuperados; 15 estudos na seleção original.</p>
+<p class="sr-only" id="prisma-flow-description">Fluxo: 11.904 registros identificados; 29 duplicatas removidas; 11.875 triados; 9.393 excluídos na triagem; 2.482 priorizados; 2.464 excluídos na priorização; 18 relatórios na lista; 1 excluído após resumo; 17 relatórios procurados; 2 não recuperados; 15 avaliados em texto completo; 1 protocolo excluído; 14 estudos incluídos e analisados, todos com texto recuperado.</p>
 
 <img src="/images/prisma_flow.png" alt="Fluxograma de seleção dos estudos da revisão" aria-describedby="prisma-flow-description" class="feature-image prisma-image tcc-prisma-image" />
 
@@ -270,21 +270,21 @@ class: content-slide tcc-retained-slide
 
 <div class="slide-kicker">10 / SELEÇÃO ORIGINAL</div>
 
-# 15 estudos na seleção; 14 textos recuperados
+# 14 estudos analisados, todos com texto recuperado
 
 <div class="tcc-retained-layout">
-  <div class="tcc-retained-number"><strong>15</strong><span>estudos na<br>seleção original</span><div class="tcc-retained-rule"></div><p>14 com texto recuperado</p></div>
+  <div class="tcc-retained-number"><strong>14</strong><span>estudos<br>analisados</span><div class="tcc-retained-rule"></div><p>todos com texto recuperado</p></div>
   <div class="tcc-retained-copy">
-    <div class="tcc-retained-strata" aria-label="Na seleção original, 14 textos recuperados e Sokkhey sem cópia verificável"><strong>14</strong><span>textos recuperados e conferidos</span><strong>1</strong><span>Sokkhey, sem cópia verificável</span></div>
-    <h2>Uma inclusão sem cópia verificável</h2>
-    <p>Sokkhey (E10) permanece na seleção original sem apreciação MMAT, por falta de cópia verificável; sua linha na síntese baseia-se no resumo publicado. Zeng não integra os 15 estudos e não recebeu apreciação.</p>
+    <div class="tcc-retained-strata" aria-label="14 textos recuperados; Sokkhey, sem cópia verificável, retirado após a defesa"><strong>14</strong><span>textos recuperados e conferidos</span><strong>1</strong><span>Sokkhey, retirado após a defesa</span></div>
+    <h2>Dois relatórios sem cópia verificável</h2>
+    <p>A seleção original reunia 15 estudos. Sokkhey, sem cópia verificável, foi retirado após a defesa, como Zeng, que já estava fora da seleção. Nenhum dos dois recebeu apreciação MMAT.</p>
   </div>
 </div>
 
 <!--
-[0:30] MOSTRAR: Apontar o total de 15 e a divisão entre 14 textos e um estudo sem cópia verificável.
+[0:30] MOSTRAR: Apontar os 14 estudos analisados e os dois relatórios sem cópia verificável.
 
-FALA: Dos 15 estudos da seleção original, 14 têm texto completo recuperado. Sokkhey permanece porque a seleção não foi refeita após a conferência. Sua linha na síntese usa só o resumo publicado, sem apreciação MMAT. Zeng também não foi recuperado, mas está fora dos 15. Por isso a categorização usa 15 estudos e o MMAT usa 14.
+FALA: A seleção original reunia 15 estudos. Após a defesa, Sokkhey, sem cópia verificável, foi retirado, como Zeng. Os 14 estudos analisados têm texto completo recuperado e apreciação MMAT.
 -->
 
 ---
@@ -294,29 +294,23 @@ class: content-slide tcc-score-slide
 
 <div class="slide-kicker">11 / CORTE DE RELEVÂNCIA</div>
 
-# O corte 4,0 é heurístico: havia elegíveis abaixo dele
+# Corte 4,0: escolha prática, sem calibração
 
 <div class="tcc-score-layout">
-  <div class="tcc-sensitivity" aria-label="Exploração abaixo do corte 4,0 em três estratos">
-    <div class="tcc-sensitivity-row"><span>3,75–3,95<small>censo</small></span><div class="tcc-sensitivity-bar"><i style="width: 28.9%"></i></div><b>13 de 45</b></div>
-    <div class="tcc-sensitivity-row"><span>3,50–3,74<small>seleção dirigida</small></span><div class="tcc-sensitivity-bar"><i style="width: 53.7%"></i></div><b>29 de 54</b></div>
-    <div class="tcc-sensitivity-row"><span>3,00–3,49<small>amostra estratificada</small></span><div class="tcc-sensitivity-bar"><i style="width: 16.7%"></i></div><b>5 de 30</b></div>
-    <p class="tcc-sensitivity-note">Registros classificados como elegíveis em cada estrato explorado.</p>
-  </div>
+  <div class="tcc-score-threshold">4,0</div>
   <div class="tcc-score-copy">
-    <div class="tcc-score-threshold">4,0</div>
-    <h2>Recorte, não censo da literatura.</h2>
-    <p>O corte priorizou a leitura e foi mantido. A exploração mostra que ele deixou estudos elegíveis de fora.</p>
-    <div class="tcc-guardrail"><span>!</span><strong>Limitação declarada, sem estimativa de perda</strong></div>
+    <h2>Um recorte para viabilizar a leitura.</h2>
+    <p>O autor adotou o valor para tornar viável a leitura em texto completo dentro do prazo e dos recursos do trabalho.</p>
+    <div class="tcc-guardrail"><span>!</span><strong>Escolha prática, sem calibração</strong></div>
   </div>
 </div>
 
-<div class="tcc-caption">Os estratos usam desenhos amostrais diferentes; as frações não se somam nem estimam a perda total. O escore não mede qualidade metodológica.</div>
+<div class="tcc-caption">Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis; os resultados representam os registros de maior escore, não todo o conjunto elegível.</div>
 
 <!--
-[0:45] MOSTRAR: Apontar o corte 4,0, comparar os três grupos e concluir pela limitação do recorte.
+[0:45] MOSTRAR: Apontar o corte 4,0 e explicar sua finalidade prática.
 
-FALA: O escore serviu para priorizar a leitura. Para examinar o corte 4,0, fiz três verificações abaixo dele: 13 elegíveis entre 45 na faixa mais próxima, por censo; 29 entre 54 na seguinte, por seleção dirigida; e cinco entre 30 numa amostra aleatória estratificada. Os denominadores vêm do levantamento original. Como os procedimentos diferem, não combino essas proporções. Elas mostram que havia elegíveis abaixo do corte e delimitam a cobertura da revisão.
+FALA: O corte 4,0 foi uma escolha prática do autor, sem calibração, para tornar viável a leitura em texto completo dentro do prazo e dos recursos do trabalho. Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis; os resultados representam os registros de maior escore, não todo o conjunto elegível.
 -->
 
 ---
@@ -344,7 +338,7 @@ class: content-slide tcc-mmat-slide
   </div>
 </div>
 
-<div class="tcc-mmat-result"><strong>Estado:</strong> nos 14 textos recuperados, o autor conferiu S1 (14 Y) e S2 (13 Y; 1 CT). Sokkhey (E10) permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. Nos três estudos de métodos mistos, respostas dos componentes qualitativo e quantitativo seguem identificadas como assistidas por IA. Q1–Q5 variam por categoria; sem escore agregado.</div>
+<div class="tcc-mmat-result"><strong>Estado:</strong> nos 14 textos recuperados, o autor conferiu S1 (14 Y) e S2 (13 Y; 1 CT). Sokkhey, sem cópia verificável, foi retirado após a defesa. Nos três estudos de métodos mistos, respostas dos componentes qualitativo e quantitativo seguem identificadas como assistidas por IA. Q1–Q5 variam por categoria; sem escore agregado.</div>
 
 <!--
 [0:40] MOSTRAR: Apontar S1, S2, a legenda e a faixa sobre a conferência do autor.
@@ -359,15 +353,15 @@ class: content-slide tcc-typology-slide
 
 <div class="slide-kicker">13 / RESULTADO — OE1</div>
 
-# Para que as técnicas são usadas nos 15 estudos
+# Para que as técnicas são usadas nos 14 estudos
 
 <div class="tcc-typology-layout">
-  <div class="tcc-typology-bars" aria-label="Finalidade principal dos 15 estudos">
-    <div class="tcc-typology-row"><span>Predição/classificação</span><div><i style="width: 100%"></i><b>8</b></div><small>árvores de decisão, Random Forest, SVM, redes neurais, regressão logística, Naive Bayes</small></div>
-    <div class="tcc-typology-row"><span>Personalização ou STI</span><div><i style="width: 37.5%"></i><b>3</b></div><small>grafos de conhecimento, redes profundas, aprendizagem por reforço</small></div>
-    <div class="tcc-typology-row"><span>Intervenção didática</span><div><i style="width: 25%"></i><b>2</b></div><small>animação com aprendizagem cooperativa; GeoGebra</small></div>
-    <div class="tcc-typology-row"><span>Modelagem cognitiva</span><div><i style="width: 12.5%"></i><b>1</b></div><small>agentes simulados de aprendizagem (Apprentice Learner)</small></div>
-    <div class="tcc-typology-row"><span>Integração curricular</span><div><i style="width: 12.5%"></i><b>1</b></div><small>análise de Fourier e PCA em contexto aplicado</small></div>
+  <div class="tcc-typology-bars" aria-label="Finalidade principal dos 14 estudos">
+    <div class="tcc-typology-row"><span>Predição/classificação</span><div><i style="width: 100%"></i><b>7</b></div><small>árvores de decisão, Random Forest, SVM, redes neurais, regressão logística, Naive Bayes</small></div>
+    <div class="tcc-typology-row"><span>Personalização ou STI</span><div><i style="width: 42.9%"></i><b>3</b></div><small>grafos de conhecimento, redes profundas, aprendizagem por reforço</small></div>
+    <div class="tcc-typology-row"><span>Intervenção didática</span><div><i style="width: 28.6%"></i><b>2</b></div><small>animação com aprendizagem cooperativa; GeoGebra</small></div>
+    <div class="tcc-typology-row"><span>Modelagem cognitiva</span><div><i style="width: 14.3%"></i><b>1</b></div><small>agentes simulados de aprendizagem (Apprentice Learner)</small></div>
+    <div class="tcc-typology-row"><span>Integração curricular</span><div><i style="width: 14.3%"></i><b>1</b></div><small>análise de Fourier e PCA em contexto aplicado</small></div>
   </div>
   <div class="tcc-typology-copy">
     <h2>Predição domina; a finalidade pedagógica aparece indiretamente.</h2>
@@ -381,7 +375,7 @@ class: content-slide tcc-typology-slide
 <!--
 [0:40] MOSTRAR: Começar pela categoria mais frequente e usar as demais barras para mostrar a variedade de usos.
 
-FALA: Predição ou classificação foi a categoria principal em oito dos 15 estudos; personalização ou tutoria, em três; intervenção didática, em dois; modelagem cognitiva e integração curricular, em um cada. A primeira descreve a tarefa computacional; as outras, finalidades de uso. Saber que um estudo usou um classificador diz pouco sobre seu papel em sala. Por isso a especificação exige declarar alvo e população.
+FALA: Predição ou classificação foi a categoria principal em sete dos 14 estudos; personalização ou tutoria, em três; intervenção didática, em dois; modelagem cognitiva e integração curricular, em um cada. A primeira descreve a tarefa computacional; as outras, finalidades de uso. Saber que um estudo usou um classificador diz pouco sobre seu papel em sala. Por isso a especificação exige declarar alvo e população.
 -->
 
 ---
@@ -449,7 +443,7 @@ class: content-slide tcc-synthesis-slide
 # O que a evidência permite especificar
 
 <div class="tcc-synthesis-layout">
-  <div class="tcc-synthesis-orbit" aria-label="Relação entre desempenho, proficiência e modelagem"><div class="tcc-orbit-ring ring-one"></div><div class="tcc-orbit-ring ring-two"></div><div class="tcc-orbit-ring ring-three"></div><strong>15</strong><span>estudos na<br>seleção original</span><i>evidências<br>relacionadas</i></div>
+  <div class="tcc-synthesis-orbit" aria-label="Relação entre desempenho, proficiência e modelagem"><div class="tcc-orbit-ring ring-one"></div><div class="tcc-orbit-ring ring-two"></div><div class="tcc-orbit-ring ring-three"></div><strong>14</strong><span>estudos<br>analisados</span><i>evidências<br>relacionadas</i></div>
   <div class="tcc-synthesis-copy">
     <h2>Condições de projeto, não ranking de modelos.</h2>
     <p>Os estudos classificam e predizem resultados matemáticos com populações, alvos e métricas diferentes. Categorias operacionais de desempenho não equivalem a níveis de proficiência validados.</p>
@@ -480,12 +474,12 @@ class: content-slide tcc-boundary-slide
   <div class="tcc-boundary-column boundary-no"><div class="tcc-boundary-mark">?</div><span>NÃO ENTREGA</span><h2>Evidência de eficácia</h2><p>Não compara modelos em dados reais, não valida um protótipo em escolas e não mede efeito sobre a aprendizagem.</p></div>
 </div>
 
-<div class="tcc-boundary-foot"><strong>Limitações:</strong> revisor único, com triagem e extração produzidas por IA e MMAT conferido pelo autor; 14 de 15 com texto recuperado; sensibilidade abaixo de 4,0 com 13/45, 29/54 e 5/30; sem aplicação com participantes.</div>
+<div class="tcc-boundary-foot"><strong>Limitações:</strong> revisor único; triagem em texto completo e extração feitas com IA, extração não conferida; MMAT conferido pelo autor; 14 estudos, todos com texto recuperado; sem aplicação com participantes.</div>
 
 <!--
 [0:30] MOSTRAR: Comparar as duas colunas e terminar com as limitações do rodapé.
 
-FALA: O produto é uma revisão com contagens auditáveis e uma especificação rastreável. Uma implementação exploratória verificou o fluxo técnico com dados sintéticos. A validação em escola e a avaliação de eficácia são trabalho futuro. Os limites são o revisor único, a triagem em texto completo e a extração com apoio de IA, elegíveis abaixo do corte e a especificação ainda não aplicada com participantes.
+FALA: O produto é uma revisão com contagens auditáveis e uma especificação rastreável. Uma implementação exploratória verificou o fluxo técnico com dados sintéticos. A validação em escola e a avaliação de eficácia são trabalho futuro. Os limites são o revisor único, a triagem em texto completo e a extração com apoio de IA e a especificação ainda não aplicada com participantes.
 -->
 
 ---
@@ -521,7 +515,7 @@ class: content-slide tcc-specification-slide
 # Da evidência aos requisitos: uma cadeia rastreável
 
 <div class="tcc-chain" aria-label="Cadeia de rastreabilidade da revisão à avaliação">
-  <div class="chain-node"><small>OE1 · OE2</small><strong>Revisão</strong><span>15 estudos</span></div><i>→</i>
+  <div class="chain-node"><small>OE1 · OE2</small><strong>Revisão</strong><span>14 estudos</span></div><i>→</i>
   <div class="chain-node chain-key"><small>OE3</small><strong>Requisitos</strong><span>26 grupos (R01–R26)</span></div><i>→</i>
   <div class="chain-node"><small>OE3</small><strong>Funções</strong><span>F01–F07</span></div><i>→</i>
   <div class="chain-node"><small>OE3</small><strong>Aceitação</strong><span>critérios e cenários</span></div><i>→</i>
@@ -530,13 +524,13 @@ class: content-slide tcc-specification-slide
 
 <div class="tcc-spec-layout">
   <div class="tcc-requirement-examples"><h2>Exemplo: proteção de dados</h2><p><strong>R04:</strong> finalidade, minimização e controle de acesso.</p><p><strong>Funções:</strong> F04 limita a consulta individual; F07 registra e exporta versões, decisões e saídas.</p><p><strong>Aceitação proposta:</strong> perfil autorizado, identificadores pseudonimizados e sem dados pessoais desnecessários.</p><small>Vínculos parciais; critérios ainda não testados.</small></div>
-  <div class="tcc-spec-delivery"><h2>Duas matrizes, duas leituras</h2><p>Os 15 estudos se relacionam a 18 grupos R; outra matriz cita diretamente seis estudos em sete grupos.</p><small>Esses vínculos motivam decisões de projeto; não demonstram validação empírica dos requisitos.</small></div>
+  <div class="tcc-spec-delivery"><h2>Duas matrizes, duas leituras</h2><p>Os 14 estudos se relacionam a 17 grupos R; outra matriz cita diretamente seis estudos em sete grupos.</p><small>Esses vínculos motivam decisões de projeto; não demonstram validação empírica dos requisitos.</small></div>
 </div>
 
 <!--
 [0:55] MOSTRAR: Ler a cadeia da esquerda para a direita. Explicar a diferença entre as duas matrizes e fechar com R04, F04 e F07.
 
-FALA: Este é o centro da contribuição. A cadeia liga a revisão a 26 grupos de requisitos, sete funções, critérios de aceitação e um protocolo. A matriz de origem cita diretamente seis estudos em sete grupos. A matriz por estudo relaciona os 15 trabalhos a 18 grupos, como decisões de projeto motivadas por eles. Outros requisitos vêm de teoria, normas ou engenharia. Por exemplo, na proteção de dados, F04 limita a consulta individual a perfis autorizados, e F07 exporta a saída com identificadores pseudonimizados e sem dados pessoais desnecessários. Assim a justificativa vira uma condição conferível.
+FALA: Este é o centro da contribuição. A cadeia liga a revisão a 26 grupos de requisitos, sete funções, critérios de aceitação e um protocolo. A matriz de origem cita diretamente seis estudos em sete grupos. A matriz por estudo relaciona os 14 trabalhos a 17 grupos, como decisões de projeto motivadas por eles. Outros requisitos vêm de teoria, normas ou engenharia. Por exemplo, na proteção de dados, F04 limita a consulta individual a perfis autorizados, e F07 exporta a saída com identificadores pseudonimizados e sem dados pessoais desnecessários. Assim a justificativa vira uma condição conferível.
 -->
 
 ---

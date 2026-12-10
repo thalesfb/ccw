@@ -16,9 +16,18 @@ def test_contribution_matrix_keeps_all_candidates_and_does_not_adjudicate_scope(
     scope = {row["study_id"]: row for row in load_current_synthesis_scope()}
 
     assert [int(row["study_id"]) for row in rows] == list(CURRENT_RECORD_IDS)
+    # Author declaration of 2026-12-07 (committee item 3.7): only what the author
+    # actually read may be recorded as read.
+    expected_reading = {
+        "3": "not_applicable_not_retrieved",
+        "6923": "not_applicable_not_retrieved",
+        "6921": "not_read_by_author",
+        "8": "partially_read_by_author",
+    }
+    assert matrix["human_reading_declaration"]["date"] == "2026-12-07"
     for row in rows:
         assert row["record_status"] == scope[row["study_id"]]["record_status"]
-        assert row["human_reading_status"] == "pending"
+        assert row["human_reading_status"] == expected_reading.get(row["study_id"], "read_by_author")
         assert row["multimodal_complete"] is False
         assert row["contribution"] and row["does_not_support"]
 
