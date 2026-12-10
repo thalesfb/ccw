@@ -39,6 +39,10 @@ CONSUMER_DIRS = {
     "tcc": Path("results/tcc/images"),
     "presentation": Path("presentation/public/images"),
 }
+CONSUMER_ASSET_NAMES = {
+    "tcc": tuple(name for name in ASSET_NAMES if name != "below_cutoff_exploration.png"),
+    "presentation": ASSET_NAMES,
+}
 MANIFEST_PATH = Path("research/exports/reports/derived_assets_manifest.json")
 
 
@@ -123,6 +127,8 @@ def _asset_entry(repo_root: Path, name: str) -> dict[str, object]:
     canonical_hash = _sha256(canonical) if canonical.is_file() else None
     copies = []
     for consumer, relative_dir in CONSUMER_DIRS.items():
+        if name not in CONSUMER_ASSET_NAMES[consumer]:
+            continue
         target = repo_root / relative_dir / name
         copies.append(
             {
@@ -166,6 +172,8 @@ def _asset_errors(repo_root: Path) -> list[str]:
 
         canonical_hash = _sha256(canonical)
         for consumer, relative_dir in CONSUMER_DIRS.items():
+            if name not in CONSUMER_ASSET_NAMES[consumer]:
+                continue
             target = repo_root / relative_dir / name
             if not target.is_file():
                 errors.append(f"missing {consumer} copy: {relative_dir / name}")
@@ -228,11 +236,16 @@ def sync_derived_assets(repo_root: Path | None = None) -> Path:
             + ", ".join(missing)
         )
 
-    for relative_dir in CONSUMER_DIRS.values():
+    for consumer, relative_dir in CONSUMER_DIRS.items():
         target_dir = root / relative_dir
         target_dir.mkdir(parents=True, exist_ok=True)
-        for name in ASSET_NAMES:
+        consumer_assets = CONSUMER_ASSET_NAMES[consumer]
+        for name in consumer_assets:
             shutil.copyfile(canonical_dir / name, target_dir / name)
+        for name in set(ASSET_NAMES) - set(consumer_assets):
+            obsolete_copy = target_dir / name
+            if obsolete_copy.is_file():
+                obsolete_copy.unlink()
 
     manifest_path = root / MANIFEST_PATH
     manifest_path.parent.mkdir(parents=True, exist_ok=True)

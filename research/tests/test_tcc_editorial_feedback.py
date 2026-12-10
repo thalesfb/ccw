@@ -64,8 +64,9 @@ class EditorialFeedbackTests(unittest.TestCase):
     def test_illustration_captions_precede_images(self):
         review = (TCC / "conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
         blocks = re.findall(r"\\begin\{(?:grafico|figure|fluxograma)\}.*?\\end\{(?:grafico|figure|fluxograma)\}", review, re.S)
-        self.assertEqual(len(blocks), 3)
-        self.assertIn(r"\label{fig:below-cutoff}", review)
+        self.assertEqual(len(blocks), 2)
+        self.assertNotIn(r"\label{fig:below-cutoff}", review)
+        self.assertNotIn("below_cutoff_exploration.png", review)
         self.assertIn(r"\begin{fluxograma}[H]", review)
         self.assertIn(r"\caption{Seleção dos estudos da revisão sistemática.}", review)
         self.assertNotIn(r"\label{fig:selection-funnel}", review)
@@ -342,7 +343,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("validação humana pendente", slides)
 
         ai_appendix = (ROOT / "results/tcc/postextuais/ferramentas-ia.tex").read_text(encoding="utf-8")
-        self.assertIn("A extração e a classificação dos registros da exploração abaixo do corte não foram conferidas pelo autor", ai_appendix)
+        self.assertNotIn("exploração abaixo do corte", ai_appendix)
         self.assertNotIn("respostas históricas de Sokkhey", ai_appendix)
         self.assertNotIn("OpenCode", ai_appendix)
         self.assertNotIn("98 respostas", ai_appendix)
@@ -457,7 +458,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn(r"A tese de \citeonline{Zeng2025_6923} não foi apreciada por falta do texto integral", review)
         self.assertIn(r"Os relatórios de \citeonline{Zeng2025_6923} e de \citeonline{Multimodels2020_002} não foram recuperados", conclusion)
         self.assertIn("sem estimativa de frequência", review)
-        self.assertIn("tampouco equivale à elegibilidade por texto completo", review)
+        self.assertIn("não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis", review)
         self.assertIn(r"\ref{sec:limitacoes-revisao}", method)
         self.assertIn("A coleta não é reprodutível", conclusion)
         self.assertIn("A análise é reprodutível", conclusion)
@@ -743,7 +744,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn("não há resultados de avaliação formal do risco de viés para cada estudo incluído", risk_of_bias)
         self.assertNotIn("A apreciação MMAT corresponde aos itens 11 e 18", normalized)
 
-    def test_missing_abstract_and_sensitivity_limits_are_reported(self):
+    def test_missing_abstract_and_cutoff_scope_limits_are_reported(self):
         results = (TCC / "conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
         conclusion = (TCC / "conteudo/conclusao.tex").read_text(encoding="utf-8")
         method = (TCC / "conteudo/metodologia.tex").read_text(encoding="utf-8")
@@ -763,22 +764,24 @@ class EditorialFeedbackTests(unittest.TestCase):
             self.assertIn("pouca informação para a triagem automatizada", text)
             self.assertIn("regra operacional do autor, sem calibração", text)
             self.assertNotIn("sem fundamento metodológico", text)
+        self.assertIn("dentro do prazo e dos recursos do trabalho", method)
         self.assertIn("4.094 registros sem resumo", conclusion)
         for detail in ("34,48", "43,59", "4.314"):
             self.assertNotIn(detail, conclusion)
-        self.assertIn("não conferida pelo autor, 47 registros", results)
-        self.assertIn("13 na faixa de 3,75 a 3,95", results)
-        self.assertIn("29 entre os 54", results)
-        self.assertIn("5 na amostra aleatória", results)
+        self.assertIn("Os registros abaixo do corte não foram avaliados quanto à elegibilidade", results)
+        self.assertIn("podem conter estudos elegíveis", results)
+        self.assertIn("os resultados representam os registros de maior escore, não todo o conjunto elegível", results)
+        self.assertNotIn("exploração abaixo do corte", method)
+        self.assertNotIn("exploração abaixo do corte", conclusion)
+        ai_appendix = (TCC / "postextuais/ferramentas-ia.tex").read_text(encoding="utf-8")
+        self.assertNotIn("exploração abaixo do corte", ai_appendix)
+        self.assertNotIn("129 registros", method)
         summary = (TCC / "pretextuais/resumo.tex").read_text(encoding="utf-8")
-        self.assertIn("13 de 45", summary)
-        self.assertIn("29 de 54", summary)
-        self.assertIn("5 de 30", summary)
-        self.assertIn("13 of 45", summary)
-        self.assertIn("29 of 54", summary)
-        self.assertIn("5 of 30", summary)
-        for count in ("13 de 45", "29 de 54", "5 de 30"):
-            self.assertNotIn(count, conclusion)
+        self.assertIn("o autor escolheu na prática o corte de relevância 4,0, sem calibração", summary)
+        self.assertIn("the author chose the 4.0 relevance cutoff in practice, without calibration", summary)
+        for count in ("13 de 45", "29 de 54", "5 de 30", "13 of 45", "29 of 54", "5 of 30", "47 registros", "13 a 356", "45, 157 e 473"):
+            self.assertNotIn(count, results)
+            self.assertNotIn(count, summary)
 
     def test_new_abbreviations_are_expanded_before_first_use(self):
         abstract = (TCC / "pretextuais/resumo.tex").read_text(encoding="utf-8")

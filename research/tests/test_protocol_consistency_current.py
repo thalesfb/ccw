@@ -332,7 +332,7 @@ def test_manuscript_reports_current_selection_without_promising_new_reading():
             assert not re.search(pattern, text, re.I), (path, pattern)
     assert "corte de relevância 4,0" in texts[0]
     assert "15 estudos" in texts[0]
-    assert "nem valida o corte por leitura humana de uma amostra" in texts[1]
+    assert "Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis" in texts[1]
     assert "14 estudos" in texts[0]
     assert "conferiu as respostas MMAT dos 14 estudos" in texts[0]
     methodology = (root / "results/tcc/conteudo/metodologia.tex").read_text(encoding="utf-8")

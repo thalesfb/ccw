@@ -294,29 +294,23 @@ class: content-slide tcc-score-slide
 
 <div class="slide-kicker">11 / CORTE DE RELEVÂNCIA</div>
 
-# O corte 4,0 é heurístico: havia elegíveis abaixo dele
+# Corte 4,0: escolha prática, sem calibração
 
 <div class="tcc-score-layout">
-  <div class="tcc-sensitivity" aria-label="Exploração abaixo do corte 4,0 em três estratos">
-    <div class="tcc-sensitivity-row"><span>3,75–3,95<small>censo</small></span><div class="tcc-sensitivity-bar"><i style="width: 28.9%"></i></div><b>13 de 45</b></div>
-    <div class="tcc-sensitivity-row"><span>3,50–3,74<small>seleção dirigida</small></span><div class="tcc-sensitivity-bar"><i style="width: 53.7%"></i></div><b>29 de 54</b></div>
-    <div class="tcc-sensitivity-row"><span>3,00–3,49<small>amostra estratificada</small></span><div class="tcc-sensitivity-bar"><i style="width: 16.7%"></i></div><b>5 de 30</b></div>
-    <p class="tcc-sensitivity-note">Registros classificados como elegíveis em cada estrato explorado.</p>
-  </div>
+  <div class="tcc-score-threshold">4,0</div>
   <div class="tcc-score-copy">
-    <div class="tcc-score-threshold">4,0</div>
-    <h2>Recorte, não censo da literatura.</h2>
-    <p>O corte priorizou a leitura e foi mantido. A exploração mostra que ele deixou estudos elegíveis de fora.</p>
-    <div class="tcc-guardrail"><span>!</span><strong>Limitação declarada, sem estimativa de perda</strong></div>
+    <h2>Um recorte para viabilizar a leitura.</h2>
+    <p>O autor adotou o valor para tornar viável a leitura em texto completo dentro do prazo e dos recursos do trabalho.</p>
+    <div class="tcc-guardrail"><span>!</span><strong>Escolha prática, sem calibração</strong></div>
   </div>
 </div>
 
-<div class="tcc-caption">Os estratos usam desenhos amostrais diferentes; as frações não se somam nem estimam a perda total. O escore não mede qualidade metodológica.</div>
+<div class="tcc-caption">Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis; os resultados representam os registros de maior escore, não todo o conjunto elegível.</div>
 
 <!--
-[0:45] MOSTRAR: Apontar o corte 4,0, comparar os três grupos e concluir pela limitação do recorte.
+[0:45] MOSTRAR: Apontar o corte 4,0 e explicar sua finalidade prática.
 
-FALA: O escore serviu para priorizar a leitura. Para examinar o corte 4,0, fiz três verificações abaixo dele: 13 elegíveis entre 45 na faixa mais próxima, por censo; 29 entre 54 na seguinte, por seleção dirigida; e cinco entre 30 numa amostra aleatória estratificada. Os denominadores vêm do levantamento original. Como os procedimentos diferem, não combino essas proporções. Elas mostram que havia elegíveis abaixo do corte e delimitam a cobertura da revisão.
+FALA: O corte 4,0 foi uma escolha prática do autor, sem calibração, para tornar viável a leitura em texto completo dentro do prazo e dos recursos do trabalho. Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis; os resultados representam os registros de maior escore, não todo o conjunto elegível.
 -->
 
 ---
@@ -480,12 +474,12 @@ class: content-slide tcc-boundary-slide
   <div class="tcc-boundary-column boundary-no"><div class="tcc-boundary-mark">?</div><span>NÃO ENTREGA</span><h2>Evidência de eficácia</h2><p>Não compara modelos em dados reais, não valida um protótipo em escolas e não mede efeito sobre a aprendizagem.</p></div>
 </div>
 
-<div class="tcc-boundary-foot"><strong>Limitações:</strong> revisor único; triagem em texto completo e extração feitas com IA, extração não conferida; MMAT conferido pelo autor; 14 estudos, todos com texto recuperado; abaixo de 4,0, 13/45, 29/54 e 5/30 elegíveis em classificação por IA não conferida; sem aplicação com participantes.</div>
+<div class="tcc-boundary-foot"><strong>Limitações:</strong> revisor único; triagem em texto completo e extração feitas com IA, extração não conferida; MMAT conferido pelo autor; 14 estudos, todos com texto recuperado; sem aplicação com participantes.</div>
 
 <!--
 [0:30] MOSTRAR: Comparar as duas colunas e terminar com as limitações do rodapé.
 
-FALA: O produto é uma revisão com contagens auditáveis e uma especificação rastreável. Uma implementação exploratória verificou o fluxo técnico com dados sintéticos. A validação em escola e a avaliação de eficácia são trabalho futuro. Os limites são o revisor único, a triagem em texto completo e a extração com apoio de IA, elegíveis abaixo do corte e a especificação ainda não aplicada com participantes.
+FALA: O produto é uma revisão com contagens auditáveis e uma especificação rastreável. Uma implementação exploratória verificou o fluxo técnico com dados sintéticos. A validação em escola e a avaliação de eficácia são trabalho futuro. Os limites são o revisor único, a triagem em texto completo e a extração com apoio de IA e a especificação ainda não aplicada com participantes.
 -->
 
 ---

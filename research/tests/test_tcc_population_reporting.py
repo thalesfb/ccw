@@ -22,7 +22,7 @@ def test_tcc_does_not_present_heuristic_prioritization_as_full_report_eligibilit
     results = (ROOT / "results/tcc/conteudo/resultadosesperados.tex").read_text(encoding="utf-8")
 
     assert r"\ref{sec:limitacoes-revisao}" in methodology
-    assert "A priorização por metadados e resumos tampouco equivale à elegibilidade por texto completo" in results
+    assert "Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis" in results
     assert "elaborada com referência ao PRISMA 2020" in results
     assert "a priorização não equivale a essa avaliação" in results
 
@@ -178,7 +178,7 @@ def test_tcc_and_decks_do_not_call_operational_prioritization_eligibility() -> N
     assert "priorização por relevância" in review
     assert "priorização operacional" not in results
     assert r"\ref{sec:limitacoes-revisao}" in methodology
-    assert "A priorização por metadados e resumos tampouco equivale à elegibilidade por texto completo" in review
+    assert "Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis" in review
     assert "9 tiveram texto primário revisado e 8 foram" not in slides
     assert "nove registros com texto primário revisado e oito" not in script
     assert "na elegibilidade; 2.468 excluídos na elegibilidade" not in script + slides

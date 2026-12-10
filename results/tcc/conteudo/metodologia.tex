@@ -101,7 +101,7 @@ Após a triagem, a priorização por relevância foi aplicada aos registros que 
 
 A função executada limita a soma ponderada ao intervalo nominal de 0 a 10 e arredonda o resultado a duas casas decimais. Nos dados preservados, os escores variaram de 0,0 a 4,5, sem renormalização. O valor 4,0 representa o ponto de corte da soma ponderada: registros com escore igual ou superior a 4,0 permaneceram candidatos à leitura, sujeitos aos demais critérios; os inferiores ao corte foram sinalizados como baixa relevância. O número não representa uma porcentagem de aderência, probabilidade de elegibilidade ou nota de qualidade.
 
-O limiar de 4,0 foi uma escolha prática do autor, sem calibração: apenas os registros com escore igual ou superior a esse valor seguiram para a avaliação de elegibilidade, o que tornou a análise viável. A exploração abaixo do corte, descrita na Seção~\ref{sec:limitacoes-revisao}, mostra que essa escolha deixou de fora registros elegíveis. A apreciação metodológica ocorreu separadamente pelo MMAT 2018, mas não correspondeu à avaliação formal de risco de viés por estudo.
+O limiar de 4,0 foi uma escolha prática do autor, sem calibração, adotada para tornar viável a leitura em texto completo dentro do prazo e dos recursos do trabalho; somente os registros com escore igual ou superior a esse valor seguiram para a avaliação de elegibilidade. A apreciação metodológica ocorreu separadamente pelo MMAT 2018, mas não correspondeu à avaliação formal de risco de viés por estudo.
 
 \subsection{Extração dos dados e síntese}
 \label{sec:extracao-sintese}
@@ -156,8 +156,6 @@ Exceções e correções da seleção & Oito adjudicações de registros com esc
 Corte de relevância 4,0 & Escolha do autor. & --- \\
 \hline
 Recuperação dos textos completos & Por código e por busca manual. & --- \\
-\hline
-Exploração abaixo do corte (129 registros) & Classificação feita com IA generativa. & Não conferida. \\
 \hline
 Elegibilidade em texto completo & Decisões propostas com apoio de IA generativa. & O autor leu os 14 estudos incluídos; da tese de \citeonline{Computational2017_008}, leu parte (38 de 108 páginas). Leu \citeonline{Machine2019_007}, excluído pelo resumo. Não leu o protocolo de \citeonline{Imperatrice2025_6921}, excluído nessa etapa. \\
 \hline

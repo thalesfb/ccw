@@ -21,7 +21,7 @@ A numeração inclui a capa e segue o endereço no Slidev. Cada bloco indica o q
 | 9 | Fontes — Quatro bases gratuitas com API | 0:20 | 4:55 |
 | 10 | Fluxo PRISMA — Fluxo PRISMA da seleção | 0:50 | 5:45 |
 | 11 | Seleção original — 14 estudos analisados, todos com texto recuperado | 0:30 | 6:15 |
-| 12 | Corte de relevância — O corte 4,0 é heurístico: havia elegíveis abaixo dele | 0:45 | 7:00 |
+| 12 | Corte de relevância — Escolha prática para viabilizar a leitura | 0:45 | 7:00 |
 | 13 | Qualidade metodológica — MMAT conferido: critério a critério, sem nota global | 0:40 | 7:40 |
 | 14 | Resultado — OE1 — Para que as técnicas são usadas nos 14 estudos | 0:40 | 8:20 |
 | 15 | Resultado — OE2 — O que falta nos relatos: a resposta mais comum é “não é possível concluir” | 0:45 | 9:05 |
@@ -101,11 +101,11 @@ A numeração inclui a capa e segue o endereço no Slidev. Cada bloco indica o q
 
 **Fala:** A seleção original reunia 15 estudos. Após a defesa, Sokkhey, sem cópia verificável, foi retirado, como Zeng. Os 14 estudos analisados têm texto completo recuperado e apreciação MMAT.
 
-## 12. Corte de relevância — O corte 4,0 é heurístico: havia elegíveis abaixo dele — 0:45
+## 12. Corte de relevância — Escolha prática para viabilizar a leitura — 0:45
 
-**Mostrar:** Apontar o corte 4,0, comparar os três grupos e concluir pela limitação do recorte.
+**Mostrar:** Apontar o corte 4,0 e explicar sua finalidade prática.
 
-**Fala:** O escore serviu para priorizar a leitura. Para examinar o corte 4,0, fiz três verificações abaixo dele: 13 elegíveis entre 45 na faixa mais próxima, por censo; 29 entre 54 na seguinte, por seleção dirigida; e cinco entre 30 numa amostra aleatória estratificada. Os denominadores vêm do levantamento original. Como os procedimentos diferem, não combino essas proporções. Elas mostram que havia elegíveis abaixo do corte e delimitam a cobertura da revisão.
+**Fala:** O corte 4,0 foi uma escolha prática do autor, sem calibração, para tornar viável a leitura em texto completo dentro do prazo e dos recursos do trabalho. Os registros abaixo do corte não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis; os resultados representam os registros de maior escore, não todo o conjunto elegível.
 
 ## 13. Qualidade metodológica — MMAT conferido: critério a critério, sem nota global — 0:40
 
@@ -141,7 +141,7 @@ A numeração inclui a capa e segue o endereço no Slidev. Cada bloco indica o q
 
 **Mostrar:** Comparar as duas colunas e terminar com as limitações do rodapé.
 
-**Fala:** O produto é uma revisão com contagens auditáveis e uma especificação rastreável. Uma implementação exploratória verificou o fluxo técnico com dados sintéticos. A validação em escola e a avaliação de eficácia são trabalho futuro. Os limites são o revisor único, a triagem em texto completo e a extração com apoio de IA, elegíveis abaixo do corte e a especificação ainda não aplicada com participantes.
+**Fala:** O produto é uma revisão com contagens auditáveis e uma especificação rastreável. Uma implementação exploratória verificou o fluxo técnico com dados sintéticos. A validação em escola e a avaliação de eficácia são trabalho futuro. Os limites são o revisor único, a triagem em texto completo e a extração com apoio de IA e a especificação ainda não aplicada com participantes.
 
 ## 19. Evidências e limites — Exemplos de limitações nos estudos consultados — 0:40
 
@@ -181,7 +181,7 @@ A numeração inclui a capa e segue o endereço no Slidev. Cada bloco indica o q
 
 ## Perguntas prováveis da banca
 
-- **Por que o corte 4,0 e não outro?** O corte priorizou a leitura e foi mantido. A exploração abaixo dele (13 de 45, 29 de 54 e 5 de 30) mostrou elegíveis de fora; isso é limitação declarada, sem estimativa de perda, e o recorte não é censo da literatura.
+- **Por que o corte 4,0 e não outro?** Foi uma escolha prática do autor, sem calibração, para tornar viável a leitura em texto completo dentro do prazo e dos recursos do trabalho. Os registros abaixo dele não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis; os resultados representam os registros de maior escore, não todo o conjunto elegível.
 - **Por que Sokkhey saiu?** Sem cópia verificável do texto completo, não havia como extrair dados nem aplicar o MMAT. Após a defesa, foi retirado, como Zeng; o conjunto analisado passou a 14 estudos, todos com texto recuperado.
 - **Qual foi o papel da IA?** A elegibilidade em texto completo, a extração de dados e as respostas MMAT foram feitas com IA generativa (quadro de etapas na metodologia e Apêndice E). O autor leu os 14 estudos, nem todos na íntegra, e conferiu as respostas MMAT critério a critério; a extração não foi conferida; nos três mistos, os componentes separados não foram conferidos e seguem identificados como assistidos por IA. A síntese depende da fidedignidade dessas etapas.
 - **Por que não há protótipo validado?** O escopo é documental. A implementação exploratória serviu só como verificação técnica do fluxo, com dados sintéticos. Validação em escola e avaliação de eficácia são trabalhos futuros.
