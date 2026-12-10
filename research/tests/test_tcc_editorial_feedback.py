@@ -344,6 +344,7 @@ class EditorialFeedbackTests(unittest.TestCase):
 
         ai_appendix = (ROOT / "results/tcc/postextuais/ferramentas-ia.tex").read_text(encoding="utf-8")
         self.assertNotIn("exploração abaixo do corte", ai_appendix)
+        self.assertIn("A extração dos dados não foi conferida pelo autor", ai_appendix)
         self.assertNotIn("respostas históricas de Sokkhey", ai_appendix)
         self.assertNotIn("OpenCode", ai_appendix)
         self.assertNotIn("98 respostas", ai_appendix)
