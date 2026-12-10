@@ -67,7 +67,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertEqual(len(blocks), 2)
         self.assertNotIn(r"\label{fig:below-cutoff}", review)
         self.assertNotIn("below_cutoff_exploration.png", review)
-        self.assertIn(r"\begin{fluxograma}[H]", review)
+        self.assertIn(r"\begin{fluxograma}[!htb]", review)
         self.assertIn(r"\caption{Seleção dos estudos da revisão sistemática.}", review)
         self.assertNotIn(r"\label{fig:selection-funnel}", review)
         for block in blocks:
@@ -349,7 +349,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("OpenCode", ai_appendix)
         self.assertNotIn("98 respostas", ai_appendix)
         self.assertNotIn("95 respostas", ai_appendix)
-        self.assertIn("O autor leu os 14 estudos incluídos, com leitura parcial de uma tese, e conferiu as respostas MMAT e as evidências localizadas", ai_appendix)
+        self.assertIn("O autor leu os 14 estudos incluídos, com leitura parcial de uma tese e de um artigo, e conferiu as respostas MMAT e as evidências localizadas", ai_appendix)
         self.assertNotIn(".github/prompts", ai_appendix)
 
     def test_study_specific_quantitative_claims_have_primary_source_locators(self):
