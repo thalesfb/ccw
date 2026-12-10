@@ -44,7 +44,7 @@ permanecem identificadas como assistidas por IA.
 ## Sequência da defesa (04/12/2026)
 
 A sequência atual parte do problema de pesquisa literal, apresenta método e
-fluxo PRISMA uma vez, distingue a seleção original da análise de sensibilidade
+fluxo PRISMA uma vez, distingue a seleção original do conjunto analisado
 e conduz pelos resultados OE1–OE4. A especificação é mostrada por uma cadeia
 R04 → F04/F07 → aceitação parcial, seguida da arquitetura com F01–F07 e de uma
 saída fictícia. Os slides mantêm os limites do manuscrito e não alegam validação

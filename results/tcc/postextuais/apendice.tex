@@ -69,7 +69,7 @@ A indicação \textit{Localizado} identifica uma passagem pertinente, mas não c
 \hline
 13e & Heterogeneidade & Não apresentado: não foi realizado método formal para investigar possíveis causas de heterogeneidade; diferenças entre populações, desenhos e métricas são discutidas qualitativamente. \\
 \hline
-13f & Sensibilidade & Não apresentado: não foi realizada análise de sensibilidade da síntese. A exploração do corte de seleção, discutida na Seção~\ref{sec:limitacoes-revisao}, tem finalidade distinta. \\
+13f & Sensibilidade & Não apresentado: não foi realizada análise de sensibilidade da síntese. \\
 \hline
 14 & Viés de relato & Não apresentado: não foi avaliado formalmente o risco de viés decorrente de resultados ausentes ou de relato seletivo. Cap.~\ref{cap:revisao}, Limitações e Contribuições da Revisão, também informa que não foi realizado teste de viés de publicação. \\
 \hline
@@ -79,7 +79,7 @@ A indicação \textit{Localizado} identifica uma passagem pertinente, mas não c
 \hline
 16b & Exclusões justificadas & Parcial: Quadro~\ref{qua:sintese-estudos-empiricos} identifica \citeonline{Imperatrice2025_6921}, excluído após avaliação do texto completo por ser protocolo sem resultados empíricos concluídos. Os relatórios não recuperados são uma situação distinta das exclusões após avaliação do texto completo. \\
 \hline
-17 & Características & Parcial: Quadro~\ref{qua:sintese-estudos-empiricos} identifica os 14 estudos analisados, todos com texto recuperado. \citeonline{Multimodels2020_002} e \citeonline{Zeng2025_6923}, sem cópia verificável, não integram o conjunto analisado. Amostra e delineamento não estão uniformemente detalhados, sobretudo quando a fonte não foi recuperada. \\
+17 & Características & Parcial: Quadro~\ref{qua:sintese-estudos-empiricos} identifica os 14 estudos analisados, todos com texto recuperado. \citeonline{Multimodels2020_002} e \citeonline{Zeng2025_6923}, sem cópia verificável, não integram o conjunto analisado. Amostra e delineamento não estão uniformemente detalhados. \\
 \hline
 18 & Risco de viés — resultados & Não apresentado: não há resultados de avaliação formal do risco de viés para cada estudo incluído. A apreciação metodológica com o MMAT 2018 não substitui essa avaliação. \\
 \hline
@@ -91,7 +91,7 @@ A indicação \textit{Localizado} identifica uma passagem pertinente, mas não c
 \hline
 20c & Heterogeneidade & Não apresentado: não foram apresentados resultados de investigação formal das causas de heterogeneidade. \\
 \hline
-20d & Sensibilidade & Não apresentado para a síntese: a Seção~\ref{sec:limitacoes-revisao} relata a exploração do corte de seleção, que não corresponde a uma análise de robustez dos resultados sintetizados. \\
+20d & Sensibilidade & Não apresentado: não foi realizada análise de robustez dos resultados sintetizados. \\
 \hline
 21 & Viés de relato & Não apresentado: não há resultados de avaliação formal do risco de viés decorrente de resultados ausentes ou de relato seletivo. \\
 \hline
@@ -109,7 +109,7 @@ A indicação \textit{Localizado} identifica uma passagem pertinente, mas não c
 \hline
 24b & Protocolo & Não apresentado: Cap.~\ref{cap:metodologia}, Seção~\ref{sec:protocolo-relato}, informa que não houve registro prospectivo. O trabalho não disponibiliza um protocolo autônomo e consolidado para consulta. \\
 \hline
-24c & Alterações & Parcial: Em relação ao planejamento inicial, Cap.~\ref{cap:metodologia}, Seção~\ref{sec:protocolo-relato}, informa mudanças de período, tipos documentais e organização das etapas. A Seção~\ref{sec:processo-selecao} esclarece que a exploração de sensibilidade não valida a escolha exata do corte 4,0 nem substitui sua validação por leitura humana de uma amostra. Não são apresentados, para cada alteração, o motivo e a etapa da revisão em que foi decidida. \\
+24c & Alterações & Parcial: Em relação ao planejamento inicial, Cap.~\ref{cap:metodologia}, Seção~\ref{sec:protocolo-relato}, informa mudanças de período, tipos documentais e organização das etapas. A Seção~\ref{sec:processo-selecao} esclarece que o corte 4,0 foi uma escolha prática do autor, sem calibração. Não são apresentados, para cada alteração, o motivo e a etapa da revisão em que foi decidida. \\
 \hline
 25 & Apoio & Localizado: Seção~\ref{sec:apoio-pesquisa}, Protocolo e Relato da Revisão Sistemática. A pesquisa foi desenvolvida no Instituto Federal Catarinense – Campus Videira, com recursos próprios, sem financiamento externo ou participação de financiador nas decisões da revisão. \\
 \hline
@@ -156,8 +156,6 @@ No componente qualitativo de \estudocite{Villegas2025_6916}, C2 (1.2) passou de 
 \section{Arquivos e reprodução}
 
 O arquivo \path{research/exports/reports/reproducibility_manifest.json} funciona como índice da origem dos dados analisados: registra a data de geração, os resumos criptográficos (\textit{hashes}) produzidos pelo algoritmo \textit{Secure Hash Algorithm} de 256 bits (SHA-256) dos arquivos exportados, a versão atual da avaliação MMAT, as fontes primárias consultadas e os comandos de reconstrução. Essa estrutura permite verificar a versão publicada sem distribuir o banco SQLite usado na coleta e torna explícita a diferença entre reproduzir o conjunto analisado e iniciar uma nova coleta nas APIs.
-
-A exploração do limiar está resumida em \path{research/data/selection_status_current.json}, com os desenhos de exame das faixas, as contagens originais e seus limites de interpretação. Esse registro público não altera o conjunto de estudos analisado.
 
 Os critérios documentais de seleção estão em \path{research/data/current_eligibility_protocol.csv}. As respostas MMAT estão em \path{research/data/mmat_reassessment_current.csv}; os componentes qualitativos e quantitativos, em \path{research/data/mmat_component_reassessment_current.csv}. Os arquivos \textit{JavaScript Object Notation} (JSON, notação de objetos JavaScript), CSV e BibTeX permitem conferir as versões publicadas.
 
