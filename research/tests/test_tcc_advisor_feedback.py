@@ -80,7 +80,7 @@ def test_current_deduplication_description_matches_identity_audit() -> None:
         "após padronização, ou o mesmo \\textit{Uniform Resource Locator} "
         "(URL, localizador uniforme de recursos)"
     ) in methodology
-    assert "Essa etapa removeu 27 duplicatas por DOI/URL" in methodology
+    assert "Essa etapa removeu 27 registros duplicados por DOI/URL" in methodology
     assert "232 excedentes em grupos repetidos" in methodology
     assert "sem evidência de identidade, os demais casos permanecem apenas como candidatos" in methodology
     review = _read(TCC_CONTENT / "resultadosesperados.tex")
