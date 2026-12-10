@@ -757,6 +757,12 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn("3.198 vieram do Crossref", results)
         for text in (results, conclusion):
             self.assertIn("sensibilidade", text)
+        for text in (method, results, conclusion):
+            self.assertIn("117", text)
+            self.assertIn("tinham até 10 palavras", text)
+            self.assertIn("pouca informação para a triagem automatizada", text)
+            self.assertIn("regra operacional do autor, sem calibração", text)
+            self.assertNotIn("sem fundamento metodológico", text)
         self.assertIn("4.094 registros sem resumo", conclusion)
         for detail in ("34,48", "43,59", "4.314"):
             self.assertNotIn(detail, conclusion)
