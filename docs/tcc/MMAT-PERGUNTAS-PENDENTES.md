@@ -48,7 +48,7 @@ A fonte 3 não foi revalidada nesta rodada; suas perguntas derivam dos registros
 
 - **pendência do registro · acesso ao texto** — É possível recuperar uma cópia legítima do texto integral para conferir os cinco julgamentos históricos indeterminados e os demais critérios?
   Fonte: PS-003; Data Collection and Preprocessing §4.1 pp. 222–223; Experimental Results §5 pp. 225–226. Encaminhamento previsto: biblioteca ou autores; encaminhamento humano pendente.
-  Cobertura: **Cópia histórica indisponível para revalidação**. A ficha mantém o julgamento histórico deste critério. Não há cópia verificável nem páginas examinadas nesta revisão para revalidá-lo. A consulta anterior declarada não comprova a extensão da leitura; falta de acesso não demonstra falha do relato. Registro público: `research/data/study_contribution_current.json#/records/2`.
+  Cobertura: **Documento não recuperado; sem MMAT**. Sem cópia verificável o estudo foi retirado do conjunto analisado após a defesa (08/12/2026) e não tem apreciação MMAT. Não há páginas examinadas nesta revisão. A consulta anterior declarada não comprova a extensão da leitura; falta de acesso não demonstra falha do relato. Registro público: `research/data/study_contribution_current.json#/records/2`.
 
 ## Estudo 4
 
@@ -310,4 +310,4 @@ A fonte 3 não foi revalidada nesta rodada; suas perguntas derivam dos registros
 
 - **pendência do registro · acesso ao texto** — Há versão integral legitimamente disponibilizada pelo autor ou pela biblioteca, considerando o embargo anteriormente registrado? Sem o texto não se aplicam os critérios.
   Fonte: PS-6923; Public repository abstract/metadata checked; primary dissertation text not retrieved. Encaminhamento previsto: biblioteca ou autor; encaminhamento humano pendente.
-  Cobertura: **Documento não recuperado; sem MMAT**. Relatório não recuperado no fluxo de seleção, fora dos 15 estudos. Nenhum critério MMAT foi aplicado; a pendência de acesso não é resposta CT. Registro público: `research/data/study_contribution_current.json#/records/17`.
+  Cobertura: **Documento não recuperado; sem MMAT**. Relatório não recuperado no fluxo de seleção e fora dos 14 estudos analisados. Nenhum critério MMAT foi aplicado; a pendência de acesso não é resposta CT. Registro público: `research/data/study_contribution_current.json#/records/17`.

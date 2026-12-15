@@ -168,7 +168,7 @@ A auditoria não declara todos os registros como perfeitos. Permanecem, de forma
    categoria; nesses 14, S1 recebeu Y em todos e S2 recebeu 13 Y e 1 CT.
    Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia
    verificável do texto completo. Nos estudos de métodos mistos, as respostas
-   dos componentes qualitativo e quantitativo não foram conferidas separadamente.
+   dos componentes qualitativo e quantitativo também foram conferidas pelo autor.
    A tabela histórica de 17 estudos não representa a avaliação atual.
 
 Essas pendências não autorizam remover os estudos da revisão nem reescrever resultados. Elas limitam o uso bibliográfico correspondente e devem ser reavaliadas quando o texto ou o pipeline dependerem delas.

@@ -23,6 +23,8 @@ def test_review_section_uses_semantic_float_types_and_labels() -> None:
     assert review.count("\\begin{figure}") == 0
     assert review.count("\\begin{fluxograma}") == 1
     assert review.count("\\begin{grafico}") == 1
+    assert "\\label{fig:below-cutoff}" not in review
+    assert "below_cutoff_exploration.png" not in review
     assert review.count("\\begin{table}") == 1
     assert "\\label{qua:sintese-estudos-empiricos}" in review
     assert "Tabela~\\ref{tab:sintese-estudos-empiricos}" not in review

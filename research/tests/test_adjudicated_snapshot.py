@@ -51,8 +51,8 @@ def test_current_scope_has_reconciled_prisma_stages_and_empirical_core() -> None
     assert replayed["selection_stage"].value_counts().to_dict() == {
         "screening": 9393,
         "prioritization": 2464,
-        "included": 15,
-        "not_retrieved": 1,
+        "included": 14,
+        "not_retrieved": 2,
         "eligibility": 1,
         "abstract_screening": 1,
     }
@@ -61,7 +61,7 @@ def test_current_scope_has_reconciled_prisma_stages_and_empirical_core() -> None
         .astype(int)
         .tolist()
     )
-    assert included_ids == [1, 2, 3, 4, 5, 6, 7, 8, 10, 14, 6915, 6916, 6917, 6919, 6920]
+    assert included_ids == [1, 2, 4, 5, 6, 7, 8, 10, 14, 6915, 6916, 6917, 6919, 6920]  # 3 (Sokkhey) removed 2026-12-08
     assert replayed.loc[replayed["id"] == 9, "selection_stage"].item() == "abstract_screening"
     row_6919 = replayed.loc[replayed["id"] == 6919].iloc[0]
     assert row_6919["selection_stage"] == "included"
@@ -115,7 +115,7 @@ def test_confirmed_record_corrections_preserve_duplicate_provenance_and_years() 
     assert prisma["prioritization"] == 2482
     assert prisma["prioritization_excluded"] == 2464
     assert prisma["shortlisted"] == 18
-    assert prisma["included"] == 15
+    assert prisma["included"] == 14
     assert prisma["deduplication_audit"]["deterministic_identity_duplicate_rows"] == 27
     assert prisma["deduplication_audit"]["adjudicated_same_report_duplicate_rows"] == 2
 

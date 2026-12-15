@@ -9,7 +9,7 @@
     {
       "claim_id": "C-RSL-01",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "Os autores descrevem uma divisão de 70\\% para treinamento e 30\\% para teste e reportam 75\\% de acurácia de teste para a combinação da técnica SMOTE (\\textit{Synthetic Minority Oversampling Technique}) e do algoritmo RUSBoost (\\textit{Random Under-Sampling Boost}).",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -34,14 +34,14 @@
         7
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The reported holdout accuracy is not an intervention effect or proficiency scale."
     },
     {
       "claim_id": "C-RSL-02",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "Na mesma comparação, a revocação da classe de baixo desempenho é de 43\\%.",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -61,14 +61,14 @@
         7
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "Class-specific recall limits interpretation of the favorable aggregate accuracy."
     },
     {
       "claim_id": "C-RSL-03",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "o alvo da modelagem foi o tamanho de efeito de uma intervenção, não a proficiência individual.",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -98,14 +98,14 @@
         32
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The school comparison is a distinct component and does not turn the regression target into individual proficiency."
     },
     {
       "claim_id": "C-RSL-04",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "os resultados apresentam, na subanálise de programação, progresso até a oitava semana para estudantes com alta interação.",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -128,14 +128,14 @@
         22
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The week-eight result is specific to a high-interaction programming subgroup and must not be attributed to the mathematics component or treated as the overall intervention duration."
     },
     {
       "claim_id": "C-RSL-05",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "Na Tabela~3 (página física 15), os autores reportam diferença estatisticamente significativa entre os grupos já no pré-teste ($U=6714$, $Z=4{,}839$, $p<0{,}001$, tamanho de efeito=0{,}346)",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -154,14 +154,14 @@
         15
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "A significant pretest imbalance and the combined animation-plus-Jigsaw intervention prevent attribution of posttest differences to animation alone."
     },
     {
       "claim_id": "C-RSL-06",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "oito itens da escala de mentalidade matemática utilizados para formar as categorias também permanecem entre os preditores selecionados.",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -186,14 +186,14 @@
         8
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The predictors overlap with the instruments used to construct labels; independent diagnostic validity is not established by classification accuracy."
     },
     {
       "claim_id": "C-RSL-07",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "Nas tarefas de frações, compara simulações com registros de tutoria previamente coletados no DataShop para 79 estudantes e prevê qualitativamente efeitos de sequenciamentos instrucionais, não escores absolutos de desempenho no tutor ou em pós-teste.",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -214,14 +214,14 @@
         64
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The thesis reuses prior DataShop records and predicts qualitative effects; it does not establish absolute performance scores, learning gains, or efficacy of this TCC prototype."
     },
     {
       "claim_id": "C-RSL-08",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "a análise utiliza 4.568 passos nos quais os estudantes executaram as próprias ações. A nota 5 esclarece que o subconjunto inclui os passos de estratégia em que o estudante escolhe a transformação; ficam fora somente os passos em que o tutor executa os cálculos",
       "claim_type": "empirical_result",
       "citation_keys": [
@@ -240,14 +240,14 @@
         72
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The 4,568 steps are a selected subset of the 10,052-step record; note 5 includes student-selected strategy steps and excludes calculations executed by the tutor. This is not a separate prospective intervention."
     },
     {
       "claim_id": "C-RSL-09",
       "tcc_file": "results/tcc/conteudo/resultadosesperados.tex",
-      "manuscript_sha256": "b3c5dbd8c5ec05578f160613bd855e74c2bb090de3fafb9ec05ee327ada0b9b2",
+      "manuscript_sha256": "6e5b1421963f4026028c3c019918d36a63f42f9b85de97f1b9f61fab9d2c287e",
       "claim_text": "Desempenho em matemática on-line.\\newline Finalidade: Predição",
       "claim_type": "study_characterization",
       "citation_keys": [
@@ -266,7 +266,7 @@
         1
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "This documents the model and task as reported by the article; it does not establish learning gains, causal efficacy, or generalization beyond the ASSISTments dataset."
     }

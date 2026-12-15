@@ -14,13 +14,13 @@ def test_typology_covers_each_included_study_once():
     with (ROOT / "research/data/current_synthesis_scope.csv").open(encoding="utf-8", newline="") as handle:
         included = {row["study_key"] for row in csv.DictReader(handle)
                     if row["record_status"] == "included_empirical_core"}
-    assert len(rows) == 15
+    assert len(rows) == 14
     assert {row["study_key"] for row in rows} == included
     assert len({row["study_key"] for row in rows}) == len(rows)
-    assert sum(Counter(row["purpose"] for row in rows).values()) == 15
+    assert sum(Counter(row["purpose"] for row in rows).values()) == 14
     assert all(row["source"] and row["validation"] and row["sample"] for row in rows)
     assert Counter(row["purpose"] for row in rows) == {
-        "Predição/classificação": 8, "Personalização/STI": 3,
+        "Predição/classificação": 7, "Personalização/STI": 3,
         "Intervenção didática": 2, "Modelagem cognitiva": 1, "Integração curricular": 1,
     }
 
@@ -60,12 +60,12 @@ def test_component_counts_do_not_add_studies_to_the_corpus():
             assert counts == dict(Counter(row[criterion] for row in selected))
 
 
-def test_study_requirement_matrix_covers_the_same_fifteen_studies():
+def test_study_requirement_matrix_covers_the_same_fourteen_studies():
     import re
 
     matrix = (ROOT / "results/tcc/conteudo/estudos-requisitos.tex").read_text(encoding="utf-8")
     keys = re.findall(r"\\estudocite\{([^}]+)\}", matrix)
-    assert len(keys) == len(set(keys)) == 15
+    assert len(keys) == len(set(keys)) == 14
     assert set(keys) == {row["study_key"] for row in study_rows(ROOT)}
-    missing_source_row = next(line for line in matrix.splitlines() if "Multimodels2020_002" in line)
-    assert "nenhum requisito técnico específico é derivado" in missing_source_row
+    # Post-defense decision (2026-12-08): the unretrieved Sokkhey row left the matrix.
+    assert "Multimodels2020_002" not in matrix

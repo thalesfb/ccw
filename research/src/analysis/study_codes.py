@@ -19,16 +19,16 @@ def _read_csv(path: Path) -> list[dict[str, str]]:
 
 
 def load_study_codes(root: Path = ROOT) -> list[dict[str, str]]:
-    """Validate that the code registry covers exactly the 15 historical inclusions."""
+    """Validate that the code registry covers exactly the 14 analysed studies."""
 
     codes = _read_csv(root / "research/data/study_codes_current.csv")
     scope = [
         row for row in _read_csv(root / "research/data/current_synthesis_scope.csv")
         if row["synthesis_role"] == "empirical_evidence"
     ]
-    expected_codes = [f"E{index:02d}" for index in range(1, 16)]
+    expected_codes = [f"E{index:02d}" for index in range(1, 15)]
     if [row.get("code") for row in codes] != expected_codes:
-        raise ValueError("Study codes must be consecutive E01–E15 in reference order")
+        raise ValueError("Study codes must be consecutive E01–E14 in reference order")
     if len({row.get("study_key") for row in codes}) != len(codes):
         raise ValueError("Study code registry contains duplicate study keys")
     if len({row.get("study_id") for row in codes}) != len(codes):
@@ -83,7 +83,7 @@ def main() -> int:
     else:
         OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
         OUTPUT_PATH.write_text(expected, encoding="utf-8", newline="\n")
-    print("Study code registry is current (15 studies, E01–E15).")
+    print("Study code registry is current (14 studies, E01–E14).")
     return 0
 
 

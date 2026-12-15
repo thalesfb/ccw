@@ -1,11 +1,11 @@
-# Ensino Personalizado de Matemática: revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente
+# Técnicas computacionais no ensino de matemática: revisão sistemática e especificação de um protótipo de apoio à interpretação docente
 
 **Trabalho de Conclusão de Curso - Ciência da Computação - IFC Videira**
 
 <!-- ccw-sync:start snapshot -->
 Corte da busca: 31/08/2026; adjudicação inicial: 03/09/2026; reconciliação do escopo: 20/10/2026; reconciliação de identidade e ano: 31/10/2026; cobertura documental registrada: 20/10/2026; PDFs locais conferidos por hash: 29/10/2026.
 
-O snapshot registra 11.904 registros identificados e 29 duplicatas removidas: 27 por identidade DOI/URL e 2 relatórios confirmados manualmente como repetidos. Foram 11.875 registros únicos na triagem, dos quais 9.393 foram excluídos (79,10%). 2.482 avançaram à priorização histórica (20,90% da triagem); 2.464 não avançaram sob a regra histórica (99,27%). O corte 4,0 permanece inalterado e o relato descreve o conjunto adotado nesta versão. A priorização histórica encaminhou 18 registros à lista preliminar (0,73%), não a inclusões finais: 15 estudos empíricos mantidos na seleção original, dos quais 14 têm relatório recuperado; Sokkhey permanece sem cópia verificável, como inclusão da seleção original. Houve 1 exclusão após resumo. Dos 17 relatórios procurados, 2 não foram recuperados (Sokkhey (2020) e Zeng (2025)); 15 foram avaliados em texto completo, incluindo 1 protocolo excluído. Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT; o autor conferiu essas respostas. Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas dos componentes qualitativo e quantitativo; elas permanecem identificadas como assistidas por IA. Não há escore agregado.
+O snapshot registra 11.904 registros identificados e 29 duplicatas removidas: 27 por identidade DOI/URL e 2 relatórios confirmados manualmente como repetidos. Foram 11.875 registros únicos na triagem, dos quais 9.393 foram excluídos (79,10%). 2.482 avançaram à priorização histórica (20,90% da triagem); 2.464 não avançaram sob a regra histórica (99,27%). O corte 4,0 permanece inalterado e o relato descreve o conjunto adotado nesta versão. A priorização histórica encaminhou 18 registros à lista preliminar (0,73%), não a inclusões finais: 14 estudos empíricos analisados, todos com relatório recuperado (14 relatórios); Sokkhey, sem cópia verificável, integrava a seleção original e foi retirado após a defesa. Houve 1 exclusão após resumo. Dos 17 relatórios procurados, 2 não foram recuperados (Sokkhey (2020) e Zeng (2025)); 15 foram avaliados em texto completo, incluindo 1 protocolo excluído. Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT; o autor conferiu essas respostas. Sokkhey, sem cópia verificável do texto completo, foi retirado do conjunto analisado sem apreciação MMAT. Nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo. Não há escore agregado.
 <!-- ccw-sync:end snapshot -->
 
 Período coberto pela busca: publicações de 2015 a 2026, com 2026 parcial até a data de corte (31/08/2026).
@@ -24,11 +24,12 @@ a validação educacional do protótipo não foram realizadas nesta versão.
 
 > O texto do [TCC](results/tcc/main.tex) é a fonte de verdade do relato científico;
 > os artefatos versionados sustentam suas contagens e sua rastreabilidade. O
-> estado atual distingue 15 estudos na seleção original, dos quais 14 têm seus
-> textos recuperados. Sokkhey permanece sem cópia verificável; Zeng não integra
-> a seleção. A atualização das fontes não altera retroativamente o fluxo histórico.
+> seleção original sob o corte 4,0 reunia 15 estudos; após a defesa, Sokkhey,
+> sem cópia verificável, foi retirado, e os 14 com texto recuperado compõem o
+> conjunto analisado. Zeng também não foi recuperado. A atualização das fontes
+> não altera retroativamente o fluxo histórico.
 
-![Visão geral do TCC: 15 estudos na seleção original, 14 textos recuperados, Sokkhey sem apreciação MMAT, duas fontes não recuperadas e especificação conceitual](results/tcc/images/project_overview_2026-11-17.png)
+![Visão geral do TCC após a defesa: 15 estudos na seleção original, Sokkhey retirado, 14 estudos analisados, duas fontes não recuperadas e especificação conceitual](results/tcc/images/project_overview_2026-12-15.png)
 
 ![Fluxo PRISMA do snapshot adjudicado](research/exports/visualizations/prisma_flow.png)
 
@@ -51,7 +52,7 @@ adicionais nem certificações automáticas de validade científica.
 <!-- ccw-sync:start goals -->
 ### Objetivo geral
 
-Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica. Neste trabalho, o apoio à interpretação docente delimita-se à apresentação, ao professor, de indicadores pontuais de evidência e de incerteza produzidos pelo protótipo a partir de tarefas específicas, incluindo a média das probabilidades previstas, sem intervalo próprio, e a taxa de acertos observada com intervalo de Wilson, por estudante e habilidade. Esse apoio não abrange o acompanhamento longitudinal de trajetórias de aprendizagem nem dispensa o julgamento pedagógico do professor.
+Propor uma especificação técnica e pedagógica de protótipo para apoiar a interpretação docente da aprendizagem matemática, fundamentada no mapeamento e na análise da literatura científica.
 
 ### Objetivos específicos
 
@@ -233,7 +234,7 @@ python -m pytest research/tests/test_defense_consistency.py -q
 | Relatórios procurados | 17 | 2 não recuperados: Sokkhey e Zeng |
 | Relatórios avaliados em texto completo | 15 | 1 protocolo excluído; 14 relatórios empíricos recuperados |
 | Relatórios empíricos recuperados | 14 | Os 14 relatórios com texto recuperado; protocolo excluído não incluído |
-| Seleção original de estudos empíricos | 15 | Inclui Sokkhey sem cópia verificável; seleção e corte 4,0 preservados |
+| Estudos empíricos analisados | 14 | Os 14 relatórios recuperados; Sokkhey, sem cópia verificável, foi retirado após a defesa; corte 4,0 preservado |
 <!-- ccw-sync:end flow -->
 
 Os sete overrides manuais e a correção temporal do ID 6918 estão registrados
@@ -263,8 +264,8 @@ preservado) e não descrevem a seleção vigente. A comparação entre as duas
 populações está em
 [`docs/RECONCILIACAO-BASELINE-2026-08-31.md`](docs/RECONCILIACAO-BASELINE-2026-08-31.md).
 
-**Síntese vigente (15 estudos da seleção original)**: as técnicas foram
-organizadas em cinco finalidades: predição/classificação (8),
+**Síntese vigente (14 estudos analisados)**: as técnicas foram
+organizadas em cinco finalidades: predição/classificação (7),
 personalização ou sistemas tutores inteligentes (3), intervenção didática
 (2), modelagem cognitiva (1) e integração curricular (1). As frequências
 descrevem a seleção, não eficácia nem predominância na literatura. O
@@ -289,10 +290,8 @@ métricas próprias de eficácia, usabilidade ou aceitação.
 
 O protocolo, o snapshot, a disposição dos candidatos e as visualizações estão
 versionados. O autor conferiu as respostas MMAT dos 14 estudos com texto
-recuperado. Sokkhey (2020) permanece sem cópia verificável na seleção original;
-Zeng (2025) também não foi recuperado e está fora dos 15. Nos três estudos de
-métodos mistos, o autor não conferiu separadamente as respostas dos componentes
-qualitativo e quantitativo; elas permanecem identificadas como assistidas por IA.
+recuperado. Sokkhey (2020), sem cópia verificável, foi retirado após a defesa;
+Zeng (2025) também não foi recuperado. Nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo.
 Trabalhos
 futuros e eventual aplicação do protocolo devem ser relatados separadamente,
 sem antecipá-los como resultados.
@@ -314,14 +313,11 @@ são distribuídos sob a licença CC BY 4.0 ([`LICENSE-CONTENT.md`](LICENSE-CONT
 
 ## Uso de IA
 
-A seleção e a apreciação MMAT foram conduzidas pelo autor, como revisor único,
-com apoio do fluxo automatizado e de ferramentas de IA generativa. A triagem dos textos
-integrais e a extração também foram conduzidas pelo autor com esse apoio. O autor
-conferiu as respostas MMAT dos 14 estudos com texto recuperado; Sokkhey permanece
-na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. Nos três
-estudos de métodos mistos, o autor não conferiu separadamente as respostas dos
-componentes qualitativo e quantitativo; elas permanecem identificadas como
-assistidas por IA.
+A seleção e a apreciação MMAT contaram com um único revisor, o autor, com apoio do
+fluxo automatizado e de ferramentas de IA generativa. A triagem dos textos
+integrais e a extração foram feitas com IA generativa e conferidas pelo autor nos
+textos. O autor conferiu as respostas MMAT dos 14 estudos com texto recuperado;
+Sokkhey, sem cópia verificável do texto completo, foi retirado após a defesa. Nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo.
 O apêndice de ferramentas de IA do TCC
 (`results/tcc/postextuais/ferramentas-ia.tex`) descreve as ferramentas e os
 limites de atribuição por etapa.

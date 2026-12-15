@@ -86,7 +86,7 @@ def test_reviewed_claims_preserve_manuscript_context_and_source_locators():
         assert set(claim['source_hashes'].values()) == {source['sha256']}
         assert all(1 <= page <= source['page_count'] for page in claim['physical_pages'])
         assert claim['counterevidence_checked'] and claim['support_boundary']
-        assert claim['human_adjudication'] == 'pending'
+        assert claim['human_adjudication'] == 'confirmed_by_author'
 
     nyantah_claim = next(claim for claim in ledger['claims'] if claim['source_id'] == 'PS-014')
     assert nyantah_claim['evidence_locator'] == (
@@ -108,7 +108,7 @@ def test_maclellan_synthesis_is_bound_to_both_primary_analyses():
     assert len(claims) == 2
     assert {tuple(claim['physical_pages']) for claim in claims} == {(60, 64), (72,)}
     assert all(claim['support_status'] == 'SUPPORTED' for claim in claims)
-    assert all(claim['human_adjudication'] == 'pending' for claim in claims)
+    assert all(claim['human_adjudication'] == 'confirmed_by_author' for claim in claims)
 
 
 def test_ozseven_prediction_characterization_is_bound_to_the_matching_primary_pdf():
@@ -125,7 +125,7 @@ def test_ozseven_prediction_characterization_is_bound_to_the_matching_primary_pd
         'This documents the model and task as reported by the article; it does not establish '
         'learning gains, causal efficacy, or generalization beyond the ASSISTments dataset.'
     )
-    assert claim['human_adjudication'] == 'pending'
+    assert claim['human_adjudication'] == 'confirmed_by_author'
 
 
 def test_small_retrieval_evaluation_is_not_a_quality_score():

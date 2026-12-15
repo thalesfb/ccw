@@ -620,7 +620,7 @@ def _versioned_snapshot(root: Path) -> dict[str, Any]:
                 f"{_counted(current_source_retrieval['reports_assessed_at_full_text'], 'report assessed', 'reports assessed')}, "
                 f"{_counted(current_source_retrieval['recovered_empirical_reports'], 'empirical report recovered', 'empirical reports recovered')}, and "
                 f"{_counted(current_source_retrieval['historical_empirical_selection'], 'historical empirical study', 'historical empirical studies')}. "
-                "The 15-study selection retains Sokkhey without a verifiable copy. "
+                "The historical 15-study selection included Sokkhey without a verifiable copy; Sokkhey was removed after the defense (2026-12-08), leaving 14 analysed studies. "
                 "The historical selection is divided into "
                 f"{_counted(facts['summary_prisma']['included'], 'empirical study', 'empirical studies')}, "
                 f"{_counted(facts['summary_prisma']['abstract_screening_excluded'], 'record excluded after abstract screening', 'records excluded after abstract screening')}, "
@@ -629,7 +629,7 @@ def _versioned_snapshot(root: Path) -> dict[str, Any]:
                 "These categories describe distinct stages; the preliminary list is not "
                 "equivalent to the empirical included set or an additional PRISMA stage. "
                 "The 15-study selection is historical and is not presented as the final corpus. "
-                "The cutoff and the historical selection are unchanged; no new studies or selection rerun are incorporated."
+                "The cutoff is unchanged; no new studies or selection rerun are incorporated."
             ),
         },
     }
@@ -935,7 +935,7 @@ def generate_manifest(
             "reference_audit": "research/data/reference_audit.csv",
             "separation_rule": (
                 f"The BibTeX inventory contains {prisma_counts['shortlisted']} records in the preliminary list; "
-                f"{prisma_counts['included']} remain in the historical empirical selection under the 4.0 cutoff. "
+                f"{prisma_counts['included']} are analysed; the original selection under the 4.0 cutoff had 15, and Sokkhey, without a verifiable copy, was removed after the defense. "
                 "This version contains no new studies or selection rerun. "
                 "Methodological, pedagogical, assessment and technical references "
                 "are external to the pipeline study set and remain in the complete TCC bibliography."
@@ -946,12 +946,12 @@ def generate_manifest(
             "interpretation": (
                 f"The MMAT ledger describes the historical selection under the 4.0 cutoff: S1/S2 screening for {mmat_denominator} studies and "
                 f"category-specific appraisal for {mmat_qa['category_appraised_rows']}; "
-                f"{prisma_counts['included']} records remain in the historical empirical selection. "
+                f"{prisma_counts['included']} records are analysed. "
             f"Studies {study_codes['5']} and {study_codes['7']} use an operational category-3 route, "
             f"study {study_codes['8']} an adapted category-4 route, and study {study_codes['14']} a category-3 route with conflicting allocation reports. Distinct datasets "
             f"within study {study_codes['8']} must not be combined or counted twice. "
-                "Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available. "
-                "Zeng is outside the 15-study selection and has no MMAT appraisal. "
+                "Sokkhey, without a verifiable full-text copy, was removed from the analysed selection after the defense (2026-12-08) and has no MMAT appraisal. "
+                "Zeng is outside the selection and has no MMAT appraisal. "
                 "The appraisals are criterion-level records and do not constitute an aggregate study-quality score."
             ),
         },
@@ -993,7 +993,7 @@ def generate_manifest(
                 "External API responses, metadata and cache state can change on a fresh collection.",
                 "Title-based duplicate candidates are not semantic adjudications and do not change counts by themselves; the separately documented same-report decisions are included in the current PRISMA duplicate total.",
                 "The seven original manual overrides retain separate evidence ledgers; their approved scope consequences are recorded in the adjudicated population ledger.",
-                f"The current empirical MMAT screening denominator is {mmat_denominator}; {mmat_qa['category_appraised_rows']} have category-specific responses, including explicit operational routes. {prisma_counts['included']} records remain in the historical empirical selection. Study {study_codes['8']} is one thesis/report with mathematical components; its distinct datasets must not be combined or counted twice. The current retrieval overlay records {current_source_retrieval['reports_not_retrieved']} reports without a verifiable copy, {current_source_retrieval['reports_assessed_at_full_text']} reports assessed at full text, {current_source_retrieval['full_text_exclusions']} protocol excluded, and {current_source_retrieval['recovered_empirical_reports']} empirical reports recovered. Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available; Zeng is outside the historical selection. One record was excluded after abstract screening. Responses are reported by criterion without an aggregate score.",
+                f"The current empirical MMAT screening denominator is {mmat_denominator}; {mmat_qa['category_appraised_rows']} have category-specific responses, including explicit operational routes. {prisma_counts['included']} records are analysed. Study {study_codes['8']} is one thesis/report with mathematical components; its distinct datasets must not be combined or counted twice. The current retrieval overlay records {current_source_retrieval['reports_not_retrieved']} reports without a verifiable copy, {current_source_retrieval['reports_assessed_at_full_text']} reports assessed at full text, {current_source_retrieval['full_text_exclusions']} protocol excluded, and {current_source_retrieval['recovered_empirical_reports']} empirical reports recovered. Sokkhey remains in the original selection without MMAT appraisal because no verifiable full-text copy is available; Zeng is outside the historical selection. One record was excluded after abstract screening. Responses are reported by criterion without an aggregate score.",
             ],
         },
     }

@@ -16,12 +16,13 @@ EXPECTED_CODES = [
     ("E07", "14", "Enhancing2025_012"),
     ("E08", "6917", "Ozseven2026_6917"),
     ("E09", "1", "Math2021_001"),
-    ("E10", "3", "Multimodels2020_002"),
-    ("E11", "2", "Implementation2025_000"),
-    ("E12", "6916", "Villegas2025_6916"),
-    ("E13", "6919", "UniversityMathematics2026_6919"),
-    ("E14", "5", "Design2025_004"),
-    ("E15", "7", "Innovative2023_005"),
+    # Post-defense decision (2026-12-08): Sokkhey (record 3, former E10) left the
+    # analysed selection; the following codes moved up by one.
+    ("E10", "2", "Implementation2025_000"),
+    ("E11", "6916", "Villegas2025_6916"),
+    ("E12", "6919", "UniversityMathematics2026_6919"),
+    ("E13", "5", "Design2025_004"),
+    ("E14", "7", "Innovative2023_005"),
 ]
 
 
@@ -62,7 +63,7 @@ def test_quadro_three_is_the_alphabetical_reader_facing_master_list() -> None:
     assert re.findall(r"\\citeonline\{([^}]+)\}", table) == expected_reference_order
     for _, _, study_key in EXPECTED_CODES:
         assert rf"\citeonline{{{study_key}}}" in table
-    for excluded_key in ("Imperatrice2025_6921", "Machine2019_007", "Zeng2025_6923"):
+    for excluded_key in ("Imperatrice2025_6921", "Multimodels2020_002", "Machine2019_007", "Zeng2025_6923"):
         row = next(line for line in table.splitlines() if rf"\citeonline{{{excluded_key}}}" in line)
         assert row.startswith("-- & ")
 
@@ -75,8 +76,8 @@ def test_study_list_generators_use_registry_citations() -> None:
     mmat = render_table(load_rows())
     for _, _, study_key in EXPECTED_CODES:
         assert rf"\estudocite{{{study_key}}}" in synthesis
-    assert r"\citeonline{Multimodels2020_002}" in mmat
-    assert r"\estudocite{Multimodels2020_002}" not in mmat
+    assert "Multimodels2020_002" not in mmat
+    assert "Multimodels2020_002" not in synthesis
     assert r"\estudocite{He2025_6915}" in mmat
     components = render_component_table(load_component_rows())
     assert r"\estudocite{Echeveria2025_6920}" in components
@@ -86,7 +87,7 @@ def test_study_list_generators_use_registry_citations() -> None:
 def test_defense_deck_uses_reader_codes_not_operational_numbers() -> None:
     root = Path(__file__).resolve().parents[2]
     slides = (root / "presentation/slides.md").read_text(encoding="utf-8")
-    assert "Sokkhey (E10)" in slides
+    assert "Sokkhey (E10)" not in slides  # E10 reassigned after Sokkhey removal
     assert "estudo 5" not in slides.lower()
     assert "estudo 8" not in slides.lower()
 

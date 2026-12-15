@@ -220,8 +220,8 @@ def calculate_relevance_score(paper: Dict, config: Optional[Dict] = None) -> flo
     score = 0.0
 
     # Combine title and abstract for analysis
-    title = paper.get("title", "")
-    abstract = paper.get("abstract", "")
+    title = paper.get("title") or ""
+    abstract = paper.get("abstract") or ""
     text = f"{title} {abstract}".strip()
 
     if not text:
@@ -352,14 +352,18 @@ def compute_relevance_scores(
     db_manager = DatabaseManager()
 
     for _, row in df.iterrows():
-        paper_dict = row.to_dict()
+        # Cached rows carry missing fields as NaN (float); expose them as None.
+        paper_dict = {
+            key: None if isinstance(value, float) and value != value else value
+            for key, value in row.to_dict().items()
+        }
 
         # Calculate score
         score = calculate_relevance_score(paper_dict, config)
         scores.append(score)
 
         # Extract additional metadata
-        text = f"{paper_dict.get('title', '')} {paper_dict.get('abstract', '')}"
+        text = f"{paper_dict.get('title') or ''} {paper_dict.get('abstract') or ''}"
         techniques = extract_techniques(text)
         study_type = identify_study_type(text)
         eval_methods = identify_eval_methods(text)

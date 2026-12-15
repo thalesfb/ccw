@@ -1,6 +1,6 @@
 # Estado atual e limites da versão do TCC
 
-**Atualização documental:** 14 de novembro de 2026
+**Atualização documental:** 15 de dezembro de 2026
 
 Este registro público descreve o estado verificável da versão atual do
 Trabalho de Conclusão de Curso e separa resultados produzidos, validações
@@ -18,11 +18,11 @@ fluxo de desenvolvimento estão em
 <!-- ccw-sync:start snapshot -->
 Corte da busca: 31/08/2026; adjudicação inicial: 03/09/2026; reconciliação do escopo: 20/10/2026; reconciliação de identidade e ano: 31/10/2026; cobertura documental registrada: 20/10/2026; PDFs locais conferidos por hash: 29/10/2026.
 
-O snapshot registra 11.904 registros identificados e 29 duplicatas removidas: 27 por identidade DOI/URL e 2 relatórios confirmados manualmente como repetidos. Foram 11.875 registros únicos na triagem, dos quais 9.393 foram excluídos (79,10%). 2.482 avançaram à priorização histórica (20,90% da triagem); 2.464 não avançaram sob a regra histórica (99,27%). O corte 4,0 permanece inalterado e o relato descreve o conjunto adotado nesta versão. A priorização histórica encaminhou 18 registros à lista preliminar (0,73%), não a inclusões finais: 15 estudos empíricos mantidos na seleção original, dos quais 14 têm relatório recuperado; Sokkhey permanece sem cópia verificável, como inclusão da seleção original. Houve 1 exclusão após resumo. Dos 17 relatórios procurados, 2 não foram recuperados (Sokkhey (2020) e Zeng (2025)); 15 foram avaliados em texto completo, incluindo 1 protocolo excluído. Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT; o autor conferiu essas respostas. Sokkhey permanece na seleção original sem apreciação MMAT, por falta de cópia verificável do texto completo. Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas dos componentes qualitativo e quantitativo; elas permanecem identificadas como assistidas por IA. Não há escore agregado.
+O snapshot registra 11.904 registros identificados e 29 duplicatas removidas: 27 por identidade DOI/URL e 2 relatórios confirmados manualmente como repetidos. Foram 11.875 registros únicos na triagem, dos quais 9.393 foram excluídos (79,10%). 2.482 avançaram à priorização histórica (20,90% da triagem); 2.464 não avançaram sob a regra histórica (99,27%). O corte 4,0 permanece inalterado e o relato descreve o conjunto adotado nesta versão. A priorização histórica encaminhou 18 registros à lista preliminar (0,73%), não a inclusões finais: 14 estudos empíricos analisados, todos com relatório recuperado (14 relatórios); Sokkhey, sem cópia verificável, integrava a seleção original e foi retirado após a defesa. Houve 1 exclusão após resumo. Dos 17 relatórios procurados, 2 não foram recuperados (Sokkhey (2020) e Zeng (2025)); 15 foram avaliados em texto completo, incluindo 1 protocolo excluído. Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT; o autor conferiu essas respostas. Sokkhey, sem cópia verificável do texto completo, foi retirado do conjunto analisado sem apreciação MMAT. Nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo. Não há escore agregado.
 <!-- ccw-sync:end snapshot -->
 
 <!-- ccw-sync:start coverage -->
-Na conferência de 29/10/2026, havia **16 PDFs locais para 18 registros candidatos**, identificados por hash. Esse total inclui os 14 textos empíricos recuperados entre os 15 estudos da seleção original, 1 registro mantido apenas para contexto após a triagem do resumo e 1 protocolo excluído na avaliação de texto integral. Sokkhey (2020), registro 3, permanece na seleção original sem cópia verificável; Zeng (2025), registro 6923, também não foi recuperado e está fora da seleção. Assim, os 16 PDFs locais não correspondem a 16 estudos incluídos nem alteram o fluxo PRISMA. A disponibilidade não comprova que todos os elementos visuais e apêndices foram examinados integralmente. O replay textual congelado de 14/10/2026 abrange **12 fontes e 484 trechos**, não os 16 PDFs registrados na conferência de 29/10/2026. As fontes suplementares não foram incorporadas a esse replay. A tabela delimita as páginas com texto e os elementos visuais registrados para cada fonte.
+Na conferência de 29/10/2026, havia **16 PDFs locais para 18 registros candidatos**, identificados por hash. Esse total inclui os 14 textos empíricos recuperados dos 14 estudos analisados, 1 registro mantido apenas para contexto após a triagem do resumo e 1 protocolo excluído na avaliação de texto integral. Sokkhey (2020), registro 3, e Zeng (2025), registro 6923, não foram recuperados e estão fora do conjunto analisado; Sokkhey integrava a seleção original e foi retirado após a defesa. Assim, os 16 PDFs locais não correspondem a 16 estudos incluídos nem alteram o fluxo PRISMA. A disponibilidade não comprova que todos os elementos visuais e apêndices foram examinados integralmente. O replay textual congelado de 14/10/2026 abrange **12 fontes e 484 trechos**, não os 16 PDFs registrados na conferência de 29/10/2026. As fontes suplementares não foram incorporadas a esse replay. A tabela delimita as páginas com texto e os elementos visuais registrados para cada fonte.
 <!-- ccw-sync:end coverage -->
 
 O relatório não recuperado no fluxo histórico é a dissertação de
@@ -30,9 +30,9 @@ O relatório não recuperado no fluxo histórico é a dissertação de
 Columbia Academic Commons registrada no manifesto de fontes em 13 de outubro de
 2026 informou que os arquivos estarão disponíveis a partir de 16 de maio de
 2027. O resumo público não substitui o texto primário: Zeng está fora da seleção
-original de 15 estudos e não recebeu apreciação MMAT, sem alteração das
+original e não recebeu apreciação MMAT, sem alteração das
 contagens PRISMA. O registro 3, [Multimodels2020_002](https://doi.org/10.5573/IEIESPC.2020.9.3.217),
-permanece na seleção original sem apreciação MMAT, por falta de cópia
+integrava a seleção original e foi retirado após a defesa, sem apreciação MMAT, por falta de cópia
 verificável do texto completo. A ausência de cópia não permite concluir baixa
 qualidade nem inelegibilidade.
 
@@ -44,8 +44,8 @@ artefatos versionados; a atualização não representa nova consulta às APIs ne
 altera o corte temporal da busca.
 
 O registro MMAT 2018 apresenta S1/S2 e os critérios Q1–Q5 por estudo, sem
-escore agregado. Dos 15 estudos empíricos da seleção original, 14 têm texto
-recuperado e respostas atuais; Sokkhey permanece na seleção original sem
+escore agregado. Os 14 estudos analisados têm texto
+recuperado e respostas atuais; Sokkhey foi retirado após a defesa, sem
 apreciação MMAT, por falta de cópia verificável do texto completo. O estudo 14 usa a categoria 3
 quantitativa não randomizada: o artigo se declara quase-experimental sem
 atribuição aleatória (§2.2 e §2.7), embora mencione sorteio das escolas em §2.4.
@@ -54,9 +54,8 @@ adaptação da categoria 4 à modelagem computacional. A unidade do estudo 8 é 
 tese/um relatório com componentes matemáticos, sem duplicar frações reutilizadas.
 O registro 6923 não recebeu apreciação MMAT, e o protocolo 6921 está fora do
 denominador. Em 13/11/2026, o autor conferiu as respostas dos 14 estudos com
-texto recuperado contra as evidências localizadas; os componentes dos estudos
-mistos não integraram essa conferência e permanecem identificados como assistidos
-por IA. A apreciação não gera escore agregado, ranking ou conclusão de eficácia.
+texto recuperado contra as evidências localizadas; em 15/12/2026, conferiu também os componentes dos
+estudos mistos. A apreciação não gera escore agregado, ranking ou conclusão de eficácia.
 
 ## Implementação e escopo experimental
 
@@ -76,7 +75,7 @@ divisão dos dados e critérios de avaliação.
 ## Seleção adotada e limites metodológicos
 
 Esta versão relata a seleção realizada sob o corte de relevância 4,0,
-os critérios aplicados e o conjunto histórico de 15 estudos. Não houve
+os critérios aplicados e os 14 estudos analisados (a seleção original reunia 15). Não houve
 alteração da regra, nova seleção ou incorporação de estudos adicionais. Ver
 [`REVISAO-LIMIAR-SELECAO-2026-10-31.md`](REVISAO-LIMIAR-SELECAO-2026-10-31.md),
 que documenta o estado da seleção e as limitações do escore utilizado.
@@ -92,8 +91,8 @@ exata desse número. O valor não é percentual de aderência ou nota de qualida
 O escopo desta entrega foi confirmado como revisão crítica da literatura e
 especificação conceitual, sem exigir treinamento ou validação educacional do
 protótipo. A conferência das respostas MMAT para 14 fontes recuperadas e das rotas
-operacionais está registrada com seus limites; Sokkhey permanece sem fonte
-verificável, e Zeng está fora da seleção. A cobertura dos filtros automatizados
+operacionais está registrada com seus limites; Sokkhey, sem fonte
+verificável, foi retirado, e Zeng não foi recuperado. A cobertura dos filtros automatizados
 continua sendo uma limitação do levantamento. Uma execução
 computacional futura dependerá de decisão e protocolo próprios, incluindo
 fonte, termos de uso, desfecho, limiares e divisão dos dados.
