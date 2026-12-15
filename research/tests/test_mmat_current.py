@@ -548,7 +548,7 @@ def test_defense_material_summarizes_current_mmat_scope_and_counts() -> None:
     root = Path(__file__).resolve().parents[2]
     slides = " ".join((root / "presentation/slides.md").read_text(encoding="utf-8").lower().split())
     assert "s1 (14 y) e s2 (13 y; 1 ct)" in slides
-    assert "nos três estudos de métodos mistos, respostas dos componentes qualitativo e quantitativo seguem identificadas como assistidas por ia." in slides
+    assert "nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo." in slides
     assert "sem escore agregado" in slides
     assert "sokkhey, sem cópia verificável, foi retirado após a defesa" in slides
 

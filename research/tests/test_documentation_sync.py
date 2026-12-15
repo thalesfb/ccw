@@ -86,7 +86,7 @@ def test_source_table_reflects_available_pdfs_without_changing_inclusion(project
     assert "Sokkhey, sem cópia verificável do texto completo, foi retirado do conjunto analisado sem apreciação MMAT" in blocks["snapshot"]
     assert "Nas 14 avaliações MMAT dos estudos com texto recuperado, S1 recebeu 14 Y e S2 recebeu 13 Y e 1 CT" in blocks["snapshot"]
     assert "14 triagens S1/S2" not in blocks["snapshot"]
-    assert "o autor não conferiu separadamente as respostas dos componentes qualitativo e quantitativo" in blocks["snapshot"]
+    assert "o autor também conferiu as respostas dos componentes qualitativo e quantitativo" in blocks["snapshot"]
     assert "aprovação científica final" not in blocks["snapshot"]
     assert "serão avaliados" not in blocks["snapshot"]
     assert "O corte 4,0 permanece inalterado" in blocks["snapshot"]

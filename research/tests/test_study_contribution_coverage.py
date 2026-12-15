@@ -21,10 +21,10 @@ def test_contribution_matrix_keeps_all_candidates_and_does_not_adjudicate_scope(
     expected_reading = {
         "3": "not_applicable_not_retrieved",
         "6923": "not_applicable_not_retrieved",
-        "6921": "not_read_by_author",
         "8": "partially_read_by_author",
+        "6919": "partially_read_by_author",
     }
-    assert matrix["human_reading_declaration"]["date"] == "2026-12-07"
+    assert matrix["human_reading_declaration"]["date"] == "2026-12-15"
     for row in rows:
         assert row["record_status"] == scope[row["study_id"]]["record_status"]
         assert row["human_reading_status"] == expected_reading.get(row["study_id"], "read_by_author")

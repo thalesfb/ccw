@@ -7,7 +7,7 @@
   },
   "source_fingerprint": {
     "algorithm": "sha256",
-    "sha256": "00f0b826dda8c0ee3c2ac817a0b8ecde4b9301868dcdeccadba76d51cbe73d39",
+    "sha256": "ec5cef04bc2e52f572cac3689bd9c494cbc414581e3fea9c5ca0e46c7e0c88a8",
     "paths": [
       "research/data/adjudicated_population_decisions.csv",
       "research/data/adjudicated_record_corrections.csv",

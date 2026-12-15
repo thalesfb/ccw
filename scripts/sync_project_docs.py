@@ -225,8 +225,8 @@ def render_blocks(root):
         f"S1 recebeu {screening_counts['s1']['Y']} Y e S2 recebeu {screening_counts['s2']['Y']} Y e "
         f"{screening_counts['s2']['CT']} CT; o autor conferiu essas respostas. "
         f"Sokkhey, sem cópia verificável do texto completo, foi retirado do conjunto analisado sem apreciação MMAT. "
-        f"Nos três estudos de métodos mistos, o autor não conferiu separadamente as respostas "
-        f"dos componentes qualitativo e quantitativo; elas permanecem identificadas como assistidas por IA. "
+        f"Nos três estudos de métodos mistos, o autor também conferiu as respostas "
+        f"dos componentes qualitativo e quantitativo. "
         f"Não há escore agregado."
     )
     flow_rows = [

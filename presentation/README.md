@@ -4,9 +4,8 @@
 > (banca prevista para 04/12/2026). O TCC é a fonte dos números e das
 > classificações. A conferência do MMAT pelo autor abrange os 14 estudos com
 > texto recuperado; Sokkhey, sem cópia verificável do texto completo, foi
-> retirado após a defesa, sem apreciação MMAT. Nos três estudos de métodos mistos, o autor não
-> conferiu separadamente as respostas dos componentes qualitativo e
-> quantitativo; elas permanecem identificadas como assistidas por IA. A
+> retirado após a defesa, sem apreciação MMAT. Nos três estudos de métodos mistos, o autor também
+> conferiu as respostas dos componentes qualitativo e quantitativo. A
 > apresentação, ajustada após a defesa, descreve os 14 estudos analisados; a
 > seleção original sob o corte 4,0 reunia 15.
 
@@ -37,9 +36,7 @@ Os gráficos versionados e as contagens do fluxo descrevem os 14 estudos
 analisados. A seleção original sob o corte 4,0 reunia 15; após a defesa,
 Sokkhey, sem cópia verificável, foi retirado. Não houve mudança do corte, nova
 seleção ou incorporação de estudos adicionais. Os materiais resumem a
-conferência do MMAT nos 14 estudos analisados. Nos três estudos de métodos mistos, o autor não conferiu
-separadamente as respostas dos componentes qualitativo e quantitativo; elas
-permanecem identificadas como assistidas por IA.
+conferência do MMAT nos 14 estudos analisados. Nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo.
 
 ## Sequência da defesa (04/12/2026)
 
@@ -165,9 +162,7 @@ Após o merge, o workflow de publicação compila o deck e o disponibiliza em
   completo, um protocolo foi excluído e 14 relatórios empíricos foram recuperados;
   após a defesa, Sokkhey, sem cópia verificável, foi retirado e os 14 compõem o conjunto analisado;
 - no MMAT, as respostas dos 14 estudos com texto recuperado foram conferidas
-  pelo autor; Sokkhey foi retirado sem apreciação MMAT. Nos três estudos de métodos mistos, o autor não conferiu
-  separadamente as respostas dos componentes qualitativo e quantitativo; elas
-  permanecem identificadas como assistidas por IA. Não há nota média ou ranking;
+  pelo autor; Sokkhey foi retirado sem apreciação MMAT. Nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo. Não há nota média ou ranking;
 - as frequências técnicas descrevem os 14 estudos analisados após deduplicação,
   não uma síntese de eficácia nem um corpus final;
 - referências teóricas, pedagógicas, metodológicas e técnicas do TCC permanecem

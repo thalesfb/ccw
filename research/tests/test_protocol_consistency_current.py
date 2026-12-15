@@ -341,10 +341,10 @@ def test_manuscript_reports_current_selection_without_promising_new_reading():
     # author checked, without attributing AI-performed stages to the author.
     assert "foram conduzidas pelo autor com apoio" not in methodology
     assert r"\label{qua:etapas-ia}" in methodology
-    assert "Extração dos dados & Feita com IA generativa. & Não conferida." in methodology
+    assert "Extração dos dados & Feita com IA generativa. & O autor conferiu os dados extraídos nos textos dos 14 estudos." in methodology
     assert "com leitura dos textos completos" not in methodology
     assert "fase do TCC" not in methodology
     assert "A triagem em texto completo e a extração de dados foram feitas com IA generativa." in abstract
-    assert "a extração não foi conferida pelo autor" in abstract
+    assert "conferiu nos textos a extração de dados e as respostas MMAT" in abstract
     assert "Full-text screening and data extraction were performed with generative AI." in abstract
-    assert "data extraction was not checked by the author" in abstract
+    assert "checked the data extraction and the MMAT responses against the texts" in abstract

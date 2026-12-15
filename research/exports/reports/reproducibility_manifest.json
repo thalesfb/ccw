@@ -490,7 +490,7 @@
     {
       "path": "research/data/study_contribution_current.json",
       "role": "source-bound reading coverage and bounded contributions for all candidate records; human verification pending",
-      "sha256": "ee27dee0ae91141bd7d609441c72f570d10e38f540d9a0062c4b4f3941841d88"
+      "sha256": "0dd0c9cfb2ef80f4b735bce0255cf4a22b0f8773bb34fe2a645fd4521701366f"
     },
     {
       "path": "research/data/adjudicated_population_decisions.csv",

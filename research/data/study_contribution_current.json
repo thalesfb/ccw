@@ -621,7 +621,7 @@
       ],
       "printed_page_mapping": "Localizadores por página física, 1-27.",
       "multimodal_complete": false,
-      "human_reading_status": "read_by_author",
+      "human_reading_status": "partially_read_by_author",
       "relationship": "Direta para matemática universitária sob o protocolo amplo, sem exigir personalização.",
       "contribution": "A leitura documental de 17/10/2026 identifica comparação de coortes de 2021/2025 e entrevistas com 12 estudantes; informa integração curricular e percepções, não efeito isolado da IA.",
       "does_not_support": "Não demonstra causalidade, ganhos duradouros ou benefício isolado de EEG, rastreamento ocular ou IA. Confundimento temporal permanece; propostas privadas de reavaliação não foram automaticamente consolidadas.",
@@ -693,7 +693,7 @@
       "physical_visual_pages": [],
       "printed_page_mapping": "1-8",
       "multimodal_complete": false,
-      "human_reading_status": "not_read_by_author",
+      "human_reading_status": "read_by_author",
       "relationship": "Contextual e metodológica; protocolo, não resultado empírico concluído.",
       "contribution": "Exemplifica planejamento de avaliação inclusiva, sem ser contabilizado como evidência empírica concluída.",
       "does_not_support": "Expectativas não são achados; não fornece estimativa de efeito nem justifica respostas MMAT empíricas.",
@@ -731,11 +731,11 @@
   "availability_check_date": "2026-10-29",
   "availability_note": "full_text_available_locally flags were rechecked on 2026-10-29: the 16 recorded study PDFs are present in the private collection and match their recorded SHA-256 hashes; studies 3 and 6923 remain unavailable. No historical selection or appraisal count was changed.",
   "human_reading_declaration": {
-    "date": "2026-12-07",
-    "basis": "Author declaration recorded after the defense (committee item 3.7).",
-    "read_by_author": "The 14 analysed studies and Machine2019_007 (Uskov, excluded at abstract screening and checked at full text).",
-    "partially_read_by_author": "Computational2017_008 (doctoral thesis): partial reading.",
-    "not_read_by_author": "Imperatrice2025_6921, the protocol excluded at full text; its exclusion was not checked by the author.",
-    "not_checked_by_author": "Data extraction for the 14 studies; MMAT component responses of the three mixed-methods studies; classification of the 129 below-cutoff exploration records."
+    "date": "2026-12-15",
+    "basis": "Author declaration recorded after the defense (committee item 3.7), updated after the author checked the AI-assisted steps against the sources (2026-12-12 to 2026-12-15).",
+    "read_by_author": "The 14 analysed studies, Machine2019_007 (Uskov, excluded at abstract screening and checked at full text) and Imperatrice2025_6921 (protocol excluded at full text; exclusion confirmed by the author).",
+    "partially_read_by_author": "Computational2017_008 (doctoral thesis) and UniversityMathematics2026_6919 (article): partial reading; the pages used for extraction were checked.",
+    "checked_by_author": "Data extraction for the 14 studies; MMAT responses, including the component responses of the three mixed-methods studies; the claims about the studies verified by other AI tools.",
+    "not_checked_by_author": "Classification of the 129 below-cutoff exploration records."
   }
 }

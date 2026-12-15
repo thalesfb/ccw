@@ -338,7 +338,7 @@ class: content-slide tcc-mmat-slide
   </div>
 </div>
 
-<div class="tcc-mmat-result"><strong>Estado:</strong> nos 14 textos recuperados, o autor conferiu S1 (14 Y) e S2 (13 Y; 1 CT). Sokkhey, sem cópia verificável, foi retirado após a defesa. Nos três estudos de métodos mistos, respostas dos componentes qualitativo e quantitativo seguem identificadas como assistidas por IA. Q1–Q5 variam por categoria; sem escore agregado.</div>
+<div class="tcc-mmat-result"><strong>Estado:</strong> nos 14 textos recuperados, o autor conferiu S1 (14 Y) e S2 (13 Y; 1 CT). Sokkhey, sem cópia verificável, foi retirado após a defesa. Nos três estudos de métodos mistos, o autor também conferiu as respostas dos componentes qualitativo e quantitativo. Q1–Q5 variam por categoria; sem escore agregado.</div>
 
 <!--
 [0:40] MOSTRAR: Apontar S1, S2, a legenda e a faixa sobre a conferência do autor.
@@ -474,7 +474,7 @@ class: content-slide tcc-boundary-slide
   <div class="tcc-boundary-column boundary-no"><div class="tcc-boundary-mark">?</div><span>NÃO ENTREGA</span><h2>Evidência de eficácia</h2><p>Não compara modelos em dados reais, não valida um protótipo em escolas e não mede efeito sobre a aprendizagem.</p></div>
 </div>
 
-<div class="tcc-boundary-foot"><strong>Limitações:</strong> revisor único; triagem em texto completo e extração feitas com IA, extração não conferida; MMAT conferido pelo autor; 14 estudos, todos com texto recuperado; sem aplicação com participantes.</div>
+<div class="tcc-boundary-foot"><strong>Limitações:</strong> revisor único; triagem em texto completo e extração feitas com IA e conferidas pelo autor; MMAT conferido pelo autor; 14 estudos, todos com texto recuperado; sem aplicação com participantes.</div>
 
 <!--
 [0:30] MOSTRAR: Comparar as duas colunas e terminar com as limitações do rodapé.
