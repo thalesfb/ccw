@@ -7,7 +7,7 @@ fonts:
   sans: Times New Roman
   serif: Times New Roman
   provider: none
-title: "Ensino Personalizado de Matemática"
+title: "Técnicas computacionais no ensino de matemática"
 info: "Defesa do TCC — revisão sistemática e especificação de protótipo"
 author: "Thales Ferreira Batista"
 keywords: "TCC, ensino personalizado, matemática, revisão sistemática, PRISMA, especificação"
@@ -33,7 +33,7 @@ mdc: true
 
 <div class="cover-slide">
   <p class="cover-kicker">Trabalho de Conclusão de Curso · Bacharelado em Ciência da Computação</p>
-  <h1>Ensino Personalizado de Matemática:<br><span class="cover-subtitle">revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</span></h1>
+  <h1>Técnicas computacionais no ensino de matemática:<br><span class="cover-subtitle">revisão sistemática e especificação de um protótipo de apoio à interpretação docente</span></h1>
   <div class="cover-rule" aria-hidden="true"></div>
   <div class="cover-credits">
     <div class="cover-person cover-person-author"><strong class="cover-author">Thales Ferreira Batista</strong></div>
@@ -343,7 +343,7 @@ class: content-slide tcc-mmat-slide
 <!--
 [0:40] MOSTRAR: Apontar S1, S2, a legenda e a faixa sobre a conferência do autor.
 
-FALA: O MMAT começa com duas perguntas de triagem e segue com critérios por categoria. Nos 14 textos, a primeira teve 14 respostas Sim; a segunda, 13 Sim e uma inconclusiva. As respostas aparecem critério a critério, sem nota global. Conferi como revisor único. Nos três estudos mistos, os componentes separados seguem como apreciação assistida por IA.
+FALA: O MMAT começa com duas perguntas de triagem e segue com critérios por categoria. Nos 14 textos, a primeira teve 14 respostas Sim; a segunda, 13 Sim e uma inconclusiva. As respostas aparecem critério a critério, sem nota global. Conferi como revisor único. Nos três estudos mistos, conferi também os componentes separados.
 -->
 
 ---
@@ -630,8 +630,8 @@ class: closing-slide
   <h2>Perguntas e discussão</h2>
   <div class="close-rule" aria-hidden="true"></div>
   <p class="close-title">
-    <strong>Ensino Personalizado de Matemática:</strong>
-    <span>revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente</span>
+    <strong>Técnicas computacionais no ensino de matemática:</strong>
+    <span>revisão sistemática e especificação de um protótipo de apoio à interpretação docente</span>
   </p>
   <div class="close-repository">
     <img class="repo-qr" src="/branding/ccw-repository-qr.svg" alt="QR code que abre o repositório público do projeto no GitHub">

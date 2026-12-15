@@ -309,8 +309,8 @@ def load_component_reassessments(
                 )
         if not row.get("source_id") or not row.get("source_locator"):
             raise ValueError(f"Component appraisal for study {row.get('study_id')} lacks source location")
-        if row.get("review_status") != "provisional_single_reviewer":
-            raise ValueError("Mixed-methods component appraisals must remain provisional")
+        if row.get("review_status") != "author_conferred_single_reviewer":
+            raise ValueError("Mixed-methods component appraisals must record the author check")
     main_rows = {row["study_id"]: row for row in load_current_reassessment()}
     if any(main_rows[row["study_id"]]["design"] != "mixed_methods" for row in rows):
         raise ValueError("Component-level appraisals are allowed only for mixed-methods studies")

@@ -585,7 +585,7 @@
     {
       "path": "research/src/analysis/mmat_current.py",
       "role": "validator separating provisional retention, screening responses and category-specific MMAT coverage",
-      "sha256": "7af0ce6c76d583f1897d3e2afe89d80fc147e99f20468e360e715a879f47285a"
+      "sha256": "76453a6dc06a4c195c79ad63963abb50305ca8c6322d694e185fe4b2bf31019f"
     },
     {
       "path": "research/src/analysis/study_scope.py",
@@ -605,7 +605,7 @@
     {
       "path": "research/exports/references/mmat_component_details_tcc.tex",
       "role": "complete unchanged component rationales and source locators rendered in the manuscript appendix",
-      "sha256": "4dfa226f63b38004ac6330a18a71b4d95b269c8a3873127762d14dccb8ee954c"
+      "sha256": "68afff4eb26dc37d9a70c31dbacf5aae4013a40433accd53dc9353b00f5c58ec"
     },
     {
       "path": "scripts/tcc_quadros.json",

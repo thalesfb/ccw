@@ -467,7 +467,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertIn("um único revisor, o autor", conclusion)
         self.assertNotIn("dupla avaliação independente", conclusion)
         self.assertIn("conferidas pelo autor contra as evidências localizadas, inclusive as dos componentes dos três estudos de métodos mistos", conclusion)
-        self.assertIn("As etapas feitas com IA generativa foram conferidas pelo autor nos textos dos estudos", conclusion)
+        self.assertIn("os registros abaixo dele não foram avaliados quanto à elegibilidade e podem conter estudos elegíveis", conclusion)
         self.assertNotIn("ainda precisam de conferência humana", conclusion)
         slides = (ROOT / "presentation/slides.md").read_text(encoding="utf-8")
         self.assertNotIn("dupla avaliação independente", slides)

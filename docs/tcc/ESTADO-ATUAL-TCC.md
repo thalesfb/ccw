@@ -1,6 +1,6 @@
 # Estado atual e limites da versão do TCC
 
-**Atualização documental:** 14 de novembro de 2026
+**Atualização documental:** 15 de dezembro de 2026
 
 Este registro público descreve o estado verificável da versão atual do
 Trabalho de Conclusão de Curso e separa resultados produzidos, validações
@@ -30,9 +30,9 @@ O relatório não recuperado no fluxo histórico é a dissertação de
 Columbia Academic Commons registrada no manifesto de fontes em 13 de outubro de
 2026 informou que os arquivos estarão disponíveis a partir de 16 de maio de
 2027. O resumo público não substitui o texto primário: Zeng está fora da seleção
-original de 15 estudos e não recebeu apreciação MMAT, sem alteração das
+original e não recebeu apreciação MMAT, sem alteração das
 contagens PRISMA. O registro 3, [Multimodels2020_002](https://doi.org/10.5573/IEIESPC.2020.9.3.217),
-permanece na seleção original sem apreciação MMAT, por falta de cópia
+integrava a seleção original e foi retirado após a defesa, sem apreciação MMAT, por falta de cópia
 verificável do texto completo. A ausência de cópia não permite concluir baixa
 qualidade nem inelegibilidade.
 
@@ -44,8 +44,8 @@ artefatos versionados; a atualização não representa nova consulta às APIs ne
 altera o corte temporal da busca.
 
 O registro MMAT 2018 apresenta S1/S2 e os critérios Q1–Q5 por estudo, sem
-escore agregado. Dos 15 estudos empíricos da seleção original, 14 têm texto
-recuperado e respostas atuais; Sokkhey permanece na seleção original sem
+escore agregado. Os 14 estudos analisados têm texto
+recuperado e respostas atuais; Sokkhey foi retirado após a defesa, sem
 apreciação MMAT, por falta de cópia verificável do texto completo. O estudo 14 usa a categoria 3
 quantitativa não randomizada: o artigo se declara quase-experimental sem
 atribuição aleatória (§2.2 e §2.7), embora mencione sorteio das escolas em §2.4.
@@ -54,9 +54,8 @@ adaptação da categoria 4 à modelagem computacional. A unidade do estudo 8 é 
 tese/um relatório com componentes matemáticos, sem duplicar frações reutilizadas.
 O registro 6923 não recebeu apreciação MMAT, e o protocolo 6921 está fora do
 denominador. Em 13/11/2026, o autor conferiu as respostas dos 14 estudos com
-texto recuperado contra as evidências localizadas; os componentes dos estudos
-mistos não integraram essa conferência e permanecem identificados como assistidos
-por IA. A apreciação não gera escore agregado, ranking ou conclusão de eficácia.
+texto recuperado contra as evidências localizadas; em 15/12/2026, conferiu também os componentes dos
+estudos mistos. A apreciação não gera escore agregado, ranking ou conclusão de eficácia.
 
 ## Implementação e escopo experimental
 
@@ -76,7 +75,7 @@ divisão dos dados e critérios de avaliação.
 ## Seleção adotada e limites metodológicos
 
 Esta versão relata a seleção realizada sob o corte de relevância 4,0,
-os critérios aplicados e o conjunto histórico de 15 estudos. Não houve
+os critérios aplicados e os 14 estudos analisados (a seleção original reunia 15). Não houve
 alteração da regra, nova seleção ou incorporação de estudos adicionais. Ver
 [`REVISAO-LIMIAR-SELECAO-2026-10-31.md`](REVISAO-LIMIAR-SELECAO-2026-10-31.md),
 que documenta o estado da seleção e as limitações do escore utilizado.
@@ -92,8 +91,8 @@ exata desse número. O valor não é percentual de aderência ou nota de qualida
 O escopo desta entrega foi confirmado como revisão crítica da literatura e
 especificação conceitual, sem exigir treinamento ou validação educacional do
 protótipo. A conferência das respostas MMAT para 14 fontes recuperadas e das rotas
-operacionais está registrada com seus limites; Sokkhey permanece sem fonte
-verificável, e Zeng está fora da seleção. A cobertura dos filtros automatizados
+operacionais está registrada com seus limites; Sokkhey, sem fonte
+verificável, foi retirado, e Zeng não foi recuperado. A cobertura dos filtros automatizados
 continua sendo uma limitação do levantamento. Uma execução
 computacional futura dependerá de decisão e protocolo próprios, incluindo
 fonte, termos de uso, desfecho, limiares e divisão dos dados.

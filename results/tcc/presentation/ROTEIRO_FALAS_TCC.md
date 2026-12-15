@@ -111,7 +111,7 @@ A numeração inclui a capa e segue o endereço no Slidev. Cada bloco indica o q
 
 **Mostrar:** Apontar S1, S2, a legenda e a faixa sobre a conferência do autor.
 
-**Fala:** O MMAT começa com duas perguntas de triagem e segue com critérios por categoria. Nos 14 textos, a primeira teve 14 respostas Sim; a segunda, 13 Sim e uma inconclusiva. As respostas aparecem critério a critério, sem nota global. Conferi como revisor único. Nos três estudos mistos, os componentes separados seguem como apreciação assistida por IA.
+**Fala:** O MMAT começa com duas perguntas de triagem e segue com critérios por categoria. Nos 14 textos, a primeira teve 14 respostas Sim; a segunda, 13 Sim e uma inconclusiva. As respostas aparecem critério a critério, sem nota global. Conferi como revisor único. Nos três estudos mistos, conferi também os componentes separados.
 
 ## 14. Resultado — OE1 — Para que as técnicas são usadas nos 14 estudos — 0:40
 

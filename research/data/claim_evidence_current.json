@@ -34,7 +34,7 @@
         7
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The reported holdout accuracy is not an intervention effect or proficiency scale."
     },
@@ -61,7 +61,7 @@
         7
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "Class-specific recall limits interpretation of the favorable aggregate accuracy."
     },
@@ -98,7 +98,7 @@
         32
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The school comparison is a distinct component and does not turn the regression target into individual proficiency."
     },
@@ -128,7 +128,7 @@
         22
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The week-eight result is specific to a high-interaction programming subgroup and must not be attributed to the mathematics component or treated as the overall intervention duration."
     },
@@ -154,7 +154,7 @@
         15
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "A significant pretest imbalance and the combined animation-plus-Jigsaw intervention prevent attribution of posttest differences to animation alone."
     },
@@ -186,7 +186,7 @@
         8
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The predictors overlap with the instruments used to construct labels; independent diagnostic validity is not established by classification accuracy."
     },
@@ -214,7 +214,7 @@
         64
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The thesis reuses prior DataShop records and predicts qualitative effects; it does not establish absolute performance scores, learning gains, or efficacy of this TCC prototype."
     },
@@ -240,7 +240,7 @@
         72
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "The 4,568 steps are a selected subset of the 10,052-step record; note 5 includes student-selected strategy steps and excludes calculations executed by the tutor. This is not a separate prospective intervention."
     },
@@ -266,7 +266,7 @@
         1
       ],
       "reviewer": "agent_assisted_primary_source_review",
-      "human_adjudication": "pending",
+      "human_adjudication": "confirmed_by_author",
       "counterevidence_checked": true,
       "support_boundary": "This documents the model and task as reported by the article; it does not establish learning gains, causal efficacy, or generalization beyond the ASSISTments dataset."
     }

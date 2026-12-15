@@ -457,7 +457,7 @@ def test_current_mmat_html_cells_match_the_versioned_ledger() -> None:
         assert meta, f"Study {study_id} HTML design label missing"
         assert rows[study_id]["study_key"] not in meta.group(1)
 
-    assert "uma apreciação preliminar separada dos componentes" in html.lower()
+    assert "uma apreciação separada dos componentes, proposta com apoio de ia generativa e conferida pelo autor" in html.lower()
     assert "14 fontes disponíveis nos 14 estudos" in html.lower()
     assert "fichas com consulta histórica declarada" in html.lower()
     assert "não comprova leitura integral" in html.lower()
@@ -815,7 +815,7 @@ def test_mixed_methods_studies_have_separate_component_appraisals() -> None:
     components = load_component_reassessments()
     assert len(components) == 6
     assert {row["study_id"] for row in components} == {"6916", "6919", "6920"}
-    assert all(row["review_status"] == "provisional_single_reviewer" for row in components)
+    assert all(row["review_status"] == "author_conferred_single_reviewer" for row in components)
 
 
 def test_current_mmat_tcc_table_is_generated_from_the_current_ledger() -> None:

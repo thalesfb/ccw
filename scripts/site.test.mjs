@@ -47,7 +47,7 @@ assert.match(homepage, /14 estudos empíricos, todos com relatório recuperado, 
 assert.match(homepage, /<strong class="hero-number">14<\/strong>/, 'the homepage hero must count the 14 analysed studies');
 assert.match(homepage, /dois não foram recuperados \(Sokkhey e Zeng\)/i, 'the homepage must disclose both reports without a verifiable copy');
 assert.match(homepage, /15 foram avaliados em texto completo/i, 'the homepage must report the current full-text denominator');
-assert.match(homepage, /MMAT: 14 estudos com texto recuperado conferidos pelo autor; Sokkhey foi retirado sem apreciação MMAT; componentes mistos preliminares; sem nota global/i, 'the homepage must state the reviewed MMAT scope and its limits');
+assert.match(homepage, /MMAT: 14 estudos com texto recuperado conferidos pelo autor; Sokkhey foi retirado sem apreciação MMAT; componentes mistos também conferidos; sem nota global/i, 'the homepage must state the reviewed MMAT scope and its limits');
 assert.doesNotMatch(homepage, /Sokkhey[^<]*respostas MMAT históricas|Sokkhey[^<]*não foram revalidadas/i, 'the homepage must not imply MMAT responses for Sokkhey');
 assert.match(homepage, /O corte 4,0 permanece inalterado/i, 'the homepage must state that the 4.0 cutoff is unchanged');
 assert.doesNotMatch(homepage, /população vigente|snapshot vigente/i, 'the homepage must not present the pre-amendment snapshot as current');
