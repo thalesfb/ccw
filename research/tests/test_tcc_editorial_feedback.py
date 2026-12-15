@@ -349,7 +349,7 @@ class EditorialFeedbackTests(unittest.TestCase):
         self.assertNotIn("OpenCode", ai_appendix)
         self.assertNotIn("98 respostas", ai_appendix)
         self.assertNotIn("95 respostas", ai_appendix)
-        self.assertIn("O autor leu os 14 estudos incluídos, com leitura parcial de uma tese e de um artigo, e conferiu nos textos os dados extraídos, as respostas MMAT", ai_appendix)
+        self.assertIn("O autor leu os 14 estudos incluídos e conferiu nos textos os dados extraídos, as respostas MMAT", ai_appendix)
         self.assertNotIn(".github/prompts", ai_appendix)
 
     def test_study_specific_quantitative_claims_have_primary_source_locators(self):
