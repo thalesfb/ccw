@@ -15,7 +15,7 @@ test('closing slide keeps the Q&A moment and public project access on a centered
 
 test('cover shows the full academic title and metadata with decorative formulae hidden from assistive technology', () => {
   assert.doesNotMatch(slides, /class="cover-visual"/)
-  assert.match(slides, /Técnicas computacionais no ensino de matemática:<br><span class="cover-subtitle">revisão sistemática de técnicas computacionais e especificação de um protótipo de apoio à interpretação docente/)
+  assert.match(slides, /Técnicas computacionais no ensino de matemática:<br><span class="cover-subtitle">revisão sistemática e especificação de um protótipo de apoio à interpretação docente/)
   assert.match(slides, /Bacharelado em Ciência da Computação/)
   assert.match(slides, /Campus Videira<\/span>\s*<time datetime="2026-12-04">4 de dezembro de 2026<\/time>/)
   const decorativeBlocks = [...slides.matchAll(/<div class="cover-art [^"]+"([^>]*)>/g)]
