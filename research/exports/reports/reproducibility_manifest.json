@@ -530,7 +530,7 @@
     {
       "path": "research/src/processing/scoring.py",
       "role": "versioned relevance-scoring implementation",
-      "sha256": "7c0a54aded5d34f9f373637a2fa0a97b8c0b984636b38d92b8939594e6a523cb"
+      "sha256": "1900aa6382aeca65b28b0d4969f2096d219f394b0a28a2cb2d641d0ff08ca260"
     },
     {
       "path": "research/src/processing/selection.py",

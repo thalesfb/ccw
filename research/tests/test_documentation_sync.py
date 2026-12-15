@@ -96,10 +96,10 @@ def test_source_table_reflects_available_pdfs_without_changing_inclusion(project
 
 
 def test_root_readme_uses_latest_overview_art_and_current_text(project):
-    assert sync.OVERVIEW == "results/tcc/images/project_overview_2026-11-17.png"
+    assert sync.OVERVIEW == "results/tcc/images/project_overview_2026-12-15.png"
     assert (project / sync.OVERVIEW).exists()
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "project_overview_2026-11-17.png" in readme
+    assert "project_overview_2026-12-15.png" in readme
     assert "Em o estado atual" not in readme
 
 

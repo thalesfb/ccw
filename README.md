@@ -29,7 +29,7 @@ a validação educacional do protótipo não foram realizadas nesta versão.
 > conjunto analisado. Zeng também não foi recuperado. A atualização das fontes
 > não altera retroativamente o fluxo histórico.
 
-![Visão geral do TCC no estado da defesa (04/12/2026): 15 estudos na seleção original, 14 textos recuperados, duas fontes não recuperadas e especificação conceitual](results/tcc/images/project_overview_2026-11-17.png)
+![Visão geral do TCC após a defesa: 15 estudos na seleção original, Sokkhey retirado, 14 estudos analisados, duas fontes não recuperadas e especificação conceitual](results/tcc/images/project_overview_2026-12-15.png)
 
 ![Fluxo PRISMA do snapshot adjudicado](research/exports/visualizations/prisma_flow.png)
 
